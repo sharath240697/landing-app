@@ -1,0 +1,82 @@
+import { Box, Card, CardHeader, Button, CardFooter, Heading, CardBody, Text } from "@chakra-ui/react";
+import Carousel from "./Carousel";
+import { useBreakpointValue } from '@chakra-ui/react'
+import React from "react";
+import CarouselCard, { CarouselCardDetails_t } from "./CarouselCard";
+import { Settings } from "react-slick";
+import { headingPrimaryFont, headingSecondaryFont, maxWidth, primaryColor, primaryFontSize, secondaryColorTwo, secondaryFontSize } from "../../config";
+
+export interface CardCarousalProps_t {
+    cards: CarouselCardDetails_t[];
+    imageHeight: string;
+    containerTitle?: string;
+    subTitle?: string;
+    carouselSettings?: Settings;
+}
+
+export default function CardCarousal({ cards, imageHeight, containerTitle, subTitle,
+    carouselSettings = {
+        fade: false,
+        slidesToShow: 3,
+        slidesToScroll: 1,
+        responsive: [
+            {
+                breakpoint: 1800,
+                settings: {
+                    slidesToShow: 3,
+                    slidesToScroll: 1,
+                    infinite: true,
+                    dots: false,
+                }
+            },
+
+            {
+                breakpoint: 1100,
+                settings: {
+                    slidesToShow: 1,
+                    slidesToScroll: 1,
+                    infinite: true,
+                    dots: true,
+                    autoplay: true,
+                    autoplaySpeed: 5000
+                }
+            },
+        ]
+    } }: CardCarousalProps_t) {
+
+    const carouselItems = cards.map(card => (
+        <CarouselCard key={card.id} card={card} imageHeight={imageHeight!} />
+    ))
+
+    const arrows = useBreakpointValue({ ssr: false, base: true, lg: false })
+    if (!carouselSettings.arrows) {
+        carouselSettings.arrows = arrows
+    }
+
+    const carouselContainerStyle: React.CSSProperties = {
+        position: useBreakpointValue({ base: "relative", lg: "static" }),
+        height: useBreakpointValue({ base: "40vh", md: "30vh" }),
+        minHeight: useBreakpointValue({ base: "15rem", md: "30rem" }),
+        maxHeight: useBreakpointValue({ base: "50vh", md: "70vh" }),
+    }
+
+    return (
+        <Box
+            ml={headingSecondaryFont}
+            mr={headingSecondaryFont}
+            mb={{ base: headingSecondaryFont, lg: primaryFontSize }}
+            maxW={{ base: "100vW", "2xl": maxWidth }}
+        >
+            {containerTitle && <Box textAlign={"center"}>
+                <Text fontSize={headingPrimaryFont} color={primaryColor}>{containerTitle}</Text>
+            </Box>}
+            {
+                subTitle && <Box textAlign={"center"}>
+                    <Text fontSize={secondaryFontSize} color={secondaryColorTwo}>{subTitle}</Text>
+                </Box>
+            }
+            <br />
+            <Carousel cards={carouselItems} carouselSettings={carouselSettings}
+                containerStyles={carouselContainerStyle} />
+        </Box>)
+}

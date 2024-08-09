@@ -1,10 +1,17 @@
 {
+  "include": [
+    "./src/**/*",
+    "resources/**/*.ts",
+  ],
   "compilerOptions": {
+    "downlevelIteration": true,
     "target": "es5",
     "lib": [
       "dom",
       "dom.iterable",
-      "esnext"
+      "esnext",
+      "es5",
+      "es6",
     ],
     "allowJs": true,
     "skipLibCheck": true,
@@ -20,7 +27,9 @@
     "noEmit": true,
     "jsx": "react-jsx"
   },
-  "include": [
-    "src"
-  ]
+  "paths": {
+    "react": [
+      "./node_modules/@types/react"
+    ]
+  },
 }

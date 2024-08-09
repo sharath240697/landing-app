@@ -1,0 +1,13 @@
+.App {
+  font-family: sans-serif;
+  padding: 1em;
+  background-color: #cd6529;
+}
+
+body {
+  background-color: #f6f0e7;
+}
+
+.nav-bar{
+  background-color: rgba(123, 60, 45, 0.5)
+}
