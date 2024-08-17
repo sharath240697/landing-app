@@ -9,4 +9,4 @@ export function CustomButton({children, ...props}: PropsWithChildren<ButtonProps
             backgroundColor: secondaryColorTwo,
         }}
     >{children}</Button>)
-}
+}   

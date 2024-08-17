@@ -1,5 +1,6 @@
 import { Box, useBreakpointValue } from "@chakra-ui/react"
 import Carousel from "./Carousels/Carousel";
+import { CarouselcontainerStyles_t } from "./Carousels/carousalTypes";
 
 export default function MainImageCarousel() {
     const imageList = [
@@ -17,12 +18,26 @@ export default function MainImageCarousel() {
         },
     ]
 
+    const carouselContainerStyle: CarouselcontainerStyles_t = {
+        position: "relative",
+        height: useBreakpointValue({ base: "40vh", md: "70vh" })!,
+        minHeight: useBreakpointValue({ base: "15rem", md: "40rem" })!,
+        maxHeight: useBreakpointValue({ base: "50vh", md: "70vh" })!,
+        width: 'full',
+        overflow: 'hidden',
+        zIndex: 0
+    }
+
+    const boxtToBeRenderedH = useBreakpointValue({ base: "15rem", md: "35rem" })
+    const boxtToBeRenderedMinH = useBreakpointValue({ base: "10rem", md: "38rem" })
+    const boxtToBeRenderedMaxH = useBreakpointValue({ base: "40vh", md: "50vH" })
+
     const boxtToBeRendered = imageList.map((image, index) => (
         <Box
             key={index}
-            h={useBreakpointValue({base:"15rem", md:"35rem"})}
-            minHeight={useBreakpointValue({base:"10rem", md:"38rem"})}
-            maxH={useBreakpointValue({base:"40vh", md:"50vH"})}
+            h = {boxtToBeRenderedH}
+            minH={boxtToBeRenderedMinH}
+            maxH={boxtToBeRenderedMaxH}
             position="relative"
             overflow={"hidden"}
         >
@@ -32,7 +47,7 @@ export default function MainImageCarousel() {
 
 
     return (<>
-        <Carousel cards={boxtToBeRendered} />
+        <Carousel cards={boxtToBeRendered} containerStyles={carouselContainerStyle} />
     </>)
 }
 

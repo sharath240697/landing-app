@@ -1,10 +1,10 @@
-import { Box, Card, CardHeader, Button, CardFooter, Heading, CardBody, Text } from "@chakra-ui/react";
+import { Box, Text } from "@chakra-ui/react";
 import Carousel from "./Carousel";
 import { useBreakpointValue } from '@chakra-ui/react'
-import React from "react";
 import CarouselCard, { CarouselCardDetails_t } from "./CarouselCard";
 import { Settings } from "react-slick";
 import { headingPrimaryFont, headingSecondaryFont, maxWidth, primaryColor, primaryFontSize, secondaryColorTwo, secondaryFontSize } from "../../config";
+import { CarouselcontainerStyles_t } from "./carousalTypes";
 
 export interface CardCarousalProps_t {
     cards: CarouselCardDetails_t[];
@@ -53,11 +53,14 @@ export default function CardCarousal({ cards, imageHeight, containerTitle, subTi
         carouselSettings.arrows = arrows
     }
 
-    const carouselContainerStyle: React.CSSProperties = {
-        position: useBreakpointValue({ base: "relative", lg: "static" }),
-        height: useBreakpointValue({ base: "40vh", md: "30vh" }),
-        minHeight: useBreakpointValue({ base: "15rem", md: "30rem" }),
-        maxHeight: useBreakpointValue({ base: "50vh", md: "70vh" }),
+    const carouselContainerStyle: CarouselcontainerStyles_t = {
+        position: useBreakpointValue({ base: "relative", lg: "static" })!,
+        height: useBreakpointValue({ base: "40vh", md: "30vh" })!,
+        minHeight: useBreakpointValue({ base: "15rem", md: "30rem" })!,
+        maxHeight: useBreakpointValue({ base: "50vh", md: "70vh" })!,
+        width: 'full',
+        overflow: 'hidden',
+        zIndex:0
     }
 
     return (
@@ -77,6 +80,7 @@ export default function CardCarousal({ cards, imageHeight, containerTitle, subTi
             }
             <br />
             <Carousel cards={carouselItems} carouselSettings={carouselSettings}
-                containerStyles={carouselContainerStyle} />
+                containerStyles={carouselContainerStyle}
+            />
         </Box>)
 }

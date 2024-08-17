@@ -421,7 +421,7 @@ export const mainPageIntroduction = (<Box
             without being held back by fear and crafting tools in supporting them.
             In a nutshell this is an attempt to re evaluate modern problems in the light
             of timeless wisdom of Inclusiveness and perception of life beyond limitation
-            of ego and, understand self in this moment without the frame of past, present and future.
+            of ego and, understand self in the moment without the frame of past, present and future.
         </Text>
     </Box>
 </Box>)

@@ -1,14 +1,10 @@
 import React from 'react'
 import { Box, useBreakpointValue } from '@chakra-ui/react'
-import Slider, { Settings } from 'react-slick'
+import Slider from 'react-slick'
 import {RightCarouselArrow, LeftCarouselArrow} from './CarouselArrows'
+import { CarouselsProps_t } from './carousalTypes'
 
-interface CarouselsProps_t {
-    cards: any;
-    containerStyles?: React.CSSProperties;
-    carouselSettings?: Settings;
 
-}
 
 export default function Carousel({ cards,
     carouselSettings = {
@@ -22,16 +18,7 @@ export default function Carousel({ cards,
         infinite: true,
         slidesToShow: 1,
         slidesToScroll: 1,
-    },
-    containerStyles = {
-        position: "relative",
-        height: useBreakpointValue({base:"40vh", md:"70vh"}),
-        minHeight: useBreakpointValue({base:"15rem", md:"40rem"}),
-        maxHeight: useBreakpointValue({base:"50vh", md:"70vh"}),
-        width: 'full',
-        overflow: 'hidden',
-        zIndex:0
-    }
+    }, containerStyles
 }: CarouselsProps_t) {
     // As we have used custom buttons, we need a reference variable to
     // change the state
@@ -42,7 +29,7 @@ export default function Carousel({ cards,
     const top = useBreakpointValue({ base: '50%', md: '50%' })
     const side = useBreakpointValue({ base: '10px', md: '10px' })
 
-    const infinite = cards.length >  3;
+    // const infinite = cards.length >  3;
     // Settings for the slider
     const settings = {
         dots: carouselSettings.dots,

@@ -4,7 +4,6 @@ import CardCarousalContainer from "./CardCarousalContainer";
 import { missionCards, visionCards } from "../data/data";
 import Post from "./Post";
 import { Author } from "./CustomUtilComponents";
-import Carousel from "./Carousels/Carousel";
 
 export default function MainBlog() {
     const urlParam = new URLSearchParams(window.location.search);
