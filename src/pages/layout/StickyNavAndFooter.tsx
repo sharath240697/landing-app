@@ -1,7 +1,10 @@
 
+import React from 'react';
 import { PropsWithChildren } from 'react'
 import { Box } from "@chakra-ui/react";
-import { maxWidth, primaryColor } from "../../config";
+import { maxWidth } from "../../config";
+import '/home/hema/Desktop/learning-folder/landing-app/src/styles.css';
+import ResponsiveFooter from '../../components/Footer/ResponsiveFooter';
 
 export default function StickyNavAndFooter({children}: PropsWithChildren) {
     return (
@@ -14,15 +17,13 @@ export default function StickyNavAndFooter({children}: PropsWithChildren) {
             {children}
             <br />
             <br />
-        </Box>
-        <Box
-            display={"flex"}
-            backgroundColor={primaryColor}
-            height={"30rem"}
-            width={{ base: "100vW" }}
-        >
-            <footer></footer>
-        </Box>
+        </Box>      
+        <footer >
+            <ResponsiveFooter/>
+        </footer>
+
+        
+        
     </>
     )
 }

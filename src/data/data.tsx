@@ -404,9 +404,14 @@ export const missionCards = [missionOne, missionTwo, missionThree]
 export const mainPageIntroduction = (<Box
     width={{ base: "100%", lg: "40vw" }}
     maxW={{ base: "100%", lg: "50rem" }}
+<<<<<<< HEAD
     >
+=======
+    paddingTop={{ base: headingSecondaryFont, lg: "0" }}
+    paddingRight={'2rem'}>
+>>>>>>> 1d16911 (Footer Data Update)
     <Text fontSize={headingPrimaryFont} color={primaryColor}>Introduction</Text>
-    <Box textAlign={"justify"} color={secondaryColorTwo}>
+    <Box textAlign={"justify"} color={secondaryColorTwo} >
         <Text>
             Two generations ago a picture of a family would be that of a honeycomb;
             today it’s a struggle to trust anyone! and consequences are innumerable

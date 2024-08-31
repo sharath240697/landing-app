@@ -33,7 +33,6 @@ export default function ResponsiveNavBar({ navItems, sticky }: NavProps_t) {
                 width={{base:"100vW", "2xl":maxWidth}}
                 top={0}
                 left={0}
-                
                 className='nav-bar'>
                 <NavBar navItems={navItems} />
             </Box>

@@ -1,8 +1,10 @@
 
 import { PropsWithChildren } from 'react'
 import { Box } from "@chakra-ui/react";
-import { maxWidth, primaryColor } from "../../config";
+import { maxWidth} from "../../config";
 import ResponsiveNavBarContainer from '../../components/NavBar/ResponsiveNavBarContainer';
+import ResponsiveFooter from '../../components/Footer/ResponsiveFooter';
+
 
 export default function NonStickyNavAndFooter({ children }: PropsWithChildren) {
     return (
@@ -17,14 +19,9 @@ export default function NonStickyNavAndFooter({ children }: PropsWithChildren) {
                 <br />
                 <br />
             </Box>
-            <Box
-                display={"flex"}
-                backgroundColor={primaryColor}
-                height={"30rem"}
-                width={{ base: "100vW" }}
-            >
-                <footer></footer>
-            </Box>
+            <footer> 
+                <ResponsiveFooter/> 
+            </footer>  
         </>
     )
 }
