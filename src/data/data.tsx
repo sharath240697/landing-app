@@ -1,6 +1,12 @@
 import { Box, Button, Card, CardBody, Text } from "@chakra-ui/react";
 import { headingPrimaryFont, headingSecondaryFont, primaryColor, secondaryColorTwo, secondaryFontSize, smallFontSize } from "../config";
 import { Author, ItalicText } from "../components/CustomUtilComponents";
+import coulditbeeasy from '../resources/images/coulditbeeasy.png'
+import ultimatefreedom from '../resources/images/ultimatefreedom.png'
+import reapwhatyousow from '../resources/images/reapwhatyousow.jpeg'
+import savesoil from '../resources/images/savesoil.jpeg'
+import spreadingjoy from '../resources/images/spreadingjoy.png'
+import intelligence from '../resources/images/intelligence.png'
 
 const visionOneArticle = <>
     <Text color={"black"}>
@@ -53,7 +59,7 @@ const visionOneArticle = <>
     <Text>
         &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;
         Having impels satisfaction, that I have food, I have home, I have husband/wife, I have security etc, etc but that’s as far as it goes. Once
-        one tastes this satisfaction, the focus seamlessly shifts to the factor “Doing”, that enabled one to taste the satisfaction. The intricate
+        the satisfaction is tasted, the focus seamlessly shifts to the factor “Doing”, that enabled one to taste the satisfaction. The intricate
         relation between doing and having is illuminated.
     </Text>
     <br />
@@ -257,8 +263,8 @@ const libraryBlogTitle = {
 const visionOne = {
     "id": "vision_one",
     "title": visionBlogTitle.one,
-    "image": "https://images.unsplash.com/photo-1612852098516-55d01c75769a?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1yZWxhdGVkfDR8fHxlbnwwfHx8fA%3D%3D&auto=format&fit=crop&w=900&q=60",
-    "imageAlt": "PlaceHolder",
+    "image": ultimatefreedom,
+    "imageAlt": "ultimate freedom    Image source: https://www.instagram.com/isha.foundation/",
     "body": {
         "title": "From Having To Doing To Being",
         "content": visionOneArticle,
@@ -277,8 +283,8 @@ const visionOne = {
 const visionTwo = {
     "id": "vision_two",
     "title": visionBlogTitle.two,
-    "image": "https://images.unsplash.com/photo-1627875764093-315831ac12f7?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1yZWxhdGVkfDJ8fHxlbnwwfHx8fA%3D%3D&auto=format&fit=crop&w=900&q=60",
-    "imageAlt": "PlaceHolder",
+    "image": intelligence,
+    "imageAlt": "unlocking life    Image source: https://www.instagram.com/isha.foundation/",
     "body": {
         "title": "In Era of AI Seeking Intelligence of Being",
         "content": visionTwoArticle,
@@ -301,8 +307,8 @@ const visionTwo = {
 const visionThree = {
     "id": "vision_three",
     "title": "Survival To Creative!",
-    "image": "https://images.unsplash.com/photo-1571432248690-7fd6980a1ae2?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1yZWxhdGVkfDl8fHxlbnwwfHx8fA%3D%3D&auto=format&fit=crop&w=900&q=60",
-    "imageAlt": "PlaceHolder",
+    "image": coulditbeeasy,
+    "imageAlt": "could it be easy to know? Image source: https://www.instagram.com/isha.foundation/",
     "body": {
         "title": "Survival Orientation To Creative Conscious Living",
         "content": visionThreeArticle,
@@ -326,8 +332,8 @@ const visionThree = {
 const missionOne = {
     "id": "mission_one",
     "title": missionBlogTitle.one,
-    "image": "https://images.unsplash.com/photo-1627875764093-315831ac12f7?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1yZWxhdGVkfDJ8fHxlbnwwfHx8fA%3D%3D&auto=format&fit=crop&w=900&q=60",
-    "imageAlt": "PlaceHolder",
+    "image": reapwhatyousow,
+    "imageAlt": "reap what you sow Image source: https://www.instagram.com/isha.foundation/",
     "body": {
         "title": "Community to nurture Life In Existentiality",
         "content": "Looking back at our history & Heritage, the entrepreneurial attitude, micro, distributed markets & economy flourished  in the melting pot of diversity, in contrast to the capitalism....",
@@ -350,8 +356,8 @@ const missionOne = {
 const missionTwo = {
     "id": "mission_two",
     "title": missionBlogTitle.two,
-    "image": "https://images.unsplash.com/photo-1571432248690-7fd6980a1ae2?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1yZWxhdGVkfDl8fHxlbnwwfHx8fA%3D%3D&auto=format&fit=crop&w=900&q=60",
-    "imageAlt": "PlaceHolder",
+    "image": savesoil,
+    "imageAlt": "save soil Image source: https://www.instagram.com/isha.foundation/",
     "body": {
         "title": "Doing What Really Matters To Oneself & Life Around",
         "content": "Only a Person who don't know hunger is capable of treating food as a commodity, only a man without clarity can imagine fulfillment in division...",
@@ -374,8 +380,8 @@ const missionTwo = {
 const missionThree = {
     "id": "mission_three",
     "title": missionBlogTitle.three,
-    "image": "https://images.unsplash.com/photo-1612852098516-55d01c75769a?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1yZWxhdGVkfDR8fHxlbnwwfHx8fA%3D%3D&auto=format&fit=crop&w=900&q=60",
-    "imageAlt": "PlaceHolder",
+    "image": spreadingjoy,
+    "imageAlt": "spreading joy Image source: https://www.instagram.com/isha.foundation/",
     "body": {
         "title": "Discovering the JoY of Being",
         "content": "Doing what's needed to set the stage and create the ambiance to go beyond having; towards exploration of life in its totality to ...",
@@ -398,7 +404,7 @@ export const missionCards = [missionOne, missionTwo, missionThree]
 export const mainPageIntroduction = (<Box
     width={{ base: "100%", lg: "40vw" }}
     maxW={{ base: "100%", lg: "50rem" }}
-    paddingTop={{ base: headingSecondaryFont, lg: "0" }}>
+    >
     <Text fontSize={headingPrimaryFont} color={primaryColor}>Introduction</Text>
     <Box textAlign={"justify"} color={secondaryColorTwo}>
         <Text>
@@ -418,7 +424,7 @@ export const mainPageIntroduction = (<Box
             <br />
             Our Vision and Missions are outlined in a way to create a conducive environment
             for individuals, and mainly our future generations to explore their potential
-            without being held back by fear and crafting tools in supporting them.
+            without being held back by fear and propagate tools in supporting them.
             In a nutshell this is an attempt to re evaluate modern problems in the light
             of timeless wisdom of Inclusiveness and perception of life beyond limitation
             of ego and, understand self in the moment without the frame of past, present and future.

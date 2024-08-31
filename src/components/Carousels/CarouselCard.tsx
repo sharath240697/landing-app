@@ -1,4 +1,4 @@
-import { Box, Card, CardHeader, Heading, CardBody, CardFooter, Button, Text } from "@chakra-ui/react";
+import { Box, Card, CardHeader, Heading, CardBody, CardFooter, Button, Text, useBreakpointValue } from "@chakra-ui/react";
 import { primaryColor, primaryFontSize, secondaryColorTwo, secondaryFontSize } from "../../config";
 import { ReactElement } from "react";
 
@@ -44,8 +44,13 @@ export default function CarouselCard({ card, imageHeight }: CarouselCardProps_t)
             <CardBody pt={primaryFontSize} pr={0} pl={0} h="40%" >
                 <Box height={imageHeight} width={"full"} overflow={"hidden"}
                     pr={{ base: "0", md: primaryFontSize }}
-                    pl={{ base: "0", md: primaryFontSize }}>
-                    <img src={card.image} alt={card.imageAlt} height={"100%"} width={"100%"} object-fit="cover" />
+                    pl={{ base: "0", md: primaryFontSize }}
+                    backgroundImage={card.image}
+                    backgroundSize={"12rem"}
+                    backgroundPosition={"50%"}
+                    backgroundRepeat={"no-repeat"}
+                    >
+                    {/* <img src={card.image} alt={card.imageAlt}  object-fit="contain" /> */}
                 </Box>
                 <Box display="block" overflow={"scroll"} height={"50%"}>
                     <Box p={"0.5rem"}>

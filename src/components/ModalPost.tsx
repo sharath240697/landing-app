@@ -14,7 +14,7 @@ export interface PostProps_t {
 }
 
 
-export default function Post({ card, parentId }: PostProps_t) {
+export default function ModalPost({ card, parentId }: PostProps_t) {
     const navigate = useNavigate();
     const [isOpen, setIsOpen] = useState(true);
     function onClose() {
@@ -42,8 +42,14 @@ export default function Post({ card, parentId }: PostProps_t) {
                             pr={{ base: headingSecondaryFont, lg: headingPrimaryFont }}
                             pl={{ base: headingSecondaryFont, lg: headingPrimaryFont }}
                         >
-                            <Box height={{ base: "15rem", md: "30rem" }} width={"full"} overflow={"hidden"}>
-                                <img src={card.image} alt={card.imageAlt} height={"100%"} width={"100%"} object-fit="cover" />
+                            <Box height={{ base: "15rem", md: "30rem" }} width={"full"} overflow={"hidden"} 
+                            backgroundImage={card.image}
+                            backgroundSize={"30rem"}
+                            bgPos={"50%"}
+                            backgroundRepeat={"no-repeat"}
+                            textAlign={"center"}
+                            >
+                                {/* <img src={card.image} alt={card.imageAlt} height={"100%"} width={"100%"} object-fit="contain" /> */}
                             </Box>
                             <br />
                             <Box >

@@ -2,8 +2,9 @@ import { Box, Text, Card, CardBody } from "@chakra-ui/react";
 import { headingPrimaryFont, headingSecondaryFont, headingTertiaryFont, maxWidth, primaryColor, primaryFontSize, secondaryColorTwo } from "../config";
 import CardCarousalContainer from "./CardCarousalContainer";
 import { missionCards, visionCards } from "../data/data";
-import Post from "./Post";
+import ModalPost from "./ModalPost";
 import { Author } from "./CustomUtilComponents";
+import allthatiam from '../resources/images/allthatiam.jpeg'
 
 export default function MainBlog() {
     const urlParam = new URLSearchParams(window.location.search);
@@ -12,7 +13,7 @@ export default function MainBlog() {
         <>
             <Box ml={{ base: headingSecondaryFont, }}>
                 <Text color={primaryColor} fontSize={headingSecondaryFont}
-                    mt={primaryFontSize}>(Name)</Text>
+                    mt={primaryFontSize}>SwaDharma Spandana</Text>
                 <Text color={secondaryColorTwo} fontSize={headingTertiaryFont} mb={primaryFontSize}>What, Why, How, Who? Know Us!</Text>
             </Box>
             <Box
@@ -24,12 +25,16 @@ export default function MainBlog() {
                 alignItems={"center"}
                 flexDirection={{ base: "column", lg: "row" }}>
 
-                <Card width={{ base: "100%", lg: "40vw" }}
+                <Box width={{ base: "100%", lg: "40vw" }}
                     height={{ base: "auto", lg: "30rem" }}
                     minH={{ base: "25rem", lg: "auto" }}
-                    minW={{ base: "100%", lg: "10rem" }}>
-                    <CardBody textAlign={"center"} alignContent={"center"}>Image Place Holder</CardBody>
-                </Card>
+                    minW={{ base: "100%", lg: "10rem" }}
+                    backgroundImage={allthatiam}
+                    backgroundSize={"30rem"}
+                    backgroundPosition={"50%"}
+                    backgroundRepeat={"no-repeat"}>
+                    {/* <CardBody textAlign={"center"} alignContent={"center"}>Image Place Holder</CardBody> */}
+                </Box>
 
                 <Box
                     width={{ base: "100%", lg: "50vw" }}
@@ -47,7 +52,7 @@ export default function MainBlog() {
                                 <br />
                                 BeCause writings are as hallow as hell,
                                 <br />
-                                when written without feelings,
+                                when written without Awareness,
                                 <br />
                                 Pretence in writing,
                                 <br />
@@ -66,13 +71,13 @@ export default function MainBlog() {
             <Box id="vision">
                 <CardCarousalContainer cards={visionCards} containerTitle={"Vision"} subTitle={"BeiNg LarGer ThaN that of An IdentTitY."} />
                 {(urlParam.get("id") && visionCards.filter(card => card.id == urlParam.get("id")).length === 1)
-                    && <Post card={visionCards.filter(card => card.id == urlParam.get("id"))[0]} parentId="vision" />}
+                    && <ModalPost card={visionCards.filter(card => card.id == urlParam.get("id"))[0]} parentId="vision" />}
             </Box>
            
             <Box id="mission">
                 <CardCarousalContainer cards={missionCards} containerTitle={"Mission"} subTitle={"ThE StORy wE waNNa TeLL"} />
                 {(urlParam.get("id") && missionCards.filter(card => card.id == urlParam.get("id")).length === 1)
-                    && <Post card={missionCards.filter(card => card.id == urlParam.get("id"))[0]} parentId="mission"/>}
+                    && <ModalPost card={missionCards.filter(card => card.id == urlParam.get("id"))[0]} parentId="mission"/>}
             </Box>
         </>
     )

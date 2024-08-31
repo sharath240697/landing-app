@@ -4,13 +4,14 @@ import MainImageCarousel from "../components/MainImageCarousel";
 import CardCarousalContainer from "../components/CardCarousalContainer";
 import StickyNavAndFooter from "./layout/StickyNavAndFooter";
 import { missionCards, schoolPageIntroduction, visionCards } from "../data/data";
+import blossomintoinnerfreedom from '../resources/images/blossomintoinnerfreedom.png'
 
 export default function HomeSchool() {
     return (
         <StickyNavAndFooter>
             <ResponsiveNavBarContainer />
             <MainImageCarousel />
-            <IntroductionWithImage> 
+            <IntroductionWithImage img={blossomintoinnerfreedom}> 
                 {schoolPageIntroduction}
             </IntroductionWithImage>
             {/* <CardCarousalContainer cards={visionCards} containerTitle={"Vision"}/>

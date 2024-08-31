@@ -5,20 +5,21 @@ import CardCarousalContainer from "../components/CardCarousalContainer";
 import StickyNavAndFooter from "./layout/StickyNavAndFooter";
 import { mainPageIntroduction, missionCards, visionCards } from "../data/data";
 import IEngg from "../components/IE";
+import blossomintoinnerfreedom from '../resources/images/blossomintoinnerfreedom.png'
 
 export default function Home() {
     return (
         <StickyNavAndFooter>
             <ResponsiveNavBarContainer />
             <MainImageCarousel />
-            <IntroductionWithImage> 
+            <IntroductionWithImage img={blossomintoinnerfreedom}> 
                 {mainPageIntroduction}
             </IntroductionWithImage>
+            <IEngg />
             <CardCarousalContainer cards={visionCards} containerTitle={"Vision"}/>
             <br />
             <br />
             <CardCarousalContainer cards={missionCards} containerTitle="Mission"/>
-            {/* <IEngg /> */}
         </StickyNavAndFooter>
     )
 }

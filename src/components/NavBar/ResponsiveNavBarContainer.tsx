@@ -37,26 +37,31 @@ const NAV_ITEMS: Array<NavItem> = [
                 href: '/library',
             },
             {
-                label: 'Home School (Coming soon...)',
-                subLabel: 'The way of life...',
-                href: '/homeschool',
+                label: 'Software Engineering',
+                subLabel: 'Intern, Volunteer',
+                href: '/softwaresystems',
             },
-            {
-                label: 'Yoga',
-                subLabel: 'Hatha Yoga, Dialogues, Coming Soon!',
-                href: '#',
-            },
+            // {
+            //     label: 'Home School (Coming soon...)',
+            //     subLabel: 'The way of life...',
+            //     href: '/homeschool',
+            // },
+            // {
+            //     label: 'Yoga',
+            //     subLabel: 'Hatha Yoga, Dialogues, Coming Soon!',
+            //     href: '#',
+            // },
 
             // {
             //     label: 'Tutorials',
             //     subLabel: 'Academic Support',
             //     href: '#',
             // },
-            {
-                label: 'Languages',
-                subLabel: 'Coming Soon!',
-                href: '#',
-            },
+            // {
+            //     label: 'Languages',
+            //     subLabel: 'Coming Soon!',
+            //     href: '#',
+            // },
             // {
             //     label: 'Science & Arts',
             //     subLabel: 'Instruments, Dance & ...',
@@ -67,57 +72,57 @@ const NAV_ITEMS: Array<NavItem> = [
             //     subLabel: 'WoodWorking',
             //     href: '#',
             // },
-            {
-                label: 'See more',
-                subLabel: "Coming soon!",
-                // 'Library, Tutorials, Science & Arts, Wood working'
-                href: '#',
-            },
+            // {
+            //     label: 'See more',
+            //     subLabel: "Coming soon!",
+            //     // 'Library, Tutorials, Science & Arts, Wood working'
+            //     href: '#',
+            // },
         ],
     },
-    {
-        label: 'Join Us',
-        href: '#',
-        children: [
-            {
-                label: 'Club',
-                subLabel: 'Children, Adult, Retired, we all can learn! Coming Soon',
-                href: '#',
-            },
-            {
-                label: 'Volunteer',
-                subLabel: 'Be in touch with community; in other word Life! Coming Soon',
-                href: '#',
-            },
-            {
-                label: 'Upcoming Events',
-                subLabel: 'Explore and Join us for a day! Coming Soon',
-                href: '#',
-            },
-            {
-                label: 'Join the cause',
-                subLabel: 'What do you care about? Coming Soon',
-                href: '#',
-            },
-        ],
-    },
-    {
-        label: 'Give Back',
-        href: '#',
-        children: [
-            {
-                label: 'Our Services',
-                // Event Management
-                subLabel: 'What we do to align with our values... Coming Soon',
-                href: '#',
-            },
-            {
-                label: 'Donate',
-                subLabel: 'Time or Money, Ideas or Resource, any difference? Coming Soon',
-                href: '#',
-            },
-        ],
-    },
+    // {
+    //     label: 'Join Us',
+    //     href: '#',
+    //     children: [
+    //         {
+    //             label: 'Club',
+    //             subLabel: 'Children, Adult, Retired, we all can learn! Coming Soon',
+    //             href: '#',
+    //         },
+    //         {
+    //             label: 'Volunteer',
+    //             subLabel: 'Be in touch with community; in other word Life! Coming Soon',
+    //             href: '#',
+    //         },
+    //         {
+    //             label: 'Upcoming Events',
+    //             subLabel: 'Explore and Join us for a day! Coming Soon',
+    //             href: '#',
+    //         },
+    //         {
+    //             label: 'Join the cause',
+    //             subLabel: 'What do you care about? Coming Soon',
+    //             href: '#',
+    //         },
+    //     ],
+    // },
+    // {
+    //     label: 'Give Back',
+    //     href: '#',
+    //     children: [
+    //         {
+    //             label: 'Our Services',
+    //             // Event Management
+    //             subLabel: 'What we do to align with our values... Coming Soon',
+    //             href: '#',
+    //         },
+    //         {
+    //             label: 'Donate',
+    //             subLabel: 'Time or Money, Ideas or Resource, any difference? Coming Soon',
+    //             href: '#',
+    //         },
+    //     ],
+    // },
     {
         label: "People",
         children: [
@@ -133,7 +138,7 @@ const NAV_ITEMS: Array<NavItem> = [
         href: '#',
         children: [
             {
-                label: '(Name)',
+                label: 'SwaDharma Spandana',
                 subLabel: 'What, Why, How, Who? Know Us!',
                 href: '/blog',
             },

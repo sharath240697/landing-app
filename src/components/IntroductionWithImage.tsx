@@ -1,10 +1,15 @@
-import { Box, Card, CardBody } from "@chakra-ui/react";
+import { Box, Card, CardBody, Image, useBreakpointValue } from "@chakra-ui/react";
 import { headingPrimaryFont, headingSecondaryFont, primaryFontSize } from "../config";
 import { PropsWithChildren } from "react";
 
-export default function IntroductionWithImage({ children }: PropsWithChildren) {
+interface IntroductionWithImage_t {
+    img: any
+}
+
+export default function IntroductionWithImage({ img, children }: PropsWithChildren<IntroductionWithImage_t>) {
     return (
-        <Box 
+        <Box
+            mt={{ base: 0, lg: primaryFontSize }}
             ml={headingSecondaryFont}
             mr={{ base: headingSecondaryFont, lg: primaryFontSize }}
             mb={{ base: headingSecondaryFont, lg: headingPrimaryFont }}
@@ -13,15 +18,19 @@ export default function IntroductionWithImage({ children }: PropsWithChildren) {
             alignItems={"center"}
             flexDirection={{ base: "column", lg: "row" }}>
 
-            <Card 
+            <Box
                 width={{ base: "100%", lg: "40vw" }}
-                height={{ base: "auto", lg: "30rem" }}
+                height={{ base: "auto", md: "30rem" }}
                 minH={{ base: "25rem", lg: "auto" }}
-                minW={{ base: "100%", lg: "10rem" }}>
-                <CardBody textAlign={"center"} alignContent={"center"}>Image Place Holder</CardBody>
-            </Card>
-
-            <Box>
+                minW={{ base: "100%", lg: "10rem" }}
+                display={"flex"}
+                backgroundImage={img}
+                backgroundSize="contain"
+                bgRepeat={"no-repeat"}
+                justifyContent={"center"}
+                bgPos={"50%"}
+            />
+            <Box >
                 {children}
             </Box>
         </Box>)
