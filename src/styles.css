@@ -14,30 +14,21 @@ body {
 }
 
 
-  .footer_box{
-    @media (max-width: 820px) {
-    flex-flow:column;
-    height: auto;
-    width: 100%;
-    padding: 2rem;
+  .footer-layout{
+    @media (max-width: 800px) {
+    flex-direction: column;
     word-wrap:break-word;
     text-align: justify;
   }
 }
-.copyright{
+.site__copyright-terms{
   @media (max-width: 400px) {
     flex-flow:column;
-    height: auto;
-    width: 100%;
-    padding: 2rem;
     }}
 
-.social_icon{
+.footer__find-us--social_icon{
   @media (max-width: 200px) {
-    flex-flow:column;
-    height: auto;
-    
-    padding: 2rem;
+    flex-flow:column;    
     }
   }
 
