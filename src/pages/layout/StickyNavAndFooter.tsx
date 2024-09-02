@@ -18,9 +18,9 @@ export default function StickyNavAndFooter({children}: PropsWithChildren) {
             <br />
             <br />
         </Box>      
-        <footer >
-            <ResponsiveFooter/>
-        </footer>
+        
+        <ResponsiveFooter/>
+        
 
         
         

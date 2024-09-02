@@ -19,9 +19,7 @@ export default function NonStickyNavAndFooter({ children }: PropsWithChildren) {
                 <br />
                 <br />
             </Box>
-            <footer> 
-                <ResponsiveFooter/> 
-            </footer>  
+            <ResponsiveFooter/> 
         </>
     )
 }
