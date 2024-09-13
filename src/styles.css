@@ -1,3 +1,5 @@
+
+
 .App {
   font-family: sans-serif;
   padding: 1em;
@@ -12,23 +14,4 @@ body {
 .nav-bar{
   background-color: rgba(123, 60, 45, 0.5)
 }
-
-
-  .footer-layout{
-    @media (max-width: 800px) {
-    flex-direction: column;
-    word-wrap:break-word;
-    text-align: justify;
-  }
-}
-.site__copyright-terms{
-  @media (max-width: 400px) {
-    flex-flow:column;
-    }}
-
-.footer__find-us--social_icon{
-  @media (max-width: 200px) {
-    flex-flow:column;    
-    }
-  }
 
