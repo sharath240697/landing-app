@@ -18,7 +18,6 @@ export default function StickyNavAndFooter({children}: PropsWithChildren) {
             <br />
             <br />
         </Box>      
-        
         <ResponsiveFooter/>
         
 
