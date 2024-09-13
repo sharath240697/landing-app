@@ -6,20 +6,22 @@ import StickyNavAndFooter from "./layout/StickyNavAndFooter";
 import { mainPageIntroduction, missionCards, visionCards } from "../data/data";
 import IEngg from "../components/IE";
 import blossomintoinnerfreedom from '../resources/images/blossomintoinnerfreedom.png'
+import { primaryColor } from "../config";
+import { AbsoluteCenter, Divider } from "@chakra-ui/react";
 
 export default function Home() {
     return (
         <StickyNavAndFooter>
             <ResponsiveNavBarContainer />
             <MainImageCarousel />
-            <IntroductionWithImage img={blossomintoinnerfreedom}> 
+            <IntroductionWithImage img={blossomintoinnerfreedom}>
                 {mainPageIntroduction}
             </IntroductionWithImage>
             <IEngg />
-            <CardCarousalContainer cards={visionCards} containerTitle={"Vision"}/>
+            <CardCarousalContainer cards={visionCards} containerTitle={"Vision"} />
             <br />
             <br />
-            <CardCarousalContainer cards={missionCards} containerTitle="Mission"/>
+            <CardCarousalContainer cards={missionCards} containerTitle="Mission" />
         </StickyNavAndFooter>
     )
 }

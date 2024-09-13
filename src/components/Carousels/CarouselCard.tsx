@@ -31,7 +31,7 @@ export interface CarouselCardProps_t {
 
 
 export default function CarouselCard({ card, imageHeight }: CarouselCardProps_t) {
-    return (<Box key={card.id}>
+    return (<Box key={card.id} >
         <Card width={{ base: "100%", md: "30vw" }}
             height={{ base: "20rem", md: "30rem" }}
             minH={{ base: "20rem", md: "auto" }}

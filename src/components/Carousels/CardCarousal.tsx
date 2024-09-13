@@ -3,8 +3,9 @@ import Carousel from "./Carousel";
 import { useBreakpointValue } from '@chakra-ui/react'
 import CarouselCard, { CarouselCardDetails_t } from "./CarouselCard";
 import { Settings } from "react-slick";
-import { headingPrimaryFont, headingSecondaryFont, maxWidth, primaryColor, primaryFontSize, secondaryColorTwo, secondaryFontSize } from "../../config";
+import { bodyBGColor, headingPrimaryFont, headingSecondaryFont, maxWidth, primaryColor, primaryFontSize, secondaryColorTwo, secondaryFontSize } from "../../config";
 import { CarouselcontainerStyles_t } from "./carousalTypes";
+import DividerAbsoluteCenter from "../DividerAbsoluteCenter";
 
 export interface CardCarousalProps_t {
     cards: CarouselCardDetails_t[];
@@ -60,7 +61,7 @@ export default function CardCarousal({ cards, imageHeight, containerTitle, subTi
         maxHeight: useBreakpointValue({ base: "50vh", md: "70vh" })!,
         width: 'full',
         overflow: 'hidden',
-        zIndex:0
+        zIndex: 0
     }
 
     return (
@@ -70,9 +71,11 @@ export default function CardCarousal({ cards, imageHeight, containerTitle, subTi
             mb={{ base: headingSecondaryFont, lg: primaryFontSize }}
             maxW={{ base: "100vW", "2xl": maxWidth }}
         >
-            {containerTitle && <Box textAlign={"center"}>
-                <Text fontSize={headingPrimaryFont} color={primaryColor}>{containerTitle}</Text>
-            </Box>}
+            {containerTitle &&
+                (<DividerAbsoluteCenter bg={bodyBGColor} dividerBorderColor={primaryColor}>
+                    <Text fontSize={headingPrimaryFont} color={primaryColor}>{containerTitle}</Text>
+                </DividerAbsoluteCenter>)
+            }
             {
                 subTitle && <Box textAlign={"center"}>
                     <Text fontSize={secondaryFontSize} color={secondaryColorTwo}>{subTitle}</Text>

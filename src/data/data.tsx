@@ -394,6 +394,10 @@ const missionThree = {
     "previous": {
         "href": missionBlogHref.two,
         "title": missionBlogTitle.two
+    },
+    "next": {
+        "href": libraryHref.one,
+        "title": libraryBlogTitle.one
     }
 }
 
@@ -404,7 +408,7 @@ export const missionCards = [missionOne, missionTwo, missionThree]
 export const mainPageIntroduction = (<Box
     width={{ base: "100%", lg: "40vw" }}
     maxW={{ base: "100%", lg: "50rem" }}
-    >
+>
     <Text fontSize={headingPrimaryFont} color={primaryColor}>Introduction</Text>
     <Box textAlign={"justify"} color={secondaryColorTwo}>
         <Text>
@@ -479,18 +483,23 @@ const libraryMainBlog = {
     "image": "https://images.unsplash.com/photo-1612852098516-55d01c75769a?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1yZWxhdGVkfDR8fHxlbnwwfHx8fA%3D%3D&auto=format&fit=crop&w=900&q=60",
     "imageAlt": "PlaceHolder",
     "body": {
-        "title": "",
+        "title": "LIBRARY - Life Is Beautiful in Reality And Realizing Yourself",
         "content": "",
-        "shortContent": ""
+        "shortContent": `From time immemorial, extraordinary importance has been attached for the act of reading. 
+        Irrespective of race, caste, creed, religion ideology and language etc education starts with letters in order to construct words and sentences in order
+         to establish a pattern which is considered as meaning of the sounds, but what for? (Meaning is a pattern)
+         \n \n \n
+         To express or project the inward movements out to the world? May be so! 
+         `
     },
     "footer": "Read",
     "href": libraryHref.one,
     "isArticle": false,
     "isInitiallyOpen": false,
-    // "previous": {
-    //     "href": missionBlogHref.two,
-    //     "title": missionBlogTitle.two
-    // }
+    "previous": {
+        "href": missionBlogHref.three,
+        "title": missionBlogTitle.three
+    }
 }
 
 
@@ -500,7 +509,7 @@ export const libraryPageIntroduction = (<>
         maxW={{ base: "100%", lg: "40rem" }}
         pr={"3rem"}
         paddingTop={{ base: headingSecondaryFont, lg: "0" }}>
-            
+
         <Text fontSize={headingPrimaryFont} textAlign={"center"} color={primaryColor}>Life Is Beautiful in Reality And Realizing Yourself</Text>
         <Box textAlign={"justify"} color={secondaryColorTwo}>
             <Box textAlign={"right"} >
@@ -521,7 +530,7 @@ export const libraryPageIntroduction = (<>
                 }}>Read</Button>
         </Box>
     </Box>
-   
+
 
 </>)
 

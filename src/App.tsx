@@ -6,6 +6,7 @@ import BlogPage from "./pages/BlogPage";
 import HomeSchool from "./pages/HomeSchool";
 import Library from "./pages/Library";
 import SoftwareSystems from "./pages/SoftwareSystems";
+import ExperiencesPage from "./pages/ExperiencesPage";
 
 
 const router = createBrowserRouter([
@@ -14,7 +15,8 @@ const router = createBrowserRouter([
   {'path': '/blog', element: <BlogPage />},
   {'path': '/homeschool', element: <HomeSchool />},
   {'path': '/library', element: <Library />},
-  {'path': '/softwaresystems', element: <SoftwareSystems />}  
+  {'path': '/softwaresystems', element: <SoftwareSystems />},  
+  {'path': '/our-experiences', element: <ExperiencesPage />}  
 ])
 
 export default function App() {

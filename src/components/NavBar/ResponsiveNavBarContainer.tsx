@@ -145,7 +145,7 @@ const NAV_ITEMS: Array<NavItem> = [
             {
                 label: 'Our Experiences',
                 subLabel: 'Events, News Letters Coming Soon',
-                href: '#',
+                href: '/our-experiences',
             },
         ],
     }

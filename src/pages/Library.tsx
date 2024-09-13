@@ -5,14 +5,14 @@ import CardCarousalContainer from "../components/CardCarousalContainer";
 import StickyNavAndFooter from "./layout/StickyNavAndFooter";
 import { libraryPageIntroduction, missionCards, schoolPageIntroduction, visionCards } from "../data/data";
 import { Heading, Text } from "@chakra-ui/react";
-import blossomintoinnerfreedom from '../resources/images/blossomintoinnerfreedom.png'
+import  read from '../resources/images/read.jpeg'
 
 export default function Library() {
     return (
         <StickyNavAndFooter>
             <ResponsiveNavBarContainer />
             <MainImageCarousel />
-            <IntroductionWithImage img={blossomintoinnerfreedom}> 
+            <IntroductionWithImage img={read}> 
                 {libraryPageIntroduction}
             </IntroductionWithImage>
             <Heading>Introduction</Heading>

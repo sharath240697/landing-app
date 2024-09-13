@@ -1,4 +1,4 @@
-import { Box, Text, Card, CardBody } from "@chakra-ui/react";
+import { Box, Text, Card, CardBody, useBreakpointValue } from "@chakra-ui/react";
 import { headingPrimaryFont, headingSecondaryFont, headingTertiaryFont, maxWidth, primaryColor, primaryFontSize, secondaryColorTwo } from "../config";
 import CardCarousalContainer from "./CardCarousalContainer";
 import { missionCards, visionCards } from "../data/data";
@@ -30,10 +30,9 @@ export default function MainBlog() {
                     minH={{ base: "25rem", lg: "auto" }}
                     minW={{ base: "100%", lg: "10rem" }}
                     backgroundImage={allthatiam}
-                    backgroundSize={"30rem"}
+                    backgroundSize={useBreakpointValue({base:"20rem", md:"30rem"})}
                     backgroundPosition={"50%"}
                     backgroundRepeat={"no-repeat"}>
-                    {/* <CardBody textAlign={"center"} alignContent={"center"}>Image Place Holder</CardBody> */}
                 </Box>
 
                 <Box
