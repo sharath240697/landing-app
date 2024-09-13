@@ -1,4 +1,4 @@
- export const maxWidth = "100rem"
+export const maxWidth = "100rem"
 export const primaryColor =  "#7b3c2d"
 export const secondaryColorOne = "green.400"
 export const secondaryColorTwo =  "green.600"
