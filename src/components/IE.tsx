@@ -1,6 +1,6 @@
 import { AbsoluteCenter, AspectRatio, Box, Button, Center, Divider, Image, Text, Tooltip, useBoolean, useBreakpointValue } from "@chakra-ui/react";
 import ie from '../resources/images/ie.jpeg'
-import { bodyBGColor, headingPrimaryFont, headingSecondaryFont, primaryColor, primaryFontSize, secondaryColorOne, secondaryColorTwo, secondaryFontSize, white } from "../config";
+import { bodyBGColor, headingPrimaryFont, headingSecondaryFont, primaryColor, primaryFontSize, secondaryColorOne, secondaryColorTwo, secondaryFontSize, smallFontSize, white } from "../config";
 import IEVideo from '../resources/videos/IEVideo.mp4'
 import { CustomButton } from "./Button";
 import DividerAbsoluteCenter from "./DividerAbsoluteCenter";
@@ -12,11 +12,23 @@ export default function IEngg() {
     return (
         <Box>
             <DividerAbsoluteCenter bg={bodyBGColor} dividerBorderColor={primaryColor}>
-                <Text fontSize={{ base: headingSecondaryFont, lg: headingPrimaryFont }} textAlign={"center"}
-                    color={"#2c43f5"}>Inner Engineering</Text>
+                <Box
+                    display={"flex"}
+                    alignItems={"center"}
+                    flexDir={"column"}
+                >
+                    <Text fontSize={{ base: primaryFontSize, md: headingSecondaryFont }}
+                        color={"#2c43f5"}
+                    >
+                        Inner Engineering!
+                    </Text>
+                    <Text fontSize={{ base: smallFontSize, md: primaryFontSize }} color={"#2c43f5"}
+                        alignSelf={"center"}>
+                        the art of being...
+                    </Text>
+                </Box>
             </DividerAbsoluteCenter>
-            <Box cursor={"pointer"}
-                title={videoFlag ? "Stop" : "Play"}
+            <Box
                 display={"flex"}
                 justifyContent={{ base: "space-around", lg: "space-between" }}
                 flexDirection={{ base: "column", "lg": "row" }}
@@ -26,7 +38,9 @@ export default function IEngg() {
                 m={{ base: headingSecondaryFont, lg: "4rem" }}
 
             >
-                <Box minW={{ base: "90vw", "lg": "40vw" }} mr={headingPrimaryFont} ml={headingPrimaryFont}>
+                <Box minW={{ base: "90vw", "lg": "40vw" }} mr={headingPrimaryFont} ml={headingPrimaryFont}
+                    cursor={"pointer"}
+                    title={videoFlag ? "Stop" : "Play"}>
                     {
                         videoFlag ?
                             <Box

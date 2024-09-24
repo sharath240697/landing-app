@@ -17,12 +17,12 @@ export default function ResponsiveFooter() {
             <br /><br />
             <Text > Content to beupdated. </Text>
             <br />
-            <Text>
+            <Box>
                 <ImLocation />#1308, 1st cross, 6th main, HMT Layout Bangalore 560073.
                 <br /><br />
                 <Text><PhoneIcon /> +918050976844 </Text>
                 <Text><EmailIcon />  swadharmaspandana@gmail.com </Text>
-            </Text>
+            </Box>
         </Box>
 
     )

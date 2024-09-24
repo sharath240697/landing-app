@@ -1,7 +1,7 @@
 import React from 'react'
 import { Box, useBreakpointValue } from '@chakra-ui/react'
 import Slider from 'react-slick'
-import {RightCarouselArrow, LeftCarouselArrow} from './CarouselArrows'
+import { RightCarouselArrow, LeftCarouselArrow } from './CarouselArrows'
 import { CarouselsProps_t } from './carousalTypes'
 
 
@@ -18,7 +18,11 @@ export default function Carousel({ cards,
         infinite: true,
         slidesToShow: 1,
         slidesToScroll: 1,
-    }, containerStyles
+    }, containerStyles,
+    sliderArrowLeftSide,
+    sliderArrowLeftTop,
+    sliderArrowRightSide,
+    sliderArrowRightTop, cauouselContainerClassName = ""
 }: CarouselsProps_t) {
     // As we have used custom buttons, we need a reference variable to
     // change the state
@@ -26,8 +30,10 @@ export default function Carousel({ cards,
 
     // These are the breakpoints which changes the position of the
     // buttons as the screen size changes
-    const top = useBreakpointValue({ base: '50%', md: '50%' })
-    const side = useBreakpointValue({ base: '10px', md: '10px' })
+    const leftTop = sliderArrowLeftTop ? sliderArrowLeftTop : { base: '50%', md: '50%' }
+    const leftSide = sliderArrowLeftSide ? sliderArrowLeftSide : { base: '10px', md: '10px' }
+    const rightTop = sliderArrowRightTop ? sliderArrowRightTop : { base: '50%', md: '50%' }
+    const rightSide = sliderArrowRightSide ? sliderArrowRightSide : { base: '10px', md: '10px' }
 
     // const infinite = cards.length >  3;
     // Settings for the slider
@@ -42,8 +48,8 @@ export default function Carousel({ cards,
         autoplaySpeed: carouselSettings.autoplaySpeed,
         adaptiveHeight: carouselSettings.adaptiveHeight,
         responsive: carouselSettings.responsive,
-        nextArrow: <RightCarouselArrow slider={slider} top={top} side={side}/>,
-        prevArrow: <LeftCarouselArrow slider={slider} top={top} side={side}/>,
+        nextArrow: <RightCarouselArrow arrowClassName={cauouselContainerClassName + "_slider-arrow-right"} slider={slider} top={rightTop} side={rightSide} />,
+        prevArrow: <LeftCarouselArrow arrowClassName={cauouselContainerClassName + "_slider-arrow-left"} slider={slider} top={leftTop} side={leftSide} />,
 
         // https://chakra-templates.vercel.app/page-sections/carousels
         // https://react-slick.neostack.com/docs/example/adaptive-height
@@ -53,11 +59,13 @@ export default function Carousel({ cards,
 
     return (
         <Box position={containerStyles.position}
-        height={containerStyles.height} 
-        minHeight={containerStyles.minHeight} 
-        width={containerStyles.width} 
-        overflow={containerStyles.overflow} 
-        zIndex={containerStyles.zIndex}>
+            height={containerStyles.height}
+            minHeight={containerStyles.minHeight}
+            width={containerStyles.width}
+            overflow={containerStyles.overflow}
+            zIndex={containerStyles.zIndex}
+            className={cauouselContainerClassName + "_slider-container"}
+        >
             {/* CSS files for react-slick */}
             <link
                 rel="stylesheet"

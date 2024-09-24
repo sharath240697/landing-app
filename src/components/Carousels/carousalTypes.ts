@@ -17,5 +17,9 @@ export interface CarouselsProps_t {
     cards: any;
     containerStyles: CarouselcontainerStyles_t;
     carouselSettings?: Settings;
-
+    cauouselContainerClassName?: string;
+    sliderArrowLeftSide?: string
+    sliderArrowLeftTop?: string
+    sliderArrowRightSide?: string
+    sliderArrowRightTop?: string
 }

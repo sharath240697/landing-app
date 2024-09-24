@@ -1,20 +1,21 @@
-import { Box, Text, Card, CardBody, useBreakpointValue } from "@chakra-ui/react";
-import { headingPrimaryFont, headingSecondaryFont, headingTertiaryFont, maxWidth, primaryColor, primaryFontSize, secondaryColorTwo } from "../config";
-import CardCarousalContainer from "./CardCarousalContainer";
-import { libraryCards, missionCards, visionCards } from "../data/data";
+import { Box, Text, useBreakpointValue } from "@chakra-ui/react";
+import { bodyBGColor, headingPrimaryFont, headingSecondaryFont, primaryColor } from "../config";
+import { libraryCards } from "../data/data";
 import Post from "./ModalPost";
 import { Author } from "./CustomUtilComponents";
 import CarouselCardPost from "./Carousels/CarouselCardPost";
+import DividerAbsoluteCenter from "./DividerAbsoluteCenter";
 
 export default function LibraryBlog() {
     const urlParam = new URLSearchParams(window.location.search);
     const imageHeight = useBreakpointValue({ base: "75%", md: "60%" }, { ssr: false })
     return (
         <>
-            <Box ml={{ base: headingSecondaryFont, }}>
-                <Text color={primaryColor} fontSize={headingSecondaryFont} textAlign={"center"}
-                    mt={primaryFontSize}>Library</Text>
-            </Box>
+            <DividerAbsoluteCenter bg={bodyBGColor} dividerBorderColor={primaryColor} >
+                <Text fontSize={{ base: headingSecondaryFont, lg: headingPrimaryFont }} textAlign={"center"}
+                    color={primaryColor}
+                >Library</Text>
+            </DividerAbsoluteCenter>
             <Box id="library">
                 <br />
                 <CarouselCardPost card={libraryCards[0]} imageHeight={imageHeight!} parentId="library" />

@@ -2,8 +2,9 @@ import React from 'react'
 import { IconButton } from '@chakra-ui/react'
 import { BiLeftArrowAlt, BiRightArrowAlt } from 'react-icons/bi'
 
-export function LeftCarouselArrow({ side, top, slider }: any) {
+export function LeftCarouselArrow({ side, top, slider, arrowClassName }: any) {
     return (<IconButton
+        className={arrowClassName}
         aria-label="left-arrow"
         colorScheme="messenger"
         borderRadius="full"
@@ -18,8 +19,9 @@ export function LeftCarouselArrow({ side, top, slider }: any) {
 }
 
 
-export function RightCarouselArrow({ side, top, slider }: any) {
+export function RightCarouselArrow({ side, top, slider, arrowClassName }: any) {
     return <IconButton
+        className={arrowClassName}
         aria-label="right-arrow"
         colorScheme="messenger"
         borderRadius="full"
