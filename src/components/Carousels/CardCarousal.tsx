@@ -56,9 +56,8 @@ export default function CardCarousal({ cards, imageHeight, containerTitle, subTi
 
     const carouselContainerStyle: CarouselcontainerStyles_t = {
         position: useBreakpointValue({ base: "relative", lg: "static" })!,
-        height: useBreakpointValue({ base: "40vh", md: "30vh" })!,
-        minHeight: useBreakpointValue({ base: "15rem", md: "30rem" })!,
-        maxHeight: useBreakpointValue({ base: "50vh", md: "70vh" })!,
+        height: useBreakpointValue({ base: "30rem" })!,
+        
         width: 'full',
         overflow: 'hidden',
         zIndex: 0
@@ -83,6 +82,8 @@ export default function CardCarousal({ cards, imageHeight, containerTitle, subTi
             }
             <br />
             <Carousel cards={carouselItems} carouselSettings={carouselSettings}
+                sliderArrowLeftTop={useBreakpointValue({ base: "30%" })}
+                sliderArrowRightTop={useBreakpointValue({ base: "30%" })}
                 containerStyles={carouselContainerStyle}
             />
         </Box>)

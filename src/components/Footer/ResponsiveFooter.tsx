@@ -13,9 +13,9 @@ export default function ResponsiveFooter() {
         <Box className="footer__aboutus"
             padding={'1rem'}
             >
-            <Text as={'b'} fontSize={'large'} > About US</Text>
+            <Box as={'a'} fontSize={'large'} href="/"> About US</Box>
             <br /><br />
-            <Text > Content to beupdated. </Text>
+            
             <br />
             <Box>
                 <ImLocation />#1308, 1st cross, 6th main, HMT Layout Bangalore 560073.

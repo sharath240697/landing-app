@@ -5,9 +5,17 @@ import { missionCards, visionCards } from "../data/data";
 import ModalPost from "./ModalPost";
 import { Author } from "./CustomUtilComponents";
 import allthatiam from '../resources/images/allthatiam.jpeg'
+import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 
 export default function MainBlog() {
     const urlParam = new URLSearchParams(window.location.search);
+    const [isOpen, setIsOpen] = useState(true);
+    const navigate = useNavigate();
+    function onClose(parentId: string) {
+        setIsOpen(false)
+        navigate(`/blog#${parentId}`)
+    }
 
     return (
         <>
@@ -30,7 +38,7 @@ export default function MainBlog() {
                     minH={{ base: "25rem", lg: "auto" }}
                     minW={{ base: "100%", lg: "10rem" }}
                     backgroundImage={allthatiam}
-                    backgroundSize={useBreakpointValue({base:"20rem", md:"30rem"})}
+                    backgroundSize={useBreakpointValue({ base: "20rem", md: "30rem" })}
                     backgroundPosition={"50%"}
                     backgroundRepeat={"no-repeat"}>
                 </Box>
@@ -70,13 +78,19 @@ export default function MainBlog() {
             <Box id="vision">
                 <CardCarousalContainer cards={visionCards} containerTitle={"Vision"} subTitle={"BeiNg LarGer ThaN that of An IdentTitY."} />
                 {(urlParam.get("id") && visionCards.filter(card => card.id == urlParam.get("id")).length === 1)
-                    && <ModalPost card={visionCards.filter(card => card.id == urlParam.get("id"))[0]} parentId="vision" />}
+                    && <ModalPost card={visionCards.filter(card => card.id == urlParam.get("id"))[0]} parentId="vision"
+                        closeButtonHref={`/blog#vision`}
+                        isOpen={isOpen}
+                        onClose={onClose} />}
             </Box>
-           
+
             <Box id="mission">
                 <CardCarousalContainer cards={missionCards} containerTitle={"Mission"} subTitle={"ThE StORy wE waNNa TeLL"} />
                 {(urlParam.get("id") && missionCards.filter(card => card.id == urlParam.get("id")).length === 1)
-                    && <ModalPost card={missionCards.filter(card => card.id == urlParam.get("id"))[0]} parentId="mission"/>}
+                    && <ModalPost card={missionCards.filter(card => card.id == urlParam.get("id"))[0]} parentId="mission"
+                        closeButtonHref={`/blog#mision`}
+                        isOpen={isOpen}
+                        onClose={onClose} />}
             </Box>
         </>
     )

@@ -4,24 +4,18 @@ import {
 } from "@chakra-ui/react";
 import { headingPrimaryFont, maxWidth, primaryColor, secondaryColorTwo, headingTertiaryFont, headingSecondaryFont, white, secondaryFontSize, bodyBGColor, primaryFontSize } from "../config";
 import { CarouselCardDetails_t } from "./Carousels/CarouselCard";
-import { useNavigate } from "react-router-dom";
-import { useState } from "react";
-import { BiLeftArrow, BiLeftArrowAlt, BiRightArrow } from "react-icons/bi";
+import { BiLeftArrow, BiRightArrow } from "react-icons/bi";
 
 export interface PostProps_t {
     card: CarouselCardDetails_t;
     parentId: string;
+    onClose: Function;
+    isOpen: boolean;
+    closeButtonHref?: string;
 }
 
 
-export default function ModalPost({ card, parentId }: PostProps_t) {
-    const navigate = useNavigate();
-    const [isOpen, setIsOpen] = useState(true);
-    function onClose() {
-        setIsOpen(false)
-        navigate(`/blog#${parentId}`)
-    }
-
+export default function ModalPost({ card, parentId, onClose, isOpen, closeButtonHref }: PostProps_t) {
     return (<>
         <Modal scrollBehavior="outside" isOpen={isOpen} onClose={() => onClose()} size={"full"} >
             <ModalOverlay />
@@ -42,12 +36,12 @@ export default function ModalPost({ card, parentId }: PostProps_t) {
                             pr={{ base: headingSecondaryFont, lg: headingPrimaryFont }}
                             pl={{ base: headingSecondaryFont, lg: headingPrimaryFont }}
                         >
-                            <Box height={{ base: "15rem", md: "30rem" }} width={"full"} overflow={"hidden"} 
-                            backgroundImage={card.image}
-                            backgroundSize={"30rem"}
-                            bgPos={"50%"}
-                            backgroundRepeat={"no-repeat"}
-                            textAlign={"center"}
+                            <Box height={{ base: "15rem", md: "30rem" }} width={"full"} overflow={"hidden"}
+                                backgroundImage={card.image}
+                                backgroundSize={"30rem"}
+                                bgPos={"50%"}
+                                backgroundRepeat={"no-repeat"}
+                                textAlign={"center"}
                             >
                                 {/* <img src={card.image} alt={card.imageAlt} height={"100%"} width={"100%"} object-fit="contain" /> */}
                             </Box>
@@ -89,12 +83,19 @@ export default function ModalPost({ card, parentId }: PostProps_t) {
                                 <BiLeftArrow />
                             </IconButton>
                         </Tooltip>
+                        {
+                            closeButtonHref ? <Button bg={primaryColor} color={"white"} as="a" href={closeButtonHref}
+                                onClick={() => onClose()}
+                                _hover={{
+                                    backgroundColor: secondaryColorTwo,
+                                }}>Close</Button> :
+                                <Button bg={primaryColor} color={"white"}
+                                    onClick={() => onClose()}
+                                    _hover={{
+                                        backgroundColor: secondaryColorTwo,
+                                    }}>Close</Button>
+                        }
 
-                        <Button bg={primaryColor} color={"white"} as="a" href={`/blog#${parentId}`}
-                            onClick={() => onClose()}
-                            _hover={{
-                                backgroundColor: secondaryColorTwo,
-                            }}>Close</Button>
 
 
                         <Tooltip label={card.next?.title}>

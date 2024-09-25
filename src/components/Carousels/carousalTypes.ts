@@ -9,8 +9,8 @@ export interface CarouselcontainerStyles_t {
     overflow: string,
     zIndex: number,
     height: string;
-    minHeight: string;
-    maxHeight: string;
+    minHeight?: string;
+    maxHeight?: string;
 }
 
 export interface CarouselsProps_t {

@@ -1,4 +1,4 @@
-import { Box, Button, Card, CardBody, Text } from "@chakra-ui/react";
+import { Box, Button, Card, Heading, Text } from "@chakra-ui/react";
 import { headingPrimaryFont, headingSecondaryFont, primaryColor, secondaryColorTwo, secondaryFontSize, smallFontSize } from "../config";
 import { Author, ItalicText } from "../components/CustomUtilComponents";
 import coulditbeeasy from '../resources/images/coulditbeeasy.png'
@@ -8,6 +8,7 @@ import savesoil from '../resources/images/savesoil.jpeg'
 import spreadingjoy from '../resources/images/spreadingjoy.png'
 import intelligence from '../resources/images/intelligence.png'
 import me from '../resources/images/me.png'
+import read from '../resources/images/read.jpeg'
 
 const visionOneArticle = <>
     <Text color={"black"}>
@@ -481,15 +482,77 @@ export const schoolPageIntroduction = (<Box
     </Box>
 </Box>)
 
+const libraryOneArticle = (<>
+    <Text>
+        From time immemorial, extraordinary importance has been attached for the act of reading. Irrespective of race, caste, creed, religion
+        ideology and language etc education starts with letters in order to construct words and sentences in order to establish a pattern which
+        is considered as meaning of the sounds, but what for?
+    </Text>
+    <Text textAlign={"center"}>
+        To express, project the inward movements out to the world? May be so!
+    </Text>
+    <br />
+    <Text>
+        The importance of communication in the world is undeniable fact beyond a certain point. A child is taken care off till the age but later on
+        he or she has to communicate in order to survive, thus starts the drilling of patterns into young tender minds that ardently refuses to fit in!
+        but as the vibrancy is chipped away like a natural phenomenon, mind starts to fit in a mould.
+    </Text>
+    <Text>
+        &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+        yes reading is a great tool in order to learn, communicate and express but is it limited to the pattern?
+    </Text>
+    <br />
+    <Text>
+        A dull mind settles to the pattern, but the vigours mind can't help itself but wonder what's  beyond! True, a pattern equips the mind with
+        necessary ingredients to express itself for various survival actions but it doesn't answer the question of how these patterns were woven?
+        because the pattern, the language itself is not the meaning, it's just a tool for expressing inner movements.
+    </Text>
+    <Text>
+        &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+        As the inner movements grow in its complications, the meaning, the language itself becomes fuzzy! isn't it? There's little or no misunderstanding
+        when the expression of humana originates from survival aspects of life like hunger, physical pain and needs or need for respect to a certain extent
+        but man oh man, beyond these, there are whole bunch of pandora boxes!
+    </Text>
+    <br />
+    <Text>
+        Emotions such as pride, happiness, sadness, love and the mother of all the confusions the ego and meaning of life. who can define these complicated
+        inner movements in a set of pattern? Sure they have been philosophised  but that's about it.
+    </Text>
+    <Text>
+        &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+        Most people are touched and jolted to something indescribable mostly  by artistic works than philosophies, is it coincidence? perhaps not don't you
+        think? The stories that seems to be incomplete, left to one's imagination strikes the chords, living inside us making a impact than a sentence ascribing to
+        be meaning in dictionary! True it is important to learn to fit in to an extent but why limited by these patterns?
+    </Text>
+    <br />
+    <Text>
+        Once we pass the horizon of survival aspects, the process of readin g acquires a whole different quality! An awareness that meanings were given to the
+        words by inner movements and the understanding of the inner realm is not in expressing but in experience. Philosophy is a great intermediary tool but understanding of the complicated human emotions doesn't happen from the patterns of philosophical expressions
+        but by the sophisticated practice of stillness!
+    </Text>
+    <Text>
+        &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+        In the process of life after churning for a various things begetting, entangling inner movements, now
+        its time to wait for the disturbances to settle down and the surface to be unmuddled.
+    </Text>
+    <br />
+    <Box textAlign={"center"} as="i" color={secondaryColorTwo}>
+        <Text>Reading is that wonderful omni-purpose tool of utilization;</Text>
+        <Text>churn the inner dimension,</Text>
+        <Text>indicator to wait</Text>
+        <Text>a mirror to the self.</Text>
+    </Box>
+</>)
 
-const libraryMainBlog = {
+
+export const libraryMainBlog = {
     "id": "library_one",
     "title": libraryBlogTitle.one,
-    "image": "https://images.unsplash.com/photo-1612852098516-55d01c75769a?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1yZWxhdGVkfDR8fHxlbnwwfHx8fA%3D%3D&auto=format&fit=crop&w=900&q=60",
+    "image": read,
     "imageAlt": "PlaceHolder",
     "body": {
         "title": "LIBRARY - Life Is Beautiful in Reality And Realizing Yourself",
-        "content": "",
+        "content": libraryOneArticle,
         "shortContent": `From time immemorial, extraordinary importance has been attached for the act of reading. 
         Irrespective of race, caste, creed, religion ideology and language etc education starts with letters in order to construct words and sentences in order
          to establish a pattern which is considered as meaning of the sounds, but what for? (Meaning is a pattern)
@@ -527,16 +590,7 @@ export const libraryPageIntroduction = (<>
             </Text>
             <Author />
         </Box>
-        <br />
-        <Box textAlign={"right"}>
-            <Button bg={primaryColor} color={"white"} as="a" href={`/blog?id=${libraryMainBlog.id}`}
-                _hover={{
-                    backgroundColor: secondaryColorTwo,
-                }}>Read</Button>
-        </Box>
     </Box>
-
-
 </>)
 
 
@@ -551,10 +605,60 @@ export const iEExperiences = [{
     "imgAlt": "Sharath",
     "title": "Sharath",
     "subtitle": "Software Engineer",
-    "shortContent": "As i anguished the strangling of the subjective boundries of the limited perception, Inner Enggineering came like a natural phenomenon, akin to a season for the flowers to  bloom.",
+    "shortContent": "As i anguish the strangling of the subjective boundries of the limited perception, Inner Enggineering came like a natural phenomenon, akin to a season for the flowers to  bloom.",
     "content": `Though it is obvious that the life stems from the objective, progressing through the subjective and ultimately culminating where it all began,
                 the mind struggled to come to terms with it being torn apart by the subjective boundries; Inner Enggineering is a way of liting a lamp to see that
                 its not life and death but birth, living and death are nothing but a phases of life;
                 its not consciousness and perception but clarity, stability and perception are the phases of consciousness.`,
     "hoverTitle": "Read More"
 },]
+
+export const libraryWeHaveBooks = (<Box
+    width={{ base: "100%", lg: "40vw" }}
+    maxW={{ base: "100%", lg: "50rem" }}
+    h={{base:"16rem", lg:"20rem"}}
+>
+    <Box className="heading" mt="1rem">
+        <Heading color={primaryColor} textAlign={"center"} pb={"1rem"}>We Have Books!</Heading>
+    </Box>
+
+    <Box textAlign={"justify"} color={secondaryColorTwo} h={{base:"10rem"}} alignContent="center" overflow={"scroll"} >
+        <Text>
+            Two generations ago a picture of a family would be that of a honeycomb;
+            today it’s a struggle to trust anyone! and consequences are innumerable
+            but one that needs imminent attention is mental health crisis individuals
+            are struggling through in various levels.
+        </Text>
+
+        <Text>
+            &nbsp; &nbsp; &nbsp; &nbsp; From joint family to suicide due to loneliness, stress
+            and fear of failures; From caring community based society to capitalist, competitive,
+            jealousy; Are we progressing or regressing?
+        </Text>
+    </Box>
+</Box>)
+
+export const libraryWeAcceptBooks = (<Box
+    width={{ base: "100%", lg: "40vw" }}
+    maxW={{ base: "100%", lg: "50rem" }}
+    h={{base:"16rem", lg:"20rem"}}
+>
+    <Box className="heading" mt="1rem">
+        <Heading color={primaryColor} textAlign={"center"} pb={"1rem"}>Still We Collect Books!</Heading>
+    </Box>
+
+    <Box textAlign={"justify"} color={secondaryColorTwo} h={{base:"10rem"}} alignContent="center" overflow={"scroll"} >
+        <Text>
+            Two generations ago a picture of a family would be that of a honeycomb;
+            today it’s a struggle to trust anyone! and consequences are innumerable
+            but one that needs imminent attention is mental health crisis individuals
+            are struggling through in various levels.
+        </Text>
+
+        <Text>
+            &nbsp; &nbsp; &nbsp; &nbsp; From joint family to suicide due to loneliness, stress
+            and fear of failures; From caring community based society to capitalist, competitive,
+            jealousy; Are we progressing or regressing?
+        </Text>
+    </Box>
+</Box>)

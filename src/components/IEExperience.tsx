@@ -6,13 +6,6 @@ import ElevatedCardCarousal from "./Carousels/ElevatedSideImageCardCarousal";
 
 
 export default function IEExperience() {
-
-    const carouselItems = iEExperiences.map(card => (
-        <ElevatedSideImageCard key={card.title} img={card.img} title={card.title} subtitle={card.subtitle}
-            imgAlt={card.imgAlt} hoverTitle={card.hoverTitle}
-            shortContent={card.shortContent} content={card.content} />
-    ))
-
     return (
         <Box className="ie-experience">
             <Box

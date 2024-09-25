@@ -2,15 +2,18 @@ import { AbsoluteCenter, AspectRatio, Box, Button, Center, Divider, Image, Text,
 import ie from '../resources/images/ie.jpeg'
 import { bodyBGColor, headingPrimaryFont, headingSecondaryFont, primaryColor, primaryFontSize, secondaryColorOne, secondaryColorTwo, secondaryFontSize, smallFontSize, white } from "../config";
 import IEVideo from '../resources/videos/IEVideo.mp4'
-import { CustomButton } from "./Button";
 import DividerAbsoluteCenter from "./DividerAbsoluteCenter";
 
-export default function IEngg() {
+interface IEnggProps_t {
+    id?: string
+}
+
+export default function IEngg({ id }: IEnggProps_t) {
     const [videoFlag, setVideoFlag] = useBoolean(false)
     const aspectRatio = useBreakpointValue({ base: (6.5 / 4) })
     const videoWidth = useBreakpointValue({ base: "20rem", md: "35rem", lg: "25rem", "xl": "30rem", "2xl": "38rem" })
     return (
-        <Box>
+        <Box id={id}>
             <DividerAbsoluteCenter bg={bodyBGColor} dividerBorderColor={primaryColor}>
                 <Box
                     display={"flex"}
