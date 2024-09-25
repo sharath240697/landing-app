@@ -59,7 +59,7 @@ export default function Library() {
                     </Box>
                 </CardBody>
             </Card>
-            {isOpen && <Post card={libraryMainBlogForLibPage} parentId="library"
+            {isOpen && <Post card={libraryMainBlogForLibPage}
                 isOpen={isOpen}
                 onClose={onClose} />}
         </StickyNavAndFooter>

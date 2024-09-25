@@ -9,6 +9,7 @@ export interface CarouselCardBody {
 }
 export interface CarouselCardDetails_t {
     id: string;
+    groupId: string;
     title: string;
     image: string;
     imageAlt: string;
@@ -27,11 +28,12 @@ export interface navigatableDetails_t {
 export interface CarouselCardProps_t {
     card: CarouselCardDetails_t;
     imageHeight: string;
+    footerButtonHandleClick?: (id: string) => void;
 }
 
 
-export default function CarouselCard({ card, imageHeight }: CarouselCardProps_t) {
-    return (<Box key={card.id} >
+export default function CarouselCard({ card, footerButtonHandleClick }: CarouselCardProps_t) {
+    return (<Box id={card.id} key={card.id} >
         <Card width={{ base: "100%", md: "30vw" }}
             height={{ base: "30rem", md: "30rem" }}
             minH={{ base: "auto", md: "auto" }}
@@ -64,11 +66,19 @@ export default function CarouselCard({ card, imageHeight }: CarouselCardProps_t)
                 </Box>
             </CardBody>
             <CardFooter justifyContent={"center"}>
-                <Button bg={primaryColor} color={"white"} as={"a"} href={card.href}
-                    _hover={{
-                        backgroundColor: secondaryColorTwo,
-                    }}
-                >{card.footer}</Button>
+                {
+                    footerButtonHandleClick ?
+                        <Button bg={primaryColor} color={"white"} onClick={() => footerButtonHandleClick(card.groupId+"_"+card.id)}
+                            _hover={{
+                                backgroundColor: secondaryColorTwo,
+                            }}
+                        >{card.footer}</Button> :
+                        <Button bg={primaryColor} color={"white"} as={"a"} href={card.href}
+                            _hover={{
+                                backgroundColor: secondaryColorTwo,
+                            }}
+                        >{card.footer}</Button>
+                }
             </CardFooter>
         </Card>
     </Box>)

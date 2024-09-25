@@ -16,6 +16,7 @@ const breakpoints = {
   lg: '68.75em', // ~992px
   xl: '80em', // ~1280px
   '2xl': '96em',
+  '3xl': '125em',
 }
 
 // 3. extend the theme

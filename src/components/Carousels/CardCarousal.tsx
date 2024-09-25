@@ -13,9 +13,10 @@ export interface CardCarousalProps_t {
     containerTitle?: string;
     subTitle?: string;
     carouselSettings?: Settings;
+    footerButtonHandleClick?: (id: string) => void;
 }
 
-export default function CardCarousal({ cards, imageHeight, containerTitle, subTitle,
+export default function CardCarousal({ cards, imageHeight, containerTitle, subTitle, footerButtonHandleClick,
     carouselSettings = {
         fade: false,
         slidesToShow: 3,
@@ -46,7 +47,10 @@ export default function CardCarousal({ cards, imageHeight, containerTitle, subTi
     } }: CardCarousalProps_t) {
 
     const carouselItems = cards.map(card => (
-        <CarouselCard key={card.id} card={card} imageHeight={imageHeight!} />
+        footerButtonHandleClick ? <CarouselCard key={card.id} card={card} imageHeight={imageHeight!}
+            footerButtonHandleClick={footerButtonHandleClick}
+        /> :
+            <CarouselCard key={card.id} card={card} imageHeight={imageHeight!} />
     ))
 
     const arrows = useBreakpointValue({ ssr: false, base: true, lg: false })
@@ -57,7 +61,7 @@ export default function CardCarousal({ cards, imageHeight, containerTitle, subTi
     const carouselContainerStyle: CarouselcontainerStyles_t = {
         position: useBreakpointValue({ base: "relative", lg: "static" })!,
         height: useBreakpointValue({ base: "30rem" })!,
-        
+
         width: 'full',
         overflow: 'hidden',
         zIndex: 0

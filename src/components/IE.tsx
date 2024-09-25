@@ -35,13 +35,11 @@ export default function IEngg({ id }: IEnggProps_t) {
                 display={"flex"}
                 justifyContent={{ base: "space-around", lg: "space-between" }}
                 flexDirection={{ base: "column", "lg": "row" }}
-
-
                 alignItems={"center"}
                 m={{ base: headingSecondaryFont, lg: "4rem" }}
 
             >
-                <Box minW={{ base: "90vw", "lg": "40vw" }} mr={headingPrimaryFont} ml={headingPrimaryFont}
+                <Box minW={{ base: "90vw", "lg": "40vw", xl: "40rem" }} mr={headingPrimaryFont} ml={headingPrimaryFont}
                     cursor={"pointer"}
                     title={videoFlag ? "Stop" : "Play"}>
                     {

@@ -263,7 +263,8 @@ const libraryBlogTitle = {
 
 
 const visionOne = {
-    "id": "vision_one",
+    "id": "one",
+    "groupId": "vision",
     "title": visionBlogTitle.one,
     "image": ultimatefreedom,
     "imageAlt": "ultimate freedom    Image source: https://www.instagram.com/isha.foundation/",
@@ -283,7 +284,8 @@ const visionOne = {
 }
 
 const visionTwo = {
-    "id": "vision_two",
+    "id": "two",
+    "groupId": "vision",
     "title": visionBlogTitle.two,
     "image": intelligence,
     "imageAlt": "unlocking life    Image source: https://www.instagram.com/isha.foundation/",
@@ -307,7 +309,8 @@ const visionTwo = {
 }
 
 const visionThree = {
-    "id": "vision_three",
+    "id": "three",
+    "groupId": "vision",
     "title": "Survival To Creative!",
     "image": coulditbeeasy,
     "imageAlt": "could it be easy to know? Image source: https://www.instagram.com/isha.foundation/",
@@ -332,7 +335,8 @@ const visionThree = {
 
 
 const missionOne = {
-    "id": "mission_one",
+    "id": "one",
+    "groupId": "mission",
     "title": missionBlogTitle.one,
     "image": reapwhatyousow,
     "imageAlt": "reap what you sow Image source: https://www.instagram.com/isha.foundation/",
@@ -356,7 +360,8 @@ const missionOne = {
 }
 
 const missionTwo = {
-    "id": "mission_two",
+    "id": "two",
+    "groupId": "mission",
     "title": missionBlogTitle.two,
     "image": savesoil,
     "imageAlt": "save soil Image source: https://www.instagram.com/isha.foundation/",
@@ -380,7 +385,8 @@ const missionTwo = {
 }
 
 const missionThree = {
-    "id": "mission_three",
+    "id": "three",
+    "groupId": "mission",
     "title": missionBlogTitle.three,
     "image": spreadingjoy,
     "imageAlt": "spreading joy Image source: https://www.instagram.com/isha.foundation/",
@@ -546,7 +552,8 @@ const libraryOneArticle = (<>
 
 
 export const libraryMainBlog = {
-    "id": "library_one",
+    "id": "one",
+    "groupId": "library",
     "title": libraryBlogTitle.one,
     "image": read,
     "imageAlt": "PlaceHolder",

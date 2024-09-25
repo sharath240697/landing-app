@@ -24,7 +24,18 @@ export default function ElevatedCardCarousal({ elevatedCards, containerTitle, su
         arrows: elevatedCards.length > 2,
         responsive: [
             {
-                breakpoint: 1800,
+                breakpoint: 3000,
+                settings: {
+                    slidesToShow: 1,
+                    slidesToScroll: 1,
+                    infinite: elevatedCards.length > 2,
+                    // autoplay: elevatedCards.length > 2 ,
+                    autoplaySpeed: 5000,
+                    dots: elevatedCards.length > 2 ,
+                }
+            },
+            {
+                breakpoint: 1900,
                 settings: {
                     slidesToShow: elevatedCards.length > 2 ? 2 : elevatedCards.length,
                     slidesToScroll: 1,
@@ -34,7 +45,6 @@ export default function ElevatedCardCarousal({ elevatedCards, containerTitle, su
                     dots: elevatedCards.length > 2 ,
                 }
             },
-
             {
                 breakpoint: 1320,
                 settings: {
@@ -50,10 +60,12 @@ export default function ElevatedCardCarousal({ elevatedCards, containerTitle, su
         ]
     } }: CardCarousalProps_t) {
     const carouselItems = elevatedCards.map(card => (
-        <ElevatedSideImageCard key={card.title} img={card.img} title={card.title} subtitle={card.subtitle}
+        <Box maxW={"90rem"} pl={{"3xl": "20rem"}}>
+            <ElevatedSideImageCard key={card.title} img={card.img} title={card.title} subtitle={card.subtitle}
             imgAlt={card.imgAlt} hoverTitle={card.hoverTitle}
             shortContent={card.shortContent} content={card.content} 
             className="elevated-card"/>
+        </Box>
     ))
 
     const arrows = useBreakpointValue({ ssr: false, base: true, lg: false })
@@ -73,7 +85,7 @@ export default function ElevatedCardCarousal({ elevatedCards, containerTitle, su
 
     return (
         <Box
-            maxW={{ base: "100vW", "2xl": maxWidth }}
+            maxW={{ base: "100vW", "lg": "95rem" }}
         >
             {containerTitle &&
                 (<DividerAbsoluteCenter bg={bodyBGColor} dividerBorderColor={primaryColor}>
@@ -88,9 +100,9 @@ export default function ElevatedCardCarousal({ elevatedCards, containerTitle, su
             <br />
             <Carousel cards={carouselItems} carouselSettings={carouselSettings} 
             sliderArrowLeftTop={useBreakpointValue({base:"60%", md:"5%", lg:"0"})}
-            sliderArrowLeftSide={useBreakpointValue({base:"", md:"80%"})}
+            sliderArrowLeftSide={useBreakpointValue({base:"", md:"80%", "2xl": "70rem"})}
             sliderArrowRightTop={useBreakpointValue({base:"60%", md:"5%", lg:"0"})}
-            sliderArrowRightSide={useBreakpointValue({base:"", md:"8%"})}
+            sliderArrowRightSide={useBreakpointValue({base:"", md:"8%", "2xl": "10rem"})}
                 containerStyles={carouselContainerStyle} cauouselContainerClassName="eleveated-card"
             />
             {/* {carouselItems} */}

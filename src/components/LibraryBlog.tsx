@@ -4,15 +4,33 @@ import { libraryCards } from "../data/data";
 import Post from "./ModalPost";
 import CarouselCardPost from "./Carousels/CarouselCardPost";
 import DividerAbsoluteCenter from "./DividerAbsoluteCenter";
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { CarouselCardDetails_t } from "./Carousels/CarouselCard";
+import { useNavigate } from "react-router-dom";
 
 export default function LibraryBlog() {
     const urlParam = new URLSearchParams(window.location.search);
     const imageHeight = useBreakpointValue({ base: "15rem", md: "20rem" }, { ssr: false })
-    const parentId = "library"
     const [isOpen, setIsOpen] = useState(true);
-    function onClose(parentId: string) {
+    const navigate = useNavigate();
+    function onClose() {
         setIsOpen(false)
+        navigate(`/blog#${libraryCards[0].groupId}`)
+    }
+
+    const [modelPost, setModelPost] = useState<CarouselCardDetails_t | undefined>(undefined);
+
+    useEffect(() => {
+        if (urlParam.get("id") && !modelPost) {
+            const redirectedPost = [...libraryCards].filter(card => card.groupId + "_" + card.id == urlParam.get("id"))
+            redirectedPost.length === 1 ? setModelPost(redirectedPost[0]) : setModelPost(undefined)
+        }
+    }, [modelPost])
+
+    function handleClick(id: string) {
+        setIsOpen(true)
+        const selectedPost = libraryCards.filter(card => card.groupId+"_"+card.id == id)
+        setModelPost(selectedPost.length == 1 ? selectedPost[0] : undefined)
     }
 
     return (
@@ -24,13 +42,12 @@ export default function LibraryBlog() {
             </DividerAbsoluteCenter>
             <Box >
                 <br />
-                <CarouselCardPost card={libraryCards[0]} imageHeight={imageHeight!} parentId="library" />
-                {(urlParam.get("id") && libraryCards.filter(card => card.id == urlParam.get("id")).length === 1)
-                    && <Post card={libraryCards.filter(card => card.id == urlParam.get("id"))[0]}
-                    closeButtonHref={`/blog#${parentId}`}
-                    isOpen={isOpen}
+                <CarouselCardPost card={libraryCards[0]} imageHeight={imageHeight!} footerButtonHandleClick={handleClick} />
+                {modelPost
+                    && <Post card={modelPost}
+                        isOpen={isOpen}
                         onClose={onClose}
-                        parentId={parentId} />}
+                    />}
             </Box>
         </Box>
     )

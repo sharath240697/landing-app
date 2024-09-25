@@ -4,23 +4,14 @@ import {
 } from "@chakra-ui/react";
 import { primaryColor, primaryFontSize, secondaryColorTwo, secondaryFontSize, white } from "../../config";
 import { ReactElement, useState } from "react";
+import { CarouselCardDetails_t } from "./CarouselCard";
 
 export interface CarouselCardBody {
     title: string;
     shortContent: string;
     content: string | ReactElement;
 }
-export interface CarouselCardDetails_t {
-    id: string;
-    title: string;
-    image: string;
-    imageAlt: string;
-    body: CarouselCardBody;
-    footer: string;
-    href: string;
-    previous?: navigatableDetails_t;
-    next?: navigatableDetails_t;
-}
+
 
 export interface navigatableDetails_t {
     href: string;
@@ -30,11 +21,11 @@ export interface navigatableDetails_t {
 export interface CarouselCardProps_t {
     card: CarouselCardDetails_t;
     imageHeight: string;
-    parentId: string;
+    footerButtonHandleClick?: (id: string) => void;
 }
 
 
-export default function CarouselCardPost({ card, imageHeight, parentId }: CarouselCardProps_t) {
+export default function CarouselCardPost({ card, imageHeight, footerButtonHandleClick }: CarouselCardProps_t) {
     return (<Box key={card.id} display={"flex"} justifyContent={"center"} m={useBreakpointValue({ base: "2rem", lg: 0 })}>
         <Card width={{ base: "100%", md: "90vw" }}
             height={{ base: "40rem", md: "40rem" }}
@@ -69,10 +60,19 @@ export default function CarouselCardPost({ card, imageHeight, parentId }: Carous
             </CardBody>
             <CardFooter justifyContent={"center"}>
                 <Box display={"flex"} m="1rem" justifyContent={"space-between"}>
-                    <Button bg={primaryColor} color={"white"} as="a" href={card.href}
-                        _hover={{
-                            backgroundColor: secondaryColorTwo,
-                        }}>{card.footer}</Button>
+                {
+                    footerButtonHandleClick ?
+                        <Button bg={primaryColor} color={"white"} onClick={() => footerButtonHandleClick(card.groupId+"_"+card.id)}
+                            _hover={{
+                                backgroundColor: secondaryColorTwo,
+                            }}
+                        >{card.footer}</Button> :
+                        <Button bg={primaryColor} color={"white"} as={"a"} href={card.href}
+                            _hover={{
+                                backgroundColor: secondaryColorTwo,
+                            }}
+                        >{card.footer}</Button>
+                }
                 </Box>
             </CardFooter>
         </Card>

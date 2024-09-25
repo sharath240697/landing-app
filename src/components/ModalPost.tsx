@@ -8,14 +8,13 @@ import { BiLeftArrow, BiRightArrow } from "react-icons/bi";
 
 export interface PostProps_t {
     card: CarouselCardDetails_t;
-    parentId: string;
     onClose: Function;
     isOpen: boolean;
     closeButtonHref?: string;
 }
 
 
-export default function ModalPost({ card, parentId, onClose, isOpen, closeButtonHref }: PostProps_t) {
+export default function ModalPost({ card, onClose, isOpen, closeButtonHref }: PostProps_t) {
     return (<>
         <Modal scrollBehavior="outside" isOpen={isOpen} onClose={() => onClose()} size={"full"} >
             <ModalOverlay />

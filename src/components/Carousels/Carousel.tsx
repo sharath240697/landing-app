@@ -61,6 +61,7 @@ export default function Carousel({ cards,
         <Box position={containerStyles.position}
             height={containerStyles.height}
             minHeight={containerStyles.minHeight}
+            maxW={"90rem"}
             width={containerStyles.width}
             overflow={containerStyles.overflow}
             zIndex={containerStyles.zIndex}

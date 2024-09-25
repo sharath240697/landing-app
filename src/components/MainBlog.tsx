@@ -5,16 +5,33 @@ import { missionCards, visionCards } from "../data/data";
 import ModalPost from "./ModalPost";
 import { Author } from "./CustomUtilComponents";
 import allthatiam from '../resources/images/allthatiam.jpeg'
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
+import { CarouselCardDetails_t } from "./Carousels/CarouselCard";
 
 export default function MainBlog() {
     const urlParam = new URLSearchParams(window.location.search);
+    const [modelPost, setModelPost] = useState<CarouselCardDetails_t | undefined>(undefined);
+
+
+    useEffect(() => {
+        if (urlParam.get("id") && !modelPost) {
+            const redirectedPost = [...visionCards, ...missionCards].filter(card => card.groupId + "_" + card.id == urlParam.get("id"))
+            redirectedPost.length === 1 ? setModelPost(redirectedPost[0]) : setModelPost(undefined)
+        }
+    }, [modelPost])
+
     const [isOpen, setIsOpen] = useState(true);
     const navigate = useNavigate();
     function onClose(parentId: string) {
         setIsOpen(false)
         navigate(`/blog#${parentId}`)
+    }
+
+    function handleClick(id: string) {
+        setIsOpen(true)
+        const selectedPost = [...visionCards, ...missionCards].filter(card => card.groupId + "_" + card.id == id)
+        setModelPost(selectedPost.length == 1 ? selectedPost[0] : undefined)
     }
 
     return (
@@ -76,19 +93,23 @@ export default function MainBlog() {
                 </Box>
             </Box>
             <Box id="vision">
-                <CardCarousalContainer cards={visionCards} containerTitle={"Vision"} subTitle={"BeiNg LarGer ThaN that of An IdentTitY."} />
-                {(urlParam.get("id") && visionCards.filter(card => card.id == urlParam.get("id")).length === 1)
-                    && <ModalPost card={visionCards.filter(card => card.id == urlParam.get("id"))[0]} parentId="vision"
-                        closeButtonHref={`/blog#vision`}
-                        isOpen={isOpen}
-                        onClose={onClose} />}
+                <CardCarousalContainer
+                    footerButtonHandleClick={handleClick} cards={visionCards}
+                    containerTitle={"Vision"}
+                    subTitle={"BeiNg LarGer ThaN that of An IdentTitY."}
+                />
             </Box>
 
             <Box id="mission">
-                <CardCarousalContainer cards={missionCards} containerTitle={"Mission"} subTitle={"ThE StORy wE waNNa TeLL"} />
-                {(urlParam.get("id") && missionCards.filter(card => card.id == urlParam.get("id")).length === 1)
-                    && <ModalPost card={missionCards.filter(card => card.id == urlParam.get("id"))[0]} parentId="mission"
-                        closeButtonHref={`/blog#mision`}
+                <CardCarousalContainer
+                    footerButtonHandleClick={handleClick}
+                    cards={missionCards} containerTitle={"Mission"} subTitle={"ThE StORy wE waNNa TeLL"} />
+            </Box>
+            <Box>
+
+                {modelPost
+                    && <ModalPost card={modelPost}
+                        closeButtonHref={`/blog#${modelPost.groupId}`}
                         isOpen={isOpen}
                         onClose={onClose} />}
             </Box>
