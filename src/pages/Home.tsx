@@ -7,7 +7,7 @@ import { mainPageIntroduction, missionCards, visionCards } from "../data/data";
 import IEngg from "../components/IE";
 import blossomintoinnerfreedom from '../resources/images/blossomintoinnerfreedom.png'
 import { primaryColor } from "../config";
-import { AbsoluteCenter, Card, CardBody, Divider } from "@chakra-ui/react";
+import { AbsoluteCenter, Box, Card, CardBody, Divider } from "@chakra-ui/react";
 
 export default function Home() {
     return (
@@ -23,10 +23,14 @@ export default function Home() {
             </Card>
 
             <IEngg id={"ie-introduction"} />
-            <CardCarousalContainer cards={visionCards} containerTitle={"Vision"} />
+            <Box id={"vision"}>
+                <CardCarousalContainer cards={visionCards} containerTitle={"Vision"} />
+            </Box>
             <br />
             <br />
-            <CardCarousalContainer cards={missionCards} containerTitle="Mission" />
+            <Box id='mission'>
+                <CardCarousalContainer cards={missionCards} containerTitle="Mission" />
+            </Box>
         </StickyNavAndFooter>
     )
 }

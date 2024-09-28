@@ -11,6 +11,7 @@ import ExperiencesPage from "./pages/ExperiencesPage";
 
 const router = createBrowserRouter([
   {'path': '/', element: <Home />},
+  {'path': '/home', element: <Home />},
   {'path': '/about', element: <About />},
   {'path': '/blog', element: <BlogPage />},
   {'path': '/homeschool', element: <HomeSchool />},

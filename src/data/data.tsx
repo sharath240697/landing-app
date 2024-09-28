@@ -623,24 +623,23 @@ export const iEExperiences = [{
 export const libraryWeHaveBooks = (<Box
     width={{ base: "100%", lg: "40vw" }}
     maxW={{ base: "100%", lg: "50rem" }}
-    h={{base:"16rem", lg:"20rem"}}
+    h={{ base: "16rem", lg: "20rem" }}
 >
     <Box className="heading" mt="1rem">
         <Heading color={primaryColor} textAlign={"center"} pb={"1rem"}>We Have Books!</Heading>
     </Box>
 
-    <Box textAlign={"justify"} color={secondaryColorTwo} h={{base:"10rem"}} alignContent="center" overflow={"scroll"} >
+    <Box textAlign={"justify"} color={secondaryColorTwo} h={{ base: "10rem" }} alignContent="center" overflow={"scroll"} >
         <Text>
-            Two generations ago a picture of a family would be that of a honeycomb;
-            today it’s a struggle to trust anyone! and consequences are innumerable
-            but one that needs imminent attention is mental health crisis individuals
-            are struggling through in various levels.
+            yeah, Of All sorts. Children stroy books, Novels, a few Professional Academic one's, Self Help and of course Spiritual books.
         </Text>
 
         <Text>
-            &nbsp; &nbsp; &nbsp; &nbsp; From joint family to suicide due to loneliness, stress
-            and fear of failures; From caring community based society to capitalist, competitive,
-            jealousy; Are we progressing or regressing?
+            &nbsp; &nbsp; &nbsp; &nbsp; we have a small, quite reading space for you to pick any of the book and immerse yourself into it.
+            It's also allowed to take books with you on individual basis after checking with the admin
+            <br />
+            <br />
+            We organise reading sessions as well, please contact admin for more details.
         </Text>
     </Box>
 </Box>)
@@ -648,24 +647,25 @@ export const libraryWeHaveBooks = (<Box
 export const libraryWeAcceptBooks = (<Box
     width={{ base: "100%", lg: "40vw" }}
     maxW={{ base: "100%", lg: "50rem" }}
-    h={{base:"16rem", lg:"20rem"}}
+    h={{ base: "16rem", lg: "20rem" }}
 >
     <Box className="heading" mt="1rem">
         <Heading color={primaryColor} textAlign={"center"} pb={"1rem"}>Still We Collect Books!</Heading>
     </Box>
 
-    <Box textAlign={"justify"} color={secondaryColorTwo} h={{base:"10rem"}} alignContent="center" overflow={"scroll"} >
+    <Box textAlign={"justify"} color={secondaryColorTwo} h={{ base: "10rem" }} alignContent="center" overflow={"scroll"} >
         <Text>
-            Two generations ago a picture of a family would be that of a honeycomb;
-            today it’s a struggle to trust anyone! and consequences are innumerable
-            but one that needs imminent attention is mental health crisis individuals
-            are struggling through in various levels.
+            As the saying goes "Half knowledge is dangerous" and the cure for it is not ignorance but more knowledge!
         </Text>
 
         <Text>
-            &nbsp; &nbsp; &nbsp; &nbsp; From joint family to suicide due to loneliness, stress
-            and fear of failures; From caring community based society to capitalist, competitive,
-            jealousy; Are we progressing or regressing?
+            &nbsp; &nbsp; &nbsp; &nbsp; We take in any books that you think is worthy of attention and spreads good will
+            in society; of course it has to be in a readable condition.
+        </Text>
+        <br />
+        <Text >
+            Please drop the books to us personally or mail it to our
+            <Box as='a' href='/library#contactUs' color={primaryColor}> location.</Box>
         </Text>
     </Box>
 </Box>)

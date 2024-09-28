@@ -1,8 +1,9 @@
 import React from 'react'
-import { Box, useBreakpointValue } from '@chakra-ui/react'
+import { Box } from '@chakra-ui/react'
 import Slider from 'react-slick'
 import { RightCarouselArrow, LeftCarouselArrow } from './CarouselArrows'
 import { CarouselsProps_t } from './carousalTypes'
+import { maxWidth } from '../../config'
 
 
 
@@ -61,7 +62,7 @@ export default function Carousel({ cards,
         <Box position={containerStyles.position}
             height={containerStyles.height}
             minHeight={containerStyles.minHeight}
-            maxW={"90rem"}
+            maxW={maxWidth}
             width={containerStyles.width}
             overflow={containerStyles.overflow}
             zIndex={containerStyles.zIndex}

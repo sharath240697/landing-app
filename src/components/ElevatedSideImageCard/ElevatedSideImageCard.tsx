@@ -19,12 +19,12 @@ export default function ElevatedSideImageCard({ img, title, subtitle, shortConte
     const { isOpen, onToggle } = useDisclosure()
 
     return (
-        <Box maxW={"40rem"}>
+        <Box maxW={"70rem"}>
             <Box alignSelf={"center"}>
                 <Box
                     maxH={{ base: "auto", lg: "25rem" }}
                     w={{ base: "auto", lg: "40rem" }}
-                    maxW={{ base: "auto", lg: "40rem" }}
+                    maxW={{ base: "auto", lg: "50rem" }}
                     h={{ base: "auto", lg: "25rem" }}
                     minW={{ base: "auto", lg: "40rem" }}
                     title={content ? hoverTitle : undefined}
@@ -33,7 +33,7 @@ export default function ElevatedSideImageCard({ img, title, subtitle, shortConte
                     <Box
                         h={{ base: "12rem", md: "15rem", lg: "18rem" }}
                         w={{ base: "12rem", md: "15rem", lg: "18rem" }}
-                        ml={{ base: "1rem", md: "8rem", lg: "1rem" }}
+                        ml={{ base: "1rem", md: "6rem", lg: "1rem" }}
                         position={"absolute"}
                         zIndex={1}
                         backgroundImage={img}
