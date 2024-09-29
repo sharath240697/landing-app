@@ -7,7 +7,6 @@ import { PhoneIcon } from "@chakra-ui/icons";
 
 
 
-
 export default function ResponsiveFooter() {
 
     const footerExplore = (
@@ -18,18 +17,16 @@ export default function ResponsiveFooter() {
             <br />
             <br />
             <List display={{ md: "flex", lg: "block" }} alignContent={"space-evenly"} >
-                <ListItem ><Box ml={"1rem"} as='a' href='/#vision' >VISION  </Box></ListItem>
-                <ListItem ><Box ml={"1rem"} as='a' href='/#mission' > MISSION  </Box></ListItem>
-                <ListItem ><Box ml={"1rem"} as='a' href='/library' >LIBRARY  </Box></ListItem>
-                {/* <ListItem ><Box ml={"1rem"} as='a' href='/our-experiences' > EXPERIENCES  </Box></ListItem>
-                <ListItem ><Box ml={"1rem"} as='a' href='/blog' > BLOG  </Box></ListItem> */}
+                <ListItem ><Box ml={{ md: "1rem" }} as='a' href='/#vision' >VISION </Box></ListItem>
+                <ListItem ><Box ml={{ md: "1rem" }} as='a' href='/#mission' > MISSION </Box></ListItem>
+                <ListItem ><Box ml={{ md: "1rem" }} as='a' href='/library' >LIBRARY </Box></ListItem>
             </List>
         </Box>
     )
 
     const footerAboutUs = (
         <Box className="footer__aboutus" padding={'1rem'}>
-            <Heading as={'a'} href="/"> About US</Heading>
+            <Heading as={'a'} href="/" > About US</Heading>
             <br />
             <Text>A Community prioritizing human wellbeing in its truest essesence.</Text>
             <br />
@@ -44,7 +41,6 @@ export default function ResponsiveFooter() {
                     <Box color={secondaryColorOne}
                         fontWeight={'bold'}
                         as={'a'} href="/blog"> read about us!</Box></Text>
-
 
                 <Box className="footer__find-us--social_icon"
                     display={{ base: 'flex' }}
@@ -64,7 +60,7 @@ export default function ResponsiveFooter() {
     )
 
     const contactUs = (
-        <Box pt={'1rem'} id='contactUs'>
+        <Box padding={'1rem'} id='contactUs'>
             <Heading fontSize={headingSecondaryFont}>Let's Meet & Mingle</Heading>
             <br />
             <Box display={"flex"} >
@@ -81,21 +77,21 @@ export default function ResponsiveFooter() {
                 <Box alignContent={"center"} pr="0.5rem">
                     <BiLogoGmail />
                 </Box>
-                <Text>  swadharmaspandana@gmail.com </Text>
+                <Text> swadharmaspandana@gmail.com </Text>
             </Box>
 
         </Box>)
 
     const siteCopyRightTerms = (<Box className='site__copyright-terms'
         display={{ sm: 'flex' }}
-        padding={'1rem'}
-        pl={0}
+        padding={'2rem'}
+        paddingX={{ '2xl': '10rem' }}
         justifyContent={'space-between'}
         height={'auto'}
         textAlign={'justify'}
         fontSize={{ base: '1rem' }} >
-        <Text>2024 &copy; All Rights Reserved | <Link href="#">Terms of Service</Link>
-        </Text>
+        <Text>2024 &copy; All Rights Reserved </Text>
+        <Link href="#">Terms of Service</Link>
     </Box>
 
     )
@@ -109,7 +105,7 @@ export default function ResponsiveFooter() {
                     flexDirection={{ md: 'row' }}
                     backgroundColor={primaryColor}
                     justifyContent={'space-around'}
-                    color={'white'}
+                    color={'whitesmoke'}
                     height={'auto'}
                     width={{ base: "100vW" }}
                     wordBreak={'break-word'}
@@ -119,18 +115,13 @@ export default function ResponsiveFooter() {
                     maxW={maxWidth}
                 >
                     {footerAboutUs}
-                    <hr style={{ color: 'coral' }} />
                     {footerExplore}
-                    <hr style={{ color: 'coral' }} />
-                    <br /><br />
                     {contactUs}
 
                 </Box>
             </Box>
-            <Box display={"flex"} justifyContent={"center"}  >
-                <Box display={"flex"} alignItems={"flex-start"} w={maxWidth}>
-                    {siteCopyRightTerms}
-                </Box>
+            <Box>
+                {siteCopyRightTerms}
             </Box>
         </>
     )
