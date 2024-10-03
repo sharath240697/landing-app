@@ -1,5 +1,5 @@
 import { Box, Button, Card, Heading, Text } from "@chakra-ui/react";
-import { headingPrimaryFont, headingSecondaryFont, primaryColor, secondaryColorTwo, secondaryFontSize, smallFontSize } from "../config";
+import { headingPrimaryFont, headingSecondaryFont, primaryColor, secondaryColorOne, secondaryColorTwo, secondaryFontSize, smallFontSize } from "../config";
 import { Author, ItalicText } from "../components/CustomUtilComponents";
 import coulditbeeasy from '../resources/images/coulditbeeasy.png'
 import ultimatefreedom from '../resources/images/ultimatefreedom.png'
@@ -9,6 +9,8 @@ import spreadingjoy from '../resources/images/spreadingjoy.png'
 import intelligence from '../resources/images/intelligence.png'
 import me from '../resources/images/me.png'
 import read from '../resources/images/read.jpeg'
+import foodWastage from '../resources/images/foodWastage.jpg'
+import suicideprevention from '../resources/images/suicideprevention.png'
 
 const visionOneArticle = <>
     <Text color={"black"}>
@@ -228,6 +230,223 @@ const visionThreeArticle = <>
     </Text>
 </>
 
+const missionOneArtice = <>
+    <Text>
+        The education in western countries has evolved and skills such as carpentry, cooking, archery, swimming etc are part of the curriculum
+        but why are we stuck in our mediocre idea of modern western education?
+    </Text>
+    <Text>
+        &nbsp; &nbsp; &nbsp; &nbsp;
+        The western education is steadily going back to the template of traditional Indian education system baring the ignorance of why it was so in our culture;
+        they think it's their invention.
+    </Text>
+    <br />
+
+    <Text>
+        Anyway, these essential skills are so valued and ingrained in the current western societal structure that they are treated equal to any other profession.
+        In fact most tend to learn and do it on their own rather than spending a hefty price in it, but why are we stuck in our prejudice that being employed is
+        the only respectable profession?
+    </Text>
+    <Text>
+        &nbsp; &nbsp; &nbsp; &nbsp;
+        Looking back at our history and heritage if we observe carefully it is pleanty evident that what flourished and made our culture, country great was the
+        Entrepreneurial attitude, micro, distributed markets and economy flourishing in the melting pot of diversity,
+        in contrast to the capitalism we are heading towards.
+    </Text>
+    <br />
+
+    <Text>
+        The generation of population in urban has almost no insight on any of the things other than academics, job hunt, living pay check to pay check, indulging
+        in weekend parties and receding capability to handle stress, challenges and disruption.
+    </Text>
+    <Text>
+        &nbsp; &nbsp; &nbsp; &nbsp;
+        To speak of my own experience I never found the academic rat race exciting, in fact it was unnecessary pressure, but got through it till masters with
+        attitude that I don't have any other choice. Even now after having a lot of exposure to various things and mustering up courage to step outside
+        of the social norm, all i have faced is failures.
+    </Text>
+    <br />
+    <Text>
+
+        Failures in various dimensions such as emotional, societal etc., True one can't succeed in a single try or with breeze but then why has it been made
+        such that failure is the end of life? why does our society measures success or failure in comparison to others? or sets a standard on what success or failure
+        is?
+    </Text>
+    <Text>
+        &nbsp; &nbsp; &nbsp; &nbsp;
+        Why is our society not inclusive of failure in its structure but rather exclusive, absuvie of failures, making individuals dare not even to try?
+        If the so called society, collective human consciousness smothers creativity and love on each and every step how can we and our future generation have
+        well being while dancing on the palms of few corporate gaints pre occupied, obsessed with their own limitations, limited idea of well being?
+    </Text>
+    <br />
+
+    <Text>
+        Youth, child suicide rate due to academic pressure, unemployment, relationship failure is proliferating! why are they feeling abandoned?
+        why is it ending life or mediocre life would even seem like an option?
+    </Text>
+    <Text>
+        &nbsp; &nbsp; &nbsp; &nbsp;
+        isn't society meant to be inclusive? having place for every kind of unique life rather than serving single interest?
+    </Text>
+    <br />
+
+    <Text color={secondaryColorTwo}>
+        This is an attempt to envision and take a step towards inclusive, learning environment for individuals, an attempt to explore life individually,
+        totally with everyone an attempt towards true melting pot of diversity.
+    </Text>
+</>
+
+const missionTwoArticle = (<>
+    <Text>
+        In japan, KFC a fast food chain brand has been made synonymous with christmas itself, "Kentucky is Christmas" they say, and for a matter of fact
+        every one knows its not! well at least the generations before KFC's establishment and its raise in popularity are aware of the fact, but the younger
+        generation does actually think Kentucky is Christmas! not Jesus Christ but Kentucky is!
+    </Text>
+    <Text textAlign={"center"} color={secondaryColorTwo}>
+        How did it come to this?!
+    </Text>
+    <Text textAlign={"center"}>
+        Isn't it the same as how we came to believe money, car, house etc etc is happiness?
+    </Text>
+    <br />
+
+    <Text>
+        Its a simple observation, that thought, emotion, feelings and of course happiness originates from within but most of us are convinced that it is
+        something to be chased after rather than looked at, or be with what already is. Sure its not a matter of one can or can't, want or don’t, one's capable or not but the conglomeration of situations and the amalgamation of boundaries;
+        of course physical boundaries of various kinds but mostly psychological.
+    </Text>
+    <br />
+
+    <Text>
+        Only a man who doesn't know hunger is capable of preaching to a person dying of hunger, and treating food like a commodity.
+    </Text>
+
+
+    <Box display={"flex"} flexDir={{ base: "column", md: "row" }} justifyContent={"space-evenly"}>
+        <Box display={"flex"} flexDirection={"column"} height={{ base: "18rem" }} width={{ base: "full", md: "15rem", lg: "20rem" }}
+            cursor={"pointer"} as="a"
+            href={"https://www.unep.org/news-and-stories/press-release/world-squanders-over-1-billion-meals-day-un-report"}
+            target="_blank">
+            <Box height={{ base: "15rem" }} width={"full"}
+                backgroundImage={foodWastage}
+                backgroundSize={"30rem"}
+                bgPos={"50%"}
+                backgroundRepeat={"no-repeat"}
+                textAlign={"center"}
+            />
+            <Box textAlign={"center"}>How much Food we waste?</Box>
+        </Box>
+
+        <Box display={"flex"} flexDirection={"column"} height={{ base: "18rem" }} width={{ base: "full", md: "15rem", lg: "20rem" }}
+            cursor={"pointer"} as="a"
+            href={"https://www.who.int/news-room/fact-sheets/detail/suicide"}
+            target="_blank">
+            <Box height={{ base: "15rem" }} width={"full"}
+                backgroundImage={suicideprevention}
+                backgroundSize={"18rem"}
+                bgPos={"50%"}
+                backgroundRepeat={"no-repeat"}
+                textAlign={"center"}
+            />
+            <Box textAlign={"center"}>How many are killing oneself?</Box>
+        </Box>
+    </Box>
+
+    <Text>
+        Only a man deprived of clarity can think there can be fulfillment in division and walling up inside one's psychological structure and identities.
+        Only a man who doesn't know the joy of life can be trapped in the pressure of education, pleasure, and pain of capitalism.
+    </Text>
+    <br />
+    <Text textAlign={"center"} color={secondaryColorTwo}>
+        Only a man who is not aware of one who draws this breath can be afraid of death
+    </Text>
+    <br />
+    <Text>
+        The fulfillment of of life lies in addressing these situation not as a part but as a whole in whatever the capacity possible subjective
+        to time, doesn’t it?
+    </Text>
+    <br />
+    <Box as='i' textAlign={"center"} color={secondaryColorTwo}>
+        <Text>
+            Sun burns for naught,<br />
+            yet is a reason for life; <br />
+            Wind blows with no obligation,<br />
+            yet life breaths into ecstasy; <br />
+            Water flows with no agenda,<br />
+            yet merges & becomes everything; <br />
+            Worm needs no harvest,<br />
+            yet ploughs the soil; <br />
+            Flower possess no fragrance,<br />
+            yet blooms; <br />
+            <br />
+            When everything are in action, inclusive of existence; <br />
+            what else action of self can be?
+        </Text>
+    </Box>
+</>)
+
+const missionThreeArticle = (<>
+    <Text textAlign={"center"} color={secondaryColorTwo}>
+        The saturation of having, the limitation of doing, without them how can one arrive to seek the being?
+    </Text>
+    <br />
+
+    <Text>
+        There's an order to everything unless its true nature is experienced in whole, which is always cyclical. Once the cyclical nature of a process
+        is in experience, the order which seemed like a logical explanation and understanding feels like a farce!
+    </Text>
+    <br />
+
+    <Text>
+        It's like knowing the truth that there can't be water without rain unless one enquires the nature of the process of the rain.
+        Once the whole process of water cycle is in perception the truth that rain is source of water falls apart but would it make rain being a source of
+        water a lie? Does it?
+    </Text>
+    <Text>
+        &nbsp; &nbsp; &nbsp; &nbsp;
+        Though it doesn't, it also makes one thing apparent, that the rain being the medium is not the origin! Our understanding of the source was mere
+        expression of the origin that lays uninquired, unseen, waiting to be uncovered and experienced.
+    </Text>
+    <br />
+
+    <Text textAlign={"center"} color={secondaryColorTwo}>
+        The happiness of having, a mere expression of the source isn't a lie, but is it the origin?
+    </Text>
+    <br />
+
+    <Text wordBreak={"break-word"} overflowWrap={"break-word"} >
+        Having tasted the expression isn't the science and advancement means knowing its origin within oneself?
+        <br /> <br />
+        Like tracing the flow of the water, which illuminates the nature of the cycle when its destination is discovered;
+        Our mission is, doing what's necessary to set the stage and create the ambiance for more and more people to see beyond
+        <Box color={secondaryColorOne}
+            fontWeight={'bold'}
+            as={'a'} href="/blog?id=vision_one"> "Having"</Box>
+        and join together in a journey to explore life in its totality to deepen the perception on the the cycle of life and death!
+    </Text>
+    <br />
+
+    <Text>
+        Though our "ithihasa", the rich history, whihc seem like mixture of many things, in all its essence is just an attempt to convey a single fact;
+        To put it in words relevant to today's world by borrowing the words of swami vivekananda,
+    </Text>
+    <br />
+    <Text textAlign={"center"} color={secondaryColorTwo}>
+        "The advancement of human civilization is not in hoarding material wealth  <br />
+        cooping up in the concrete cities, closed of to the nature <br />
+        but in understanding the human senses, perception <br />
+        and reaching the epitome of understanding <br />
+        or rather<br />
+        in experiencing this phenomenon we call life." <br />
+    </Text>
+    <br />
+
+    <Text textAlign={"center"}>
+        The drawer of this breath, the ultimate expression of existence, the origin;  isn't that a joy?
+    </Text>
+    {/* (links to old age home & support, retirement activities - teaching, gardening, cooking? supporting others? etc etc) */}
+</>)
+
 
 const visionBlogHref = {
     one: "/blog?id=vision_one",
@@ -342,7 +561,7 @@ const missionOne = {
     "imageAlt": "reap what you sow Image source: https://www.instagram.com/isha.foundation/",
     "body": {
         "title": "Community to nurture Life In Existentiality",
-        "content": "Looking back at our history & Heritage, the entrepreneurial attitude, micro, distributed markets & economy flourished  in the melting pot of diversity, in contrast to the capitalism....",
+        "content": missionOneArtice,
         "shortContent": "Looking back at our history & Heritage, the entrepreneurial attitude, micro, distributed markets & economy flourished  in the melting pot of diversity, in contrast to the capitalism...."
     },
     "footer": "How?",
@@ -367,7 +586,7 @@ const missionTwo = {
     "imageAlt": "save soil Image source: https://www.instagram.com/isha.foundation/",
     "body": {
         "title": "Doing What Really Matters To Oneself & Life Around",
-        "content": "Only a Person who don't know hunger is capable of treating food as a commodity, only a man without clarity can imagine fulfillment in division...",
+        "content": missionTwoArticle,
         "shortContent": "Only a Person who don't know hunger is capable of treating food as a commodity, only a man without clarity can imagine fulfillment in division..."
     },
     "footer": "What?",
@@ -392,7 +611,7 @@ const missionThree = {
     "imageAlt": "spreading joy Image source: https://www.instagram.com/isha.foundation/",
     "body": {
         "title": "Discovering the JoY of Being",
-        "content": "Doing what's needed to set the stage and create the ambiance to go beyond having; towards exploration of life in its totality to ...",
+        "content": missionThreeArticle,
         "shortContent": "Doing what's needed to set the stage and create the ambiance to go beyond having; towards exploration of life in its totality to ..."
     },
     "footer": "Being?",

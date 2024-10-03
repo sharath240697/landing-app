@@ -17,10 +17,10 @@ export default function ResponsiveFooter() {
             <Heading fontSize={headingSecondaryFont} as={'b'} > Explore Our</Heading>
             <br />
             <br />
-            <List display={{ md: "flex", lg: "block" }} alignContent={"space-evenly"} >
-                <ListItem ><Box ml={"1rem"} as='a' href='/#vision' >VISION  </Box></ListItem>
-                <ListItem ><Box ml={"1rem"} as='a' href='/#mission' > MISSION  </Box></ListItem>
-                <ListItem ><Box ml={"1rem"} as='a' href='/library' >LIBRARY  </Box></ListItem>
+            <List >
+                <ListItem ><Box as='a' href='/#vision' >VISION  </Box></ListItem>
+                <ListItem ><Box as='a' href='/#mission' > MISSION  </Box></ListItem>
+                <ListItem ><Box as='a' href='/library' >LIBRARY  </Box></ListItem>
                 {/* <ListItem ><Box ml={"1rem"} as='a' href='/our-experiences' > EXPERIENCES  </Box></ListItem>
                 <ListItem ><Box ml={"1rem"} as='a' href='/blog' > BLOG  </Box></ListItem> */}
             </List>
@@ -64,7 +64,7 @@ export default function ResponsiveFooter() {
     )
 
     const contactUs = (
-        <Box pt={'1rem'} id='contactUs'>
+        <Box p={'1rem'} id='contactUs'>
             <Heading fontSize={headingSecondaryFont}>Let's Meet & Mingle</Heading>
             <br />
             <Box display={"flex"} >
@@ -72,11 +72,11 @@ export default function ResponsiveFooter() {
                     <ImLocation />
                 </Box>
                 <Box>
-                    #1308, 1st cross, 6th main, HMT Layout Bangalore 560073.
+                    #000, 0th cross, 0th main, HMT Layout Bangalore 560073.
                 </Box>
             </Box>
             <br />
-            <Text><PhoneIcon /> +918050976844 </Text>
+            <Text><PhoneIcon /> +91 9986216387 </Text>
             <Box display={"flex"} >
                 <Box alignContent={"center"} pr="0.5rem">
                     <BiLogoGmail />
@@ -109,7 +109,7 @@ export default function ResponsiveFooter() {
                     flexDirection={{ md: 'row' }}
                     backgroundColor={primaryColor}
                     justifyContent={'space-around'}
-                    color={'white'}
+                    color={'whitesmoke'}
                     height={'auto'}
                     width={{ base: "100vW" }}
                     wordBreak={'break-word'}
@@ -122,7 +122,6 @@ export default function ResponsiveFooter() {
                     <hr style={{ color: 'coral' }} />
                     {footerExplore}
                     <hr style={{ color: 'coral' }} />
-                    <br /><br />
                     {contactUs}
 
                 </Box>

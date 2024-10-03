@@ -60,8 +60,8 @@ export default function ElevatedCardCarousal({ elevatedCards, containerTitle, su
         ]
     } }: CardCarousalProps_t) {
     const carouselItems = elevatedCards.map(card => (
-        <Box maxW={"90rem"} pl={{"3xl": "20rem"}}>
-            <ElevatedSideImageCard key={card.title} img={card.img} title={card.title} subtitle={card.subtitle}
+        <Box maxW={"90rem"} pl={{"3xl": "20rem"}} key={card.title}>
+            <ElevatedSideImageCard  img={card.img} title={card.title} subtitle={card.subtitle}
             imgAlt={card.imgAlt} hoverTitle={card.hoverTitle}
             shortContent={card.shortContent} content={card.content} 
             className="elevated-card"/>

@@ -37,13 +37,13 @@ export default function ModalPost({ card, onClose, isOpen, closeButtonHref }: Po
                         >
                             <Box height={{ base: "15rem", md: "30rem" }} width={"full"} overflow={"hidden"}
                                 backgroundImage={card.image}
-                                backgroundSize={"30rem"}
+                                backgroundSize={{base:"15rem", md:"30rem"}}
                                 bgPos={"50%"}
                                 backgroundRepeat={"no-repeat"}
                                 textAlign={"center"}
-                            >
-                                {/* <img src={card.image} alt={card.imageAlt} height={"100%"} width={"100%"} object-fit="contain" /> */}
-                            </Box>
+                            />
+                               
+                            
                             <br />
                             <Box >
                                 <Text textAlign="center" fontSize={headingTertiaryFont} color={secondaryColorTwo}>
