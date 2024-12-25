@@ -31,7 +31,7 @@ export default function ResponsiveFooter() {
         <Box className="footer__aboutus" padding={'1rem'}>
             <Heading as={'a'} href="/"> About US</Heading>
             <br />
-            <Text>A Community prioritizing human wellbeing in its truest essesence.</Text>
+            <Text>A Community prioritizing human wellbeing in its truest essence.</Text>
             <br />
             <Box className="footer__find-us">
                 <Box fontSize={headingTertiaryFont}

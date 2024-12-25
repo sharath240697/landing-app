@@ -21,16 +21,16 @@ export default function ResponsiveNavBar({ navItems, sticky }: NavProps_t) {
     // https://v2.chakra-ui.com/docs/styled-system/color-mode  // color - #cd6529
     const bg = useColorModeValue('#E9884f', '#BF4803');
 
-    const stickyHeight = useBreakpointValue({base:"15vh", "2xl":"30vh"})
+    const stickyHeight = useBreakpointValue({ base: "15vh", "2xl": "30vh" })
 
     return sticky ? (
         <Box position={"absolute"} zIndex={1} height={stickyHeight} m={0}>
             <Box position={"sticky"}
                 zIndex={0}
-                display={"block"}
                 minHeight={"5rem"}
                 height={"10vh"}
-                width={{base:"100vW", "2xl":maxWidth}}
+                w={"100vW"}
+                maxW={{ base: "100vW", "2xl": maxWidth }}
                 top={0}
                 left={0}
                 className='nav-bar'>
@@ -42,7 +42,8 @@ export default function ResponsiveNavBar({ navItems, sticky }: NavProps_t) {
         top={0}
         minHeight={"5rem"}
         height={"10vh"}
-        width={{base:"100vW", "2xl":maxWidth}}
+        w={"100vW"}
+        maxW={{ base: "100vW", "2xl": maxWidth }}
         className='nav-bar'><NavBar navItems={navItems} />
     </Box>
 }
@@ -58,18 +59,18 @@ function NavBar({ navItems }: NavProps_t) {
                 py={{ base: 2 }}
                 px={{ base: 10 }}
                 borderColor={useColorModeValue('gray.200', 'gray.900')}
-                align={'center'} 
-                overflow={{sm:"scroll", lg:"hidden"}}
+                align={'center'}
+                overflow={{ sm: "scroll", lg: "hidden" }}
                 sx={{
                     '&::-webkit-scrollbar': {
-                      width: '0.1px',
+                        width: '0.1px',
                     }
-                  }}
-                >
+                }}
+            >
 
 
                 <Flex flex={{ base: 1 }} align={"center"} justifyContent={'space-between'} >
-                    
+
                     <Box cursor={"pointer"} as="a" href='/' minW={"5rem"}>
                         <img src="https://upload.wikimedia.org/wikipedia/en/6/6b/Terrestrial_globe.svg" height={"90rem"} width={"90rem"} />
                     </Box>

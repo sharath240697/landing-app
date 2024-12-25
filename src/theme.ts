@@ -2,11 +2,15 @@
 
 // 1. import `extendTheme` function
 import { extendTheme, ThemeConfig } from '@chakra-ui/react'
+import CustomCardTheme from '@sharath240697/sds-ui/dist/components/Card/CardTheme'
+// import { sdsCardTheme } from '@sharath240697/sds-ui'
+// import { sdsCardTheme, sdsTheme } from '@sharath240697/sds-ui'
 
 // 2. Add your color mode config
 const config: ThemeConfig = {
   initialColorMode: 'light',
   useSystemColorMode: true,
+  
 }
 
 const breakpoints = {
@@ -15,12 +19,17 @@ const breakpoints = {
   md: '48em', // ~768px
   lg: '68.75em', // ~992px
   xl: '80em', // ~1280px
-  '2xl': '96em',
+  '2xl': '100em',
   '3xl': '125em',
 }
 
+// const sdsThemeUpdate = {...sdsTheme, config}
+
 // 3. extend the theme
 const theme = extendTheme({
+  components: {
+    CustomCard: CustomCardTheme,
+  },
   config,
   styles: {
     global: () => ({

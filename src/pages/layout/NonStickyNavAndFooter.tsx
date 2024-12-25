@@ -2,8 +2,9 @@
 import { PropsWithChildren } from 'react'
 import { Box } from "@chakra-ui/react";
 import { maxWidth} from "../../config";
-import ResponsiveNavBarContainer from '../../components/NavBar/ResponsiveNavBarContainer';
+import { NavBar } from '@sharath240697/sds-ui';
 import ResponsiveFooter from '../../components/Footer/ResponsiveFooter';
+import { NAV_ITEMS } from '../../data/data';
 
 
 export default function NonStickyNavAndFooter({ children }: PropsWithChildren) {
@@ -14,7 +15,8 @@ export default function NonStickyNavAndFooter({ children }: PropsWithChildren) {
             <Box maxW={maxWidth}
                 position={"relative"}
                 margin={"auto"} >
-                <ResponsiveNavBarContainer sticky={false} />
+                <NavBar navItems={NAV_ITEMS} sticky={false}
+                    maxWidth={maxWidth} logoUrl="https://upload.wikimedia.org/wikipedia/en/6/6b/Terrestrial_globe.svg" />
                 {children}
                 <br />
                 <br />

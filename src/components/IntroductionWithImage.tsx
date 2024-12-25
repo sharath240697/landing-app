@@ -49,7 +49,7 @@ export default function IntroductionWithImage({ img, children, id,
                 <>
                     <Box
                         width={{ base: "100%", lg: "40vw" }}
-                        height={{ base: "auto", md: "30rem" }}
+                        height={{ base: "20rem", md: "30rem" }}
                         
                         minW={{ base: "100%", lg: "10rem" }}
                         display={"flex"}

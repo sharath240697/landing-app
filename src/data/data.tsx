@@ -1,5 +1,5 @@
-import { Box, Button, Card, Heading, Text } from "@chakra-ui/react";
-import { headingPrimaryFont, headingSecondaryFont, primaryColor, secondaryColorOne, secondaryColorTwo, secondaryFontSize, smallFontSize } from "../config";
+import { Box, Heading, Text } from "@chakra-ui/react";
+import { headingPrimaryFont, headingSecondaryFont, primaryColor, secondaryColorOne, secondaryColorTwo, secondaryFontSize } from "../config";
 import { Author, ItalicText } from "../components/CustomUtilComponents";
 import coulditbeeasy from '../resources/images/coulditbeeasy.png'
 import ultimatefreedom from '../resources/images/ultimatefreedom.png'
@@ -11,6 +11,155 @@ import me from '../resources/images/me.png'
 import read from '../resources/images/read.jpeg'
 import foodWastage from '../resources/images/foodWastage.jpg'
 import suicideprevention from '../resources/images/suicideprevention.png'
+import { NavItem } from "../components/NavBar/NavBarTypes.ts/NavItem";
+
+export const NAV_ITEMS: Array<NavItem> = [
+    { label: "Home", href: '/' },
+
+    {
+        label: 'Inspiration',
+        children: [
+            {
+                label: 'Isha',
+                subLabel: 'Conscious Planet, Save Soil, Rally For Rivers...',
+                href: 'https://consciousplanet.org/en',
+                target: "_blank"
+            },
+            {
+                label: 'J KrishnaMurti',
+                subLabel: 'To free the mind from all conditioning, you must see...',
+                href: 'https://www.jkrishnamurti.org/',
+                target: "_blank"
+            },
+        ],
+    },
+    {
+        label: 'Learn *',
+        children: [
+            {
+                label: 'Library',
+                subLabel: 'Books are a great companion...',
+                href: '/library',
+            },
+            // {
+            //     label: 'Of Age Learning Center',
+            //     subLabel: 'Does Learning ever end?',
+            //     href: '/#',
+            // },
+            // {
+            //     label: 'Software Engineering',
+            //     subLabel: 'Intern, Volunteer',
+            //     href: '/softwaresystems',
+            // },
+            // {
+            //     label: 'Home School (Coming soon...)',
+            //     subLabel: 'The way of life...',
+            //     href: '/homeschool',
+            // },
+            // {
+            //     label: 'Yoga',
+            //     subLabel: 'Hatha Yoga, Dialogues, Coming Soon!',
+            //     href: '#',
+            // },
+
+            // {
+            //     label: 'Tutorials',
+            //     subLabel: 'Academic Support',
+            //     href: '#',
+            // },
+            // {
+            //     label: 'Languages',
+            //     subLabel: 'Coming Soon!',
+            //     href: '#',
+            // },
+            // {
+            //     label: 'Science & Arts',
+            //     subLabel: 'Instruments, Dance & ...',
+            //     href: '#',
+            // },
+            // {
+            //     label: 'Essentials',
+            //     subLabel: 'WoodWorking',
+            //     href: '#',
+            // },
+            // {
+            //     label: 'See more',
+            //     subLabel: "Coming soon!",
+            //     // 'Library, Tutorials, Science & Arts, Wood working'
+            //     href: '#',
+            // },
+        ],
+    },
+    // {
+    //     label: 'Join Us',
+    //     href: '#',
+    //     children: [
+    //         {
+    //             label: 'Club',
+    //             subLabel: 'Children, Adult, Retired, we all can learn! Coming Soon',
+    //             href: '#',
+    //         },
+    //         {
+    //             label: 'Volunteer',
+    //             subLabel: 'Be in touch with community; in other word Life! Coming Soon',
+    //             href: '#',
+    //         },
+    //         {
+    //             label: 'Upcoming Events',
+    //             subLabel: 'Explore and Join us for a day! Coming Soon',
+    //             href: '#',
+    //         },
+    //         {
+    //             label: 'Join the cause',
+    //             subLabel: 'What do you care about? Coming Soon',
+    //             href: '#',
+    //         },
+    //     ],
+    // },
+    // {
+    //     label: 'Give Back',
+    //     href: '#',
+    //     children: [
+    //         {
+    //             label: 'Our Services',
+    //             // Event Management
+    //             subLabel: 'What we do to align with our values... Coming Soon',
+    //             href: '#',
+    //         },
+    //         {
+    //             label: 'Donate',
+    //             subLabel: 'Time or Money, Ideas or Resource, any difference? Coming Soon',
+    //             href: '#',
+    //         },
+    //     ],
+    // },
+    {
+        label: "People",
+        children: [
+            {
+                label: "Sharath",
+                subLabel: "DaReMo  <@ _  @>",
+                href: '/about',
+            }
+        ]
+    },
+    {
+        label: 'Blog',
+        href: '#',
+        children: [
+            {
+                label: 'SwaDharma Spandana',
+                subLabel: 'What, Why, How, Who? Know Us!',
+                href: '/blog',
+            },
+            {
+                label: 'Our Experiences',
+                subLabel: 'Events, News Letters Coming Soon',
+                href: '/our-experiences',
+            },
+        ],
+    }
+]
 
 const visionOneArticle = <>
     <Text color={"black"}>
@@ -433,11 +582,11 @@ const missionThreeArticle = (<>
     <br />
     <Text textAlign={"center"} color={secondaryColorTwo}>
         "The advancement of human civilization is not in hoarding material wealth  <br />
-        cooping up in the concrete cities, closed of to the nature <br />
+        or congregating in the concrete cities, closed of to the nature, and living foolish life <br />
         but in understanding the human senses, perception <br />
         and reaching the epitome of understanding <br />
         or rather<br />
-        in experiencing this phenomenon we call life." <br />
+        in experiencing this phenomenon we call life or truth." <br />
     </Text>
     <br />
 

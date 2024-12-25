@@ -1,9 +1,8 @@
-import ResponsiveNavBarContainer from "../components/NavBar/ResponsiveNavBarContainer";
 import IntroductionWithImage from "../components/IntroductionWithImage";
 import MainImageCarousel from "../components/MainImageCarousel";
 import StickyNavAndFooter from "./layout/StickyNavAndFooter";
 import { libraryMainBlog, libraryPageIntroduction, libraryWeAcceptBooks, libraryWeHaveBooks } from "../data/data";
-import { Box, Button, Card, CardBody, CardHeader, Heading, Text, useBreakpointValue, useDisclosure } from "@chakra-ui/react";
+import { Box, Button, Card, CardBody, CardHeader, Text, useBreakpointValue, useDisclosure } from "@chakra-ui/react";
 import read from '../resources/images/read.jpeg'
 import { headingPrimaryFont, primaryColor, secondaryColorTwo } from "../config";
 import wehavebooks from '../resources/images/wehavebooks.jpg'
@@ -22,7 +21,6 @@ export default function Library() {
 
     return (
         <StickyNavAndFooter>
-            <ResponsiveNavBarContainer />
             <MainImageCarousel />
             <IntroductionWithImage img={read}>
                 {libraryPageIntroduction}

@@ -1,4 +1,3 @@
-import ResponsiveNavBarContainer from "../components/NavBar/ResponsiveNavBarContainer";
 import SelfIntroduction from "../components/SelfIntroduction";
 import NonStickyNavAndFooter from "./layout/NonStickyNavAndFooter";
 

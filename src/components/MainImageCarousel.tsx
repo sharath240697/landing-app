@@ -28,16 +28,12 @@ export default function MainImageCarousel() {
         zIndex: 0
     }
 
-    const boxtToBeRenderedH = useBreakpointValue({ base: "15rem", md: "35rem" })
-    const boxtToBeRenderedMinH = useBreakpointValue({ base: "10rem", md: "38rem" })
-    const boxtToBeRenderedMaxH = useBreakpointValue({ base: "40vh", md: "50vH" })
-
     const boxtToBeRendered = imageList.map((image, index) => (
         <Box
             key={index}
-            h = {boxtToBeRenderedH}
-            minH={boxtToBeRenderedMinH}
-            maxH={boxtToBeRenderedMaxH}
+            h = {{ base: "15rem", md: "35rem" }}
+            minH={{ base: "10rem", md: "38rem" }}
+            maxH={{ base: "40vh", md: "50vH" }}
             position="relative"
             overflow={"hidden"}
         >
