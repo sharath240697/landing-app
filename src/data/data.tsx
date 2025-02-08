@@ -1,4 +1,4 @@
-import { Box, Heading, Text } from "@chakra-ui/react";
+import { Box, Button, Flex, Heading, Text } from "@chakra-ui/react";
 import { headingPrimaryFont, headingSecondaryFont, primaryColor, secondaryColorOne, secondaryColorTwo, secondaryFontSize } from "../config";
 import { Author, ItalicText } from "../components/CustomUtilComponents";
 import coulditbeeasy from '../resources/images/coulditbeeasy.png'
@@ -34,12 +34,22 @@ export const NAV_ITEMS: Array<NavItem> = [
         ],
     },
     {
-        label: 'Learn *',
+        label: 'Explore *',
         children: [
+            {
+                label: 'Learn *',
+                subLabel: 'Keeping MIND Young!',
+                href: '/learn',
+            },
+            {
+                label: 'Professional Development',
+                subLabel: 'Moving on from Labour to Profession...',
+                href: '/learn/pd-support',
+            },
             {
                 label: 'Library',
                 subLabel: 'Books are a great companion...',
-                href: '/library',
+                href: '/learn/library',
             },
             // {
             //     label: 'Of Age Learning Center',
@@ -134,12 +144,12 @@ export const NAV_ITEMS: Array<NavItem> = [
     //     ],
     // },
     {
-        label: "People",
+        label: "Activities",
         children: [
             {
-                label: "Sharath",
-                subLabel: "DaReMo  <@ _  @>",
-                href: '/about',
+                label: "Our Life",
+                subLabel: "is the work we do!",
+                href: '/initiatives',
             }
         ]
     },
@@ -155,7 +165,17 @@ export const NAV_ITEMS: Array<NavItem> = [
             {
                 label: 'Our Experiences',
                 subLabel: 'Events, News Letters Coming Soon',
-                href: '/our-experiences',
+                href: '/blog/our-experiences',
+            },
+            {
+                label: 'The Way of Life',
+                subLabel: 'beyond physilogy & psychology',
+                href: '/blog/way-of-life',
+            },
+            {
+                label: 'Team',
+                subLabel: 'behind Swadharma Spandana',
+                href: '/blog/team-members',
             },
         ],
     }
@@ -266,19 +286,19 @@ const visionTwoArticle = <>
     <br />
     <Text>
         This is the question of the century. Though it’s not denied, it's also not accepted that Artificial Intelligence can be held accountable.
-        I mean how can humans can answer that, we still are hesitant to assume responsibility for our own mess!
+        I mean how can humans ever answer that, when we still are hesitant to assume responsibility for our own mess!
     </Text>
     <Text>
         &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-        Pun aside, there may be a lot of conflicting opinions on the whole state of affairs but it has made one things clear, the difference between
+        Pun aside, there may be a lot of conflicting opinions on the whole state of affairs but it has made one thing clear, the difference between
         intellect and intelligence. In crude terms  the only capability of AI is applying logic of “if”, “else If” and “else” on the given data
-        and the patterns are established by processing the memory of past to act in present, in reality; The present and the reality that audaciously
-        if not coincidentally, refuses to fit in any pattern.
+        and establishing the patterns by processing the memory of past to act in present, in reality; The present and the reality that coincidentally
+        if not audaciously, refuses to fit in any pattern.
     </Text>
     <br />
 
     <Text>
-        After millennium humanity is yet to discover the boundary of the universe and as if mockingly throwing cold water on the attempt, it seems like
+        After millennium humanity is yet to discover the boundary of the universe and as if mockingly throwing cold water on an attempt, it seems like
         universe is ever expanding, as it expands birthing possibilities, scenarios, if, else’s; so will it be ever possible to contain ever expanding,
         seeming living entity that’s growing into patterns?
     </Text>
@@ -318,7 +338,7 @@ const visionTwoArticle = <>
     <Text textAlign={"center"} >Which already exists! </Text>
     <br />
     <Text>
-        Isn’t this the greatest, most appropriate time when AI is understood, when intellect is at its peak and  sharpest,
+        Isn’t this the greatest, most appropriate time, when AI is understood, when intellect is at its peak and  sharpest,
         to embark on this journey?!
     </Text>
 </>
@@ -974,19 +994,113 @@ export const libraryPageIntroduction = (<>
 
 export const libraryCards = [libraryMainBlog]
 
+const sharathExperienceModel = (
+    <>
+        <Text textAlign={"justify"} color={"#6D6358"}>
+            As i anguished the strangling of the subjective boundries of the limited perception, Inner Enggineering came like a natural phenomenon,
+            akin to a season for the flowers to  bloom.
+        </Text>
+
+        <Text textAlign={"justify"} color={"#6D6358"}>
+            &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+            Though i knew it was rope in the dark, the fear of snake remained until the light was dawned on it.
+        </Text>
+        <br />
+        <Text textAlign={"justify"} color={"#6D6358"}>
+            Though it is obvious that the life stems from the objective, progressing through the subjective and ultimately culminating where it all began,
+            the mind struggled to come to terms with it being torn apart by the subjective boundries; Inner Enggineering is a way of liting a lamp to see that
+            its not life and death but birth, living and death are nothing but a phases of life;
+            its not consciousness and perception but clarity, stability and perception are the phases of consciousness.
+        </Text>
+    </>
+)
 
 export const iEExperiences = [{
     "img": me,
     "imgAlt": "Sharath",
     "title": "Sharath",
     "subtitle": "Software Engineer",
-    "shortContent": "As i anguish the strangling of the subjective boundries of the limited perception, Inner Enggineering came like a natural phenomenon, akin to a season for the flowers to  bloom.",
+    "shortContent": "\"As i anguish the strangling of the subjective boundries of the limited perception, Inner Enggineering came like a natural phenomenon, akin to a season for the flowers to  bloom.\"",
     "content": `Though it is obvious that the life stems from the objective, progressing through the subjective and ultimately culminating where it all began,
                 the mind struggled to come to terms with it being torn apart by the subjective boundries; Inner Enggineering is a way of liting a lamp to see that
                 its not life and death but birth, living and death are nothing but a phases of life;
                 its not consciousness and perception but clarity, stability and perception are the phases of consciousness.`,
-    "hoverTitle": "Read More"
+    "hoverTitle": "Read More",
+    "modelContent": sharathExperienceModel
+}]
+
+export const TeamMembersIntro = [{
+    "card": {
+        "img": me,
+        "imgAlt": "Sharath",
+        "title": "Sharath",
+        "subtitle": "",
+        "shortContent": "The Manifestation is my mother, The Unmanifestation my father, \n while the commited and devoted people are my family.",
+        "content": ``,
+        "hoverTitle": "Read More"
+    },
+    "href": "/blog/sharath"
 },]
+
+export const LearningProgramme = [{
+    "card": {
+        "img": read,
+        "imgAlt": "Learn",
+        "title": "Learn Skills",
+        "subtitle": "Start Where You Left!",
+        "shortContent": "The Education ",
+        "content": ``,
+        "hoverTitle": "Read More"
+    },
+    "href": "/learn"
+}, {
+    "card": {
+        "img": spreadingjoy,
+        "imgAlt": "PD Support",
+        "title": "Professional",
+        "subtitle": "Development Support",
+        "shortContent": "The Education ",
+        "content": ``,
+        "hoverTitle": "Read More"
+    },
+    "href": "/learn/pd-support"
+}]
+
+
+export const CulturalLearningProgramme = [{
+    "card": {
+        "img": read,
+        "imgAlt": "Learn",
+        "title": "Music",
+        "subtitle": "Start Where You Left!",
+        "shortContent": "The Education ",
+        "content": `som`,
+        "hoverTitle": "Read More"
+    },
+    "href": ""
+}, {
+    "card": {
+        "img": spreadingjoy,
+        "imgAlt": "Gita",
+        "title": "Gita",
+        "subtitle": "Development Support",
+        "shortContent": "The Education ",
+        "content": ``,
+        "hoverTitle": "Read More"
+    },
+    "href": "/learn/pd-support"
+}, {
+    "card": {
+        "img": spreadingjoy,
+        "imgAlt": "Yoga",
+        "title": "Yoga",
+        "subtitle": "Development Support",
+        "shortContent": "The Education ",
+        "content": ``,
+        "hoverTitle": "Read More"
+    },
+    "href": "/learn/pd-support"
+}]
 
 export const libraryWeHaveBooks = (<Box
     width={{ base: "100%", lg: "40vw" }}
@@ -1037,3 +1151,140 @@ export const libraryWeAcceptBooks = (<Box
         </Text>
     </Box>
 </Box>)
+
+export const genericLearningPageIntroduction = (<>
+    <Box
+        width={{ base: "100%", lg: "35vw" }}
+        maxW={{ base: "100%", lg: "40rem" }}
+        pr={"3rem"}
+        paddingTop={{ base: headingSecondaryFont, lg: "0" }}>
+
+        <Text fontSize={headingPrimaryFont} textAlign={"center"} color={primaryColor}>
+            To Learn one must have Humility;
+        </Text>
+        <Box textAlign={"justify"} color={secondaryColorTwo}>
+            <br />
+            <Text>
+                To Learn Mind must be in a state of not knowing. Not knowing is the essence of Humility.
+                A Mind which has accumulated knowledge which knows, has no Humility. It is only the Mind
+                that has Humility that Learns, and therefore the Humility never accumulates.
+            </Text>
+            <Author > J. Krishnamurti </Author>
+        </Box>
+    </Box>
+</>)
+
+export const professionDevelopmentPageIntroduction = (<>
+    <Box
+        width={{ base: "100%", lg: "35vw" }}
+        maxW={{ base: "100%", lg: "40rem" }}
+        pr={"3rem"}
+        paddingTop={{ base: headingSecondaryFont, lg: "0" }}>
+
+        <Text fontSize={headingPrimaryFont} textAlign={"center"} color={primaryColor}>
+            PROFESSION
+        </Text>
+        <Box textAlign={"justify"} color={secondaryColorTwo}>
+            <br />
+            <Text>
+                The root words of the profession, &quot;professio&quot;
+                which originally meant a public declaration or commitment and &quot;Fateri&quot;, this root is
+                important because it underscores the idea of a conscious commitment or acknowledgment of
+                one&apos;s chosen path or calling.
+                <br />
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                Professionalism is the abstraction or a word representating the state of deep involvment
+                begot by the unwavering commitment to the process in a direction, by exercising one&apos;s
+                will to the highest level possible.
+            </Text>
+            <br />
+            <Author />
+        </Box>
+    </Box>
+</>)
+
+export const professionLevel1 = (<Box
+    width={{ base: "100%", lg: "40vw" }}
+    maxW={{ base: "100%", lg: "50rem" }}
+    h={{ base: "16rem", lg: "20rem" }}
+>
+    <Box className="heading" mt="1rem">
+        <Heading color={primaryColor} textAlign={"center"} pb={"1rem"}>Finding a Start Line!</Heading>
+    </Box>
+
+    <Box textAlign={"justify"} color={secondaryColorTwo} h={{ base: "10rem" }} alignContent="center" overflow={"scroll"} >
+        <Text as='a' href='/blog?id=vision_three'>
+            We organise a interactive and fun learning sessions for school children and adults to explore the idea
+            of Profession and Professionalism.
+        </Text>
+        <br />
+
+        <Text>
+            &nbsp; &nbsp; &nbsp; &nbsp; In our mission to establish a community to nurture life in existentiality,
+            we engage with both children and adults. we aim to be part of the story of the children on
+            the cusp of choosing career as a profession and, adults who wants to lead a impactful life with
+            a profound experience of life
+        </Text>
+    </Box>
+</Box>)
+
+export const professionLevel2 = (<Box
+    width={{ base: "100%", lg: "40vw" }}
+    maxW={{ base: "100%", lg: "50rem" }}
+    h={{ base: "16rem", lg: "20rem" }}
+>
+    <Box className="heading" mt="1rem">
+        <Heading color={primaryColor} textAlign={"center"} pb={"1rem"}>Mid Career Professional Career Support</Heading>
+    </Box>
+
+    <Box textAlign={"justify"} color={secondaryColorTwo} h={{ base: "10rem" }} alignContent="center" overflow={"scroll"} >
+        <Text>
+            While we always encourage deeper contemplation on the idea of profession we also understand the
+            importance of work in the fabric of society.
+        </Text>
+
+        <Text>
+            &nbsp; &nbsp; &nbsp; &nbsp; We try to organise our work in such a way that when done, it
+            becomes a work experience with tangiable  crediblity in the industry for graduates and students
+            who are looking for a real world work experience.
+            We also actively engage with the like minded industrial organisations in order to create various
+            sorts of openings for learners.
+        </Text>
+    </Box>
+</Box>)
+
+export const professionLevel3 = (<Box
+    width={{ base: "100%", lg: "40vw" }}
+    maxW={{ base: "100%", lg: "50rem" }}
+    h={{ base: "16rem", lg: "20rem" }}
+>
+    <Box className="heading" mt="1rem">
+        <Heading color={primaryColor} textAlign={"center"} pb={"1rem"}>
+            Graduating From the Idea of Profession.
+        </Heading>
+    </Box>
+
+    <Box textAlign={"justify"} color={secondaryColorTwo} h={{ base: "15rem" }} alignContent="center" overflow={"scroll"} >
+        <Text>
+            Profession is a transition from labour to volunterring, from work to play, from earning to giving;
+            it&apos;s the blossming of the &quot;will&quot; of commitment to something beyond the compulsions,
+            and the idea of self one holds.
+            <br />
+        </Text>
+        <Text color={primaryColor} textAlign={'center'}
+        >This is what our ansecstors, our culture ascribed as &quot;Dharma&quot;.</Text>
+
+        <Text>
+            Are you ready to find something beyond the image you hold as yourself? We are dedicated to evolve tools for the purpose!
+            <Text as={'a'} href='/blog?id=mission_three' color={"#2c43f5"}> Read More...</Text>
+        </Text>
+        <Text>
+            &nbsp; &nbsp; Or do you think you have already found it? Then we are sure we will have a story
+            to share together inline with our mission!
+            <Text as={'a'} href='/blog?id=mission_three' color={"#2c43f5"}> Write to us...</Text>
+        </Text>
+        <br />
+    </Box>
+</Box>)
+
+

@@ -1,5 +1,5 @@
 
-import { Box, Text, Link, ListItem, List, Heading, Flex } from "@chakra-ui/react"
+import { Box, Text, Link, Heading, Tooltip, Flex } from "@chakra-ui/react"
 import { BiLogoFacebookCircle, BiLogoGmail, BiLogoInstagram } from "react-icons/bi"
 import { ImLocation } from "react-icons/im";
 import { headingSecondaryFont, headingTertiaryFont, maxWidth, primaryColor, secondaryColorOne } from "../../config";
@@ -17,13 +17,25 @@ export default function ResponsiveFooter() {
             <Heading fontSize={headingSecondaryFont} as={'b'} > Explore Our</Heading>
             <br />
             <br />
-            <List >
-                <ListItem ><Box as='a' href='/#vision' >VISION  </Box></ListItem>
-                <ListItem ><Box as='a' href='/#mission' > MISSION  </Box></ListItem>
-                <ListItem ><Box as='a' href='/library' >LIBRARY  </Box></ListItem>
-                {/* <ListItem ><Box ml={"1rem"} as='a' href='/our-experiences' > EXPERIENCES  </Box></ListItem>
+            <Flex direction="column" color={secondaryColorOne}>
+                <Flex justifyContent={'space-between'}>
+                    <Box as='a' href='/#vision' >Vision  </Box>
+                    <Box as='a' href='/#mission' > Mission  </Box>
+                </Flex>
+
+                <Flex justifyContent={'space-between'}>
+                    <Box as='a' href='/learn'
+                        display={'flex'} flexDir={'column'}>
+                        <Box >
+                            Learning
+                        </Box>
+                        Oppurtunities
+                    </Box>
+                    <Box as='a' href='/library' >Library  </Box>
+                    {/* <ListItem ><Box ml={"1rem"} as='a' href='/our-experiences' > EXPERIENCES  </Box></ListItem>
                 <ListItem ><Box ml={"1rem"} as='a' href='/blog' > BLOG  </Box></ListItem> */}
-            </List>
+                </Flex>
+            </Flex>
         </Box>
     )
 
@@ -71,9 +83,25 @@ export default function ResponsiveFooter() {
                 <Box alignContent={"center"}>
                     <ImLocation />
                 </Box>
-                <Box>
-                    #000, 0th cross, 0th main, HMT Layout Bangalore 560073.
-                </Box>
+                <Tooltip hasArrow
+                    label={`near Karnataka bank HMT Layout Bengaluru 560073, Karnataka`} >
+                    <Box>
+                        <Box display={{ base: 'none', md: 'block' }}
+                            as="a" href='https://maps.app.goo.gl/zP2EjdVD1PYP3NEq8'
+                            target="_blank" color={secondaryColorOne} fontWeight={'bold'}>
+                            #92 Spandanalayam 6th A cross Suvarna nagar,
+                        </Box>
+                        <Box display={{ base: 'block', md: 'none' }}
+                            as="a" href='https://maps.app.goo.gl/zP2EjdVD1PYP3NEq8'
+                            target="_blank" color={secondaryColorOne} fontWeight={'bold'}>
+                            #92 Spandanalayam 6th A cross Suvarna nagar,
+                            <br />
+                            near Karnataka bank HMT Layout
+                            <br />
+                            Bengaluru 560073, Karnataka
+                        </Box>
+                    </Box>
+                </Tooltip>
             </Box>
             <br />
             <Text><PhoneIcon /> +91 9986216387 </Text>
@@ -126,7 +154,7 @@ export default function ResponsiveFooter() {
 
                 </Box>
             </Box>
-            <Box display={"flex"} justifyContent={"center"}  >
+            <Box display={"flex"} justifyContent={"center"} >
                 <Box display={"flex"} alignItems={"flex-start"} w={maxWidth}>
                     {siteCopyRightTerms}
                 </Box>

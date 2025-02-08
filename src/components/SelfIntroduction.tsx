@@ -1,7 +1,10 @@
-import { Box, Text, Image, Heading, Collapse, useDisclosure, Modal, Button, ModalOverlay, ModalContent, ModalHeader, ModalCloseButton, ModalBody, ModalFooter } from "@chakra-ui/react";
+import { Box, Text, Image, Heading, useDisclosure, Modal, Button, ModalOverlay, ModalContent, ModalHeader, ModalCloseButton, ModalBody, ModalFooter, Flex, Tooltip } from "@chakra-ui/react";
 import me from '../resources/images/me.png'
+import logo from '../resources/images/logo.png'
 import { GenericTableContainer } from "./GenericTableContainer";
-import { headingPrimaryFont, maxWidth, primaryColor, secondaryColorThree, secondaryColorTwo, headingTertiaryFont, headingSecondaryFont, secondaryFontSize, bodyBGColor, primaryFontSize } from "../config";
+import { ImLinkedin, ImMail, ImWhatsapp } from "react-icons/im";
+import { headingPrimaryFont, maxWidth, primaryColor, secondaryColorThree, secondaryColorTwo, headingTertiaryFont, headingSecondaryFont, secondaryFontSize, bodyBGColor, secondaryColorOne } from "../config";
+import NavigatableIcon from "./NavigatableIcon";
 export default function SelfIntroduction() {
 
     const { isOpen, onOpen, onClose } = useDisclosure()
@@ -28,9 +31,30 @@ export default function SelfIntroduction() {
                 display={{ base: "block", "lg": "flex" }}
                 justifyContent={"center"}>
                 <Box maxW={"70rem"}>
-                    <Box>
+                    <Flex alignItems={'center'} justifyContent={'space-between'}>
                         <Text fontSize={headingPrimaryFont} color={secondaryColorTwo}>Sharath?</Text>
-                    </Box>
+                        <Flex justifyContent={'space-between'}>
+                            <NavigatableIcon
+                                icon={ImLinkedin}
+                                color='#0077B5'
+                                label="Connect"
+                                href="https://www.linkedin.com/in/sharath-b-gowda/" />
+                            <NavigatableIcon
+                                icon={ImMail}
+                                color='red'
+                                label="Mail"
+                                href="#"
+                                onClick={(e) => {
+                                    window.location.href = 'mailto:b.sharath240697@gmail.com';
+                                    e.preventDefault();
+                                }} />
+                            <NavigatableIcon
+                                icon={ImWhatsapp}
+                                color='green'
+                                label="Chat"
+                                href="https://wa.me/9986216387" />
+                        </Flex>
+                    </Flex>
 
                     <Box
                         mt={0}
@@ -63,19 +87,57 @@ export default function SelfIntroduction() {
                     </Box>
                     <br />
                     <Box >
-                        <Heading fontSize={headingTertiaryFont} color={primaryColor}>What am I upto?</Heading>
+                        <Heading fontSize={headingSecondaryFont} color={primaryColor}>
+                            What am I upto? Just Checking out Life {String.fromCodePoint(parseInt("0x1F3AE", 16))} in...
+                        </Heading>
                         <br />
-                        <Text textAlign={"justify"} color={secondaryColorThree} fontSize={secondaryFontSize}>
-                            I have always grappled with questions, one or the other, of all kinds, relevant, irrelevant,
-                            sane, stupid, and some were answered, some are lingering in the corner of mind
-                            waiting for their time while some are forgotten, but each and every one of them have taught
-                            me or rather made me realize the fact that someone else can’t answer my questions for me;
-                            It’s only “I” can to myself, but not without the people, life around me.
-                        </Text>
-                        <Text cursor={"pointer"} color={"blue"} onClick={onOpen} textAlign={"right"}>show more...</Text>
+                        <Box>
+                            <Box fontSize={headingTertiaryFont} display={'inline-block'} color={primaryColor} as='a' href='/blog' _hover={{
+                                color: secondaryColorOne
+                            }}>
+                                SwaDharma Spandana! {String.fromCodePoint(parseInt("0x1F54A", 16))}
+                            </Box>
+                            <br />
+                            <br />
+                            <Text textAlign={"justify"} color={secondaryColorThree} fontSize={secondaryFontSize}>
+                                I have always grappled with questions, one or the other, of all kinds, relevant, irrelevant,
+                                sane, stupid, and some were answered, some are lingering in the corner of mind
+                                waiting for their time while some are forgotten, but each and every one of them have taught
+                                me or rather made me realize the fact that someone else can’t answer my questions for me;
+                                It’s only “I” can to myself, but not without the people, life around me.
+                            </Text>
+                            <Text cursor={"pointer"} color={"blue"} onClick={onOpen} textAlign={"right"}>show more...</Text>
+                        </Box>
+                        <br />
+                        {/* <Box>
+                            <Box fontSize={headingTertiaryFont} display={'inline-block'} color={primaryColor} as='a' href='/blog' _hover={{
+                                color: secondaryColorOne
+                            }}>
+                                Prana Spandana {String.fromCodePoint(parseInt("0x1F33E", 16))}
+                            </Box>
+                            <br />
+                            <br />
+                            <Text textAlign={"justify"} color={secondaryColorThree} fontSize={secondaryFontSize}>
+                                I have always grappled with questions, one or the other, of all kinds, relevant, irrelevant,
+                                sane, stupid, and some were answered, some are lingering in the corner of mind
+                            </Text>
+                        </Box>
+                        <br /> */}
+                        <Box>
+                            <Box fontSize={headingTertiaryFont} display={'inline-block'} color={primaryColor} as='a' href='/blog' _hover={{
+                                color: secondaryColorOne
+                            }}>
+                                The Next Phase {String.fromCodePoint(parseInt("0x1F60E", 16))}
+                            </Box>
+                            <br />
+                            <br />
+                            <Text textAlign={"justify"} color={secondaryColorThree} fontSize={secondaryFontSize}>
+                                The technology is neither good nor bad, it is just a tool to be used.
+                            </Text>
+                        </Box>
                     </Box>
                 </Box>
-            </Box>
+            </Box >
 
             <Modal scrollBehavior="outside" isOpen={isOpen} onClose={() => onClose()} size={"full"} >
                 <ModalOverlay />
@@ -85,9 +147,14 @@ export default function SelfIntroduction() {
                     overflow="scroll" bg={bodyBGColor}
                     color={secondaryColorThree}
                     fontSize={secondaryFontSize}>
-                    <ModalHeader fontWeight={"0"}>
-                        <Box>
-                            <Text fontSize={headingPrimaryFont} color={primaryColor} textAlign={"center"}>Hello!</Text>
+                    <ModalHeader fontWeight={"0"} pb={0}>
+                        <Box textAlign={"center"}>
+                            <Text fontSize={headingPrimaryFont} color={primaryColor}
+                                as='a' href='/blog' _hover={{
+                                    color: secondaryColorThree
+                                }}>
+                                SwaDharma Spandana!
+                            </Text>
                         </Box>
                     </ModalHeader>
                     <ModalCloseButton />
@@ -109,15 +176,14 @@ export default function SelfIntroduction() {
                                     minH={"25rem"}
                                     minW={"10rem"}
                                     mr={{ base: 0, md: "4rem" }}
-                                    mb = {{base: headingPrimaryFont, md:0}} 
+                                    mb={{ base: headingPrimaryFont, md: 0 }}
                                 >
-                                    <Image objectFit="contain" src={me} alt={"me"} height={"100%"} width={"100%"} object-fit="cover" />
+                                    <Image objectFit="contain" src={logo} alt={"me"} height={"100%"} width={"100%"} object-fit="cover" />
                                 </Box>
                                 <Text textAlign={"justify"} color={secondaryColorThree} fontSize={secondaryFontSize} >
-                                    
-                                    <Box textAlign="center" fontSize={headingTertiaryFont} color={secondaryColorTwo}>
-                                        What am I upto?
-                                    </Box>
+                                    <Text as='span' display='block' textAlign="center" fontSize={headingTertiaryFont} color={secondaryColorTwo}>
+                                        Why SwaDharma Spandana?
+                                    </Text>
                                     <br />
                                     I have always grappled with questions, one or the other, of all kinds, relevant, irrelevant,
                                     sane, stupid, and some were answered, some are lingering in the corner of mind
@@ -154,25 +220,25 @@ export default function SelfIntroduction() {
                                     the time again and again!
                                     <br />
                                     <br />
-                                    <Box textAlign={"center"}>
+                                    <Text as='span' display='block' textAlign={"center"}>
                                         {/* The questions <br /> */}
-                                        what is life? <br />
+                                        What is Life? <br />
                                         What is Death? <br />
                                         And Who am I? <br />
-                                    </Box>
+                                    </Text>
                                     <br />
                                     Iornically these are the questions shunned in ignorance but are revered and hailed as the harbinger of awareness and consciousness of
                                     truth untouched by time; in this spirit of enquiry it's an earnest attempt to revive the symbiotic environment of life, the only
                                     way demonstrated by our earth, to find the ultimate well being, to grow, bloom and find fulfillment,
-                                    <Box textAlign={"center"}>
+                                    <Text as='span' display='block' textAlign={"center"}>
                                         Let’s grow being step to one another! <br /> <br />
                                         World full of Love, Light and Laughter; <br />
                                         It’s time has come, Let’s make it happen. <br />
-                                        <Box textAlign={"center"}>
+                                        <Text as='span' display='block' textAlign={"center"}>
                                             - Sadhguru <br /> <br />
                                             Shivoam Shivoam Shivoam
-                                        </Box>
-                                    </Box>
+                                        </Text>
+                                    </Text>
                                 </Text>
                             </Box>
                             <Text color={secondaryColorTwo} textAlign={"right"}>~~~</Text>

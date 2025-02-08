@@ -1,5 +1,5 @@
-import { Box, Button, ButtonProps, Text } from "@chakra-ui/react";
-import { primaryColor, secondaryColorTwo } from "../config";
+import { Box, ButtonProps, Text, TextProps } from "@chakra-ui/react";
+import { secondaryColorTwo } from "../config";
 import { PropsWithChildren } from "react";
 
 
@@ -9,6 +9,6 @@ export function ItalicText({ children, ...props }: PropsWithChildren<ButtonProps
     </Box>)
 }
 
-export function Author() {
-    return (<Text color={secondaryColorTwo} textAlign={"right"}>~~~</Text>)
+export function Author({ children, ...props }: PropsWithChildren<TextProps>) {
+    return (<Text {...props} color={secondaryColorTwo} textAlign={"right"}>~~~ {children}</Text>)
 }

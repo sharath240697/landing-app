@@ -1,6 +1,5 @@
 import { Box, Text } from "@chakra-ui/react";
 import { headingPrimaryFont, maxWidth, secondaryColorTwo, headingTertiaryFont, headingSecondaryFont, primaryFontSize, white } from "../config";
-import ElevatedSideImageCard from "./ElevatedSideImageCard/ElevatedSideImageCard";
 import { iEExperiences } from "../data/data";
 import ElevatedCardCarousal from "./Carousels/ElevatedSideImageCardCarousal";
 
@@ -27,16 +26,18 @@ export default function IEExperience() {
                 flexDir={"column"}
                 bg={"#000054"}
                 pb={"3rem"}
-                justifyContent={"center"}>
+                justifyContent={"center"}
+                h={"auto"}>
                 <Text fontSize={{ base: headingTertiaryFont, md: headingSecondaryFont }}
                     color={white}
                     mt={primaryFontSize}
                     ml={primaryFontSize}
                 >#MyInnerEngineering Experience</Text>
                 <Box
-                    display={{ base: "block", "lg": "flex" }}
+                    display={{ base: "block",  }}
                     flexDir={{ base: "column", lg: "row" }}
-                    justifyContent={"space-evenly"}>
+                    h={"auto"}
+                    justifyContent={"space-evenly"} className="custom-slick-dots">
                     <ElevatedCardCarousal elevatedCards={iEExperiences} />
                 </Box>
 

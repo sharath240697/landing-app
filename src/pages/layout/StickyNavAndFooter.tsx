@@ -30,7 +30,7 @@ export default function StickyNavAndFooter({ children }: PropsWithChildren) {
                 justifyContent={"center"}>
 
                 <NavBar navItems={NAV_ITEMS} sticky={true}
-                    maxWidth={maxWidth} logoUrl="https://upload.wikimedia.org/wikipedia/en/6/6b/Terrestrial_globe.svg" />
+                    maxWidth={maxWidth} logoUrl="https://s3.ap-south-1.amazonaws.com/swadharmaspandana.org/logo.svg" />
             </Box >
             <Box maxW={maxWidth}
                 position={"relative"}

@@ -1,6 +1,5 @@
 import { Box, Text, useDisclosure, Modal, ModalHeader, ModalOverlay, ModalContent, ModalCloseButton, ModalBody, ModalFooter, Button } from "@chakra-ui/react";
-import { headingPrimaryFont, headingSecondaryFont, headingTertiaryFont, maxWidth, primaryColor, primaryFontSize, secondaryColorThree, secondaryColorTwo, secondaryFontSize, white } from "../../config";
-import { ReactNode } from "react";
+import { headingPrimaryFont, headingSecondaryFont, headingTertiaryFont, primaryColor, primaryFontSize, secondaryColorThree, secondaryColorTwo, secondaryFontSize, white } from "../../config";
 
 
 export interface ElevatedSideImageCardProps_t {
@@ -8,26 +7,30 @@ export interface ElevatedSideImageCardProps_t {
     imgAlt: string;
     title: string;
     subtitle: string;
-    shortContent: string;
+    shortContent: React.ReactNode;
     content?: string;
     hoverTitle?: string;
     className?: string;
+    modelContent?: React.ReactNode
+    onClick?: (e: React.MouseEvent<HTMLDivElement, MouseEvent>) => void | undefined
 }
 
-export default function ElevatedSideImageCard({ img, title, subtitle, shortContent, content, hoverTitle, className }: ElevatedSideImageCardProps_t) {
+export default function ElevatedSideImageCard({ img, title, subtitle, shortContent, content, hoverTitle, className, onClick,
+    modelContent
+ }: ElevatedSideImageCardProps_t) {
 
     const { isOpen, onToggle } = useDisclosure()
 
     return (
-        <Box maxW={"70rem"}>
-            <Box alignSelf={"center"}>
+        <Box maxW={"70rem"}  pb={0}>
+            <Box alignSelf={"center"} >
                 <Box
                     maxH={{ base: "auto", lg: "25rem" }}
                     w={{ base: "auto", lg: "40rem" }}
                     maxW={{ base: "auto", lg: "50rem" }}
                     h={{ base: "auto", lg: "25rem" }}
                     minW={{ base: "auto", lg: "40rem" }}
-                    title={content ? hoverTitle : undefined}
+                    title={content || onClick ? hoverTitle : undefined}
                     className={className + "_container"}
                 >
                     <Box
@@ -40,8 +43,8 @@ export default function ElevatedSideImageCard({ img, title, subtitle, shortConte
                         backgroundSize={{ base: "8rem", md: "10rem", lg: "12rem" }}
                         backgroundRepeat={"no-repeat"}
                         mt={{ base: "1rem", md: "4rem" }}
-                        cursor={content ? "pointer" : "default"}
-                        onClick={onToggle}
+                        cursor={content || onClick ? "pointer" : "default"}
+                        onClick={onClick || onToggle}
                     />
 
                     <Box
@@ -50,8 +53,8 @@ export default function ElevatedSideImageCard({ img, title, subtitle, shortConte
                         display={{ base: "block", md: "flex" }}
                         maxW={{ base: "auto", lg: "35rem" }}
                         justifyContent={"center"}
-                        cursor={content ? "pointer" : "default"}
-                        onClick={onToggle}>
+                        cursor={content || onClick ? "pointer" : "default"}
+                        onClick={onClick || onToggle}>
                         <Box
                             width={{ base: "60vw", md: "50vw", lg:"40rem" }}
                             minW={{ base: "65vw", md: "25rem" }}
@@ -79,7 +82,7 @@ export default function ElevatedSideImageCard({ img, title, subtitle, shortConte
                                     fontSize={primaryFontSize}
                                     color={"#6D6358"}
                                     as="a"
-                                    href="/about"
+                                    
                                     cursor={"pointer"}
                                 >{subtitle}</Box>
                             </Box>
@@ -95,7 +98,7 @@ export default function ElevatedSideImageCard({ img, title, subtitle, shortConte
                                 }}
                             >
                                 <Text textAlign={"justify"} color={"#6D6358"}>
-                                    "{shortContent}"
+                                {shortContent}
                                 </Text>
                                 <br />
                             </Box>
@@ -105,7 +108,7 @@ export default function ElevatedSideImageCard({ img, title, subtitle, shortConte
                 <br />
 
             </Box>
-            {(content && isOpen) &&
+            {(modelContent && isOpen) &&
                 <Modal scrollBehavior="outside" isOpen={isOpen} onClose={() => onToggle()} >
                     <ModalOverlay />
                     <ModalContent
@@ -196,24 +199,7 @@ export default function ElevatedSideImageCard({ img, title, subtitle, shortConte
                                     bg={white}
                                     pr={{ base: primaryFontSize }}
                                 >
-
-
-                                    <Text textAlign={"justify"} color={"#6D6358"}>
-                                        As i anguished the strangling of the subjective boundries of the limited perception, Inner Enggineering came like a natural phenomenon,
-                                        akin to a season for the flowers to  bloom.
-                                    </Text>
-
-                                    <Text textAlign={"justify"} color={"#6D6358"}>
-                                        &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-                                        Though i knew it was rope in the dark, the fear of snake remained until the light was dawned on it.
-                                    </Text>
-                                    <br />
-                                    <Text textAlign={"justify"} color={"#6D6358"}>
-                                        Though it is obvious that the life stems from the objective, progressing through the subjective and ultimately culminating where it all began,
-                                        the mind struggled to come to terms with it being torn apart by the subjective boundries; Inner Enggineering is a way of liting a lamp to see that
-                                        its not life and death but birth, living and death are nothing but a phases of life;
-                                        its not consciousness and perception but clarity, stability and perception are the phases of consciousness.
-                                    </Text>
+                                 {modelContent}  
                                 </Box>
                             </Box>
                             <ModalFooter justifyContent={"center"}>

@@ -11,6 +11,7 @@ export interface CarouselcontainerStyles_t {
     height: string;
     minHeight?: string;
     maxHeight?: string;
+    slider_height?: string
 }
 
 export interface CarouselsProps_t {

@@ -25,7 +25,7 @@ export default function MainBlog() {
     const navigate = useNavigate();
     function onClose(parentId: string) {
         setIsOpen(false)
-        navigate(`/blog#${parentId}`)
+        navigate(parentId? `/blog#${parentId}` : "/blog")
     }
 
     function handleClick(id: string) {

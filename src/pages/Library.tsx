@@ -15,7 +15,7 @@ export default function Library() {
     const libraryMainBlogForLibPage: CarouselCardDetails_t = libraryMainBlog
     delete libraryMainBlogForLibPage.previous;
     delete libraryMainBlogForLibPage.next;
-    function onClose(parentId: string) {
+    function onClose() {
         onToggle()
     }
 

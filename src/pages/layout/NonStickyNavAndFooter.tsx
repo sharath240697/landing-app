@@ -16,7 +16,7 @@ export default function NonStickyNavAndFooter({ children }: PropsWithChildren) {
                 position={"relative"}
                 margin={"auto"} >
                 <NavBar navItems={NAV_ITEMS} sticky={false}
-                    maxWidth={maxWidth} logoUrl="https://upload.wikimedia.org/wikipedia/en/6/6b/Terrestrial_globe.svg" />
+                    maxWidth={maxWidth} logoUrl="https://s3.ap-south-1.amazonaws.com/swadharmaspandana.org/logo.svg" />
                 {children}
                 <br />
                 <br />

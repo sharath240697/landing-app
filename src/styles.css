@@ -14,36 +14,26 @@ body {
 }
 
 .slick-dots {
-  bottom: -30px;
-  /* Adjust the position as needed */
+  bottom: -30px; /* Adjust the position as needed */
 }
 
-.slick-dots li {
-  margin: 0 1px;
-  /* Space between dots */
+.slick-dots li button:before {
+  font-size: 12px; /* Adjust the size as needed */
+  color: #fff; /* Adjust the color as needed */
 }
 
-.slick-dots li button {
-  background-color: transparent;
-  /* Change background */
-  border: 2px solid #fff;
-  /* Change border */
-  border-radius: 50%;
-  /* Make dots round */
-  width: 0.1px;
-  /* Width of the dot */
-  height: 0.1px;
-  /* Height of the dot */
+.slick-dots li.slick-active button:before {
+  color: #000; /* Adjust the active dot color as needed */
 }
 
-.ie-experience .slick-dots li.slick-active button {
+.custom-slick-dots .slick-dots li.slick-active button {
   background-color: #fff;
   /* Active dot color */
   border-color: #000;
   /* Active border color */
 }
 
-.ie-experience .slick-dots li button {
+.custom-slick-dots .slick-dots li button {
   background-color: gray;
   /* Active dot color */
   border-color: #000;
@@ -78,7 +68,7 @@ body {
 
 .elevated-card_container {
   @media only screen and (min-width: 1320px) {
-    padding-top: 2rem;
+    
   }
 }
 

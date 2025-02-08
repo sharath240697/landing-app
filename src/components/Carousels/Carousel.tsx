@@ -79,11 +79,13 @@ export default function Carousel({ cards,
                 type="text/css"
                 href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick-theme.min.css"
             />
-            <Slider {...settings} ref={(slider) => setSlider(slider)}>
-                {
-                    cards.map((card: any) => card)
-                }
-            </Slider>
+            <Box className='slider' h={containerStyles.slider_height || "auto"}>
+                <Slider {...settings} ref={(slider) => setSlider(slider)}>
+                    {
+                        cards.map((card: any) => card)
+                    }
+                </Slider>
+            </Box>
         </Box>
     )
 }
