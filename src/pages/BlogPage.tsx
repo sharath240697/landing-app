@@ -1,5 +1,5 @@
-import LibraryBlog from "../components/LibraryBlog";
-import MainBlog from "../components/MainBlog";
+import LibraryBlog from "../components/Blog/LibraryBlog";
+import MainBlog from "../components/Blog/MainBlog";
 import NonStickyNavAndFooter from "./layout/NonStickyNavAndFooter";
 
 export default function BlogPage() {

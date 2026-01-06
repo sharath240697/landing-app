@@ -1,27 +1,118 @@
 import { Box, Text, Image, Heading, useDisclosure, Modal, Button, ModalOverlay, ModalContent, ModalHeader, ModalCloseButton, ModalBody, ModalFooter, Flex, Tooltip } from "@chakra-ui/react";
 import me from '../resources/images/me.png'
 import logo from '../resources/images/logo.png'
-import { GenericTableContainer } from "./GenericTableContainer";
+import { GenericTableContainer } from "./Container/GenericTableContainer/GenericTableContainer";
 import { ImLinkedin, ImMail, ImWhatsapp } from "react-icons/im";
 import { headingPrimaryFont, maxWidth, primaryColor, secondaryColorThree, secondaryColorTwo, headingTertiaryFont, headingSecondaryFont, secondaryFontSize, bodyBGColor, secondaryColorOne } from "../config";
-import NavigatableIcon from "./NavigatableIcon";
-export default function SelfIntroduction() {
+import NavigatableIcon from "./NavigatableIcon/NavigatableIcon";
 
-    const { isOpen, onOpen, onClose } = useDisclosure()
+function IntroHeader() {
+    return (
+        <Flex alignItems={'center'} justifyContent={'space-between'}>
+            <Text fontSize={headingPrimaryFont} color={secondaryColorTwo}>Sharath?</Text>
+            <Flex justifyContent={'space-between'}>
+                <NavigatableIcon
+                    icon={ImLinkedin}
+                    color='#0077B5'
+                    label="Connect"
+                    href="https://www.linkedin.com/in/sharath-b-gowda/" />
+                <NavigatableIcon
+                    icon={ImMail}
+                    color='red'
+                    label="Mail"
+                    href="#"
+                    onClick={(e) => {
+                        window.location.href = 'mailto:b.sharath240697@gmail.com';
+                        e.preventDefault();
+                    }} />
+                <NavigatableIcon
+                    icon={ImWhatsapp}
+                    color='green'
+                    label="Chat"
+                    href="https://wa.me/9986216387" />
+            </Flex>
+        </Flex>
+
+    );
+}
+
+
+function BlogPreview({ title, emoji, link, description, onClick }: {
+    title: string,
+    emoji: string,
+    link?: string,
+    description: string,
+    onClick?: () => void
+}) {
+    return (
+        <Box>
+            <Box
+                fontSize={headingTertiaryFont}
+                display="inline-block"
+                color={primaryColor}
+                as="a"
+                href={link || "#"}
+                onClick={onClick}
+                _hover={{ color: secondaryColorOne }}
+            >
+                {title} {emoji}
+            </Box>
+            <br /><br />
+            <Text textAlign="justify" color={secondaryColorThree} fontSize={secondaryFontSize}>
+                {description}
+            </Text>
+        </Box>
+    );
+}
+
+function TimelineSection() {
     const header = ["Time", "Tasks?"]
     // change for mobile view
-    const body = [
-        ["1 - 4", `Don't Remember, Didn't happen? ${String.fromCodePoint(parseInt("0x1F937", 16))}`],
-        ["4 - 16", `Schooling - Self Loathing; Picking up Pieces? ${String.fromCodePoint(parseInt("0x1F644", 16))}`],
-        ["16 - 19", `Diploma in ECE - Life? ${String.fromCodePoint(parseInt("0x1F914", 16))}`],
-        ["20 - 22", `BTECH in ECE @ RVCE - Trap?! ${String.fromCodePoint(parseInt("0x1F630", 16))}`],
-        ["23 - 24", `MIT @ UOA - Twilight ${String.fromCodePoint(parseInt("0x1F60C", 16))}`],
-        ["25 - 27", `SE @ Orion Health - The Beginning! ${String.fromCodePoint(parseInt("0x1F642", 16))}`]]
+    const body = [["1 - 4", `Don't Remember, Didn't happen? ${String.fromCodePoint(parseInt("0x1F937", 16))}`],
+    ["4 - 16", `Schooling - Self Loathing; Picking up Pieces? ${String.fromCodePoint(parseInt("0x1F644", 16))}`],
+    ["16 - 19", `Diploma in ECE - Life? ${String.fromCodePoint(parseInt("0x1F914", 16))}`],
+    ["20 - 22", `BTECH in ECE @ RVCE - Trap?! ${String.fromCodePoint(parseInt("0x1F630", 16))}`],
+    ["23 - 24", `MIT @ UOA - Twilight ${String.fromCodePoint(parseInt("0x1F60C", 16))}`],
+    ["25 - 27", `SE @ Orion Health - The Beginning! ${String.fromCodePoint(parseInt("0x1F642", 16))}`]]
 
     function formatRow(row: string[], rowKey: number) {
         return row.map(cell => <Text textAlign={"center"} key={rowKey}>{cell}</Text>)
     }
+    return (
+        <Box
+            mt={0}
+            display={"flex"}
+            justifyContent={"space-between"}
+            alignItems={"center"}
+            flexDirection={{ base: "column", md: "row" }}>
 
+            <Box width={{ base: "100%", md: "20vw" }}
+                height={"25rem"}
+                minH={"25rem"}
+                minW={"10rem"}
+                mr={{ base: 0, md: "4rem" }}
+            >
+                <Image src={me} objectFit="contain" height={"100%"} />
+            </Box>
+
+            <Box
+                width={{ base: "90vw", md: "50vw" }}
+                minW={{ base: "50vw", md: "25rem" }}
+                paddingTop={{ base: headingSecondaryFont, mg: "0" }}
+                flex={1}
+                color={secondaryColorTwo}
+            >
+                <Text fontSize={headingTertiaryFont} color={primaryColor}>What Have I done?</Text>
+                <Box display="flex" >
+                    <GenericTableContainer dataHeader={header} dataBody={body} formatRow={formatRow} highlightRow={0} />
+                </Box>
+            </Box>
+        </Box>
+    );
+}
+
+export default function SelfIntroduction() {
+    const { isOpen, onOpen, onClose } = useDisclosure()
     return (
         <>
             <Box
@@ -31,110 +122,37 @@ export default function SelfIntroduction() {
                 display={{ base: "block", "lg": "flex" }}
                 justifyContent={"center"}>
                 <Box maxW={"70rem"}>
-                    <Flex alignItems={'center'} justifyContent={'space-between'}>
-                        <Text fontSize={headingPrimaryFont} color={secondaryColorTwo}>Sharath?</Text>
-                        <Flex justifyContent={'space-between'}>
-                            <NavigatableIcon
-                                icon={ImLinkedin}
-                                color='#0077B5'
-                                label="Connect"
-                                href="https://www.linkedin.com/in/sharath-b-gowda/" />
-                            <NavigatableIcon
-                                icon={ImMail}
-                                color='red'
-                                label="Mail"
-                                href="#"
-                                onClick={(e) => {
-                                    window.location.href = 'mailto:b.sharath240697@gmail.com';
-                                    e.preventDefault();
-                                }} />
-                            <NavigatableIcon
-                                icon={ImWhatsapp}
-                                color='green'
-                                label="Chat"
-                                href="https://wa.me/9986216387" />
-                        </Flex>
-                    </Flex>
-
-                    <Box
-                        mt={0}
-                        display={"flex"}
-                        justifyContent={"space-between"}
-                        alignItems={"center"}
-                        flexDirection={{ base: "column", md: "row" }}>
-
-                        <Box width={{ base: "100%", md: "20vw" }}
-                            height={"25rem"}
-                            minH={"25rem"}
-                            minW={"10rem"}
-                            mr={{ base: 0, md: "4rem" }}
-                        >
-                            <Image src={me} objectFit="contain" height={"100%"} />
-                        </Box>
-
-                        <Box
-                            width={{ base: "90vw", md: "50vw" }}
-                            minW={{ base: "50vw", md: "25rem" }}
-                            paddingTop={{ base: headingSecondaryFont, mg: "0" }}
-                            flex={1}
-                            color={secondaryColorTwo}
-                        >
-                            <Text fontSize={headingTertiaryFont} color={primaryColor}>What Have I done?</Text>
-                            <Box display="flex" >
-                                <GenericTableContainer dataHeader={header} dataBody={body} formatRow={formatRow} highlightRow={0} />
-                            </Box>
-                        </Box>
-                    </Box>
+                    <IntroHeader />
+                    <TimelineSection />
                     <br />
                     <Box >
                         <Heading fontSize={headingSecondaryFont} color={primaryColor}>
                             What am I upto? Just Checking out Life {String.fromCodePoint(parseInt("0x1F3AE", 16))} in...
                         </Heading>
                         <br />
-                        <Box>
-                            <Box fontSize={headingTertiaryFont} display={'inline-block'} color={primaryColor} as='a' href='/blog' _hover={{
-                                color: secondaryColorOne
-                            }}>
-                                SwaDharma Spandana! {String.fromCodePoint(parseInt("0x1F54A", 16))}
-                            </Box>
-                            <br />
-                            <br />
-                            <Text textAlign={"justify"} color={secondaryColorThree} fontSize={secondaryFontSize}>
-                                I have always grappled with questions, one or the other, of all kinds, relevant, irrelevant,
+                        <BlogPreview
+                            title="SwaDharma Spandana!"
+                            emoji={String.fromCodePoint(parseInt("0x1F54A", 16))}
+                            link="/blog"
+                            description=" I have always grappled with questions, one or the other, of all kinds, relevant, irrelevant,
                                 sane, stupid, and some were answered, some are lingering in the corner of mind
                                 waiting for their time while some are forgotten, but each and every one of them have taught
                                 me or rather made me realize the fact that someone else can’t answer my questions for me;
-                                It’s only “I” can to myself, but not without the people, life around me.
-                            </Text>
+                                It’s only “I” can to myself, but not without the people, life around me."
+                            onClick={onOpen}
+                        />
+                        <Box>
                             <Text cursor={"pointer"} color={"blue"} onClick={onOpen} textAlign={"right"}>show more...</Text>
                         </Box>
                         <br />
-                        {/* <Box>
-                            <Box fontSize={headingTertiaryFont} display={'inline-block'} color={primaryColor} as='a' href='/blog' _hover={{
-                                color: secondaryColorOne
-                            }}>
-                                Prana Spandana {String.fromCodePoint(parseInt("0x1F33E", 16))}
-                            </Box>
-                            <br />
-                            <br />
-                            <Text textAlign={"justify"} color={secondaryColorThree} fontSize={secondaryFontSize}>
-                                I have always grappled with questions, one or the other, of all kinds, relevant, irrelevant,
-                                sane, stupid, and some were answered, some are lingering in the corner of mind
-                            </Text>
-                        </Box>
-                        <br /> */}
-                        <Box>
-                            <Box fontSize={headingTertiaryFont} display={'inline-block'} color={primaryColor} as='a' href='/blog' _hover={{
-                                color: secondaryColorOne
-                            }}>
-                                The Next Phase {String.fromCodePoint(parseInt("0x1F60E", 16))}
-                            </Box>
-                            <br />
-                            <br />
-                            <Text textAlign={"justify"} color={secondaryColorThree} fontSize={secondaryFontSize}>
-                                The technology is neither good nor bad, it is just a tool to be used.
-                            </Text>
-                        </Box>
+                        <BlogPreview
+                            title=" The Next Phase"
+                            emoji={String.fromCodePoint(parseInt("0x1F60E", 16))}
+                            link="/blog"
+                            description=" The technology is neither good nor bad, it is just a tool to be used."
+                            onClick={onOpen}
+                        />
+
                     </Box>
                 </Box>
             </Box >

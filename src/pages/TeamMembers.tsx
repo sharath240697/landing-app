@@ -1,10 +1,8 @@
 import { Box } from "@chakra-ui/react";
-import IEExperience from "../components/IEExperience";
-import NavigatableIntroCard from "../components/NavigatableIntroCard";
 import NonStickyNavAndFooter from "./layout/NonStickyNavAndFooter";
 import { headingPrimaryFont, headingSecondaryFont, maxWidth, primaryFontSize, secondaryColorTwo } from "../config";
-import { TeamMembersIntro } from "../data/data";
-import ElevatedCardCarousal from "../components/Carousels/ElevatedSideImageCardCarousal";
+import { TeamMembersIntro } from "../components/Card/ElevatedSideImageCard/ElevatedSideImageCardData";
+import ElevatedCardCarousal from "../components/Carousel/ElevatedCardCarousal/ElevatedCardCarousal";
 
 export default function TeamMembers() {
     return (
@@ -28,8 +26,6 @@ export default function TeamMembers() {
                     justifyContent={"space-evenly"} mt={0}>
                     <ElevatedCardCarousal elevatedCards={TeamMembersIntro} />
                 </Box>
-
-
             </Box>
         </NonStickyNavAndFooter>
     )

@@ -1,9 +1,10 @@
-import IntroductionWithImage from "../components/IntroductionWithImage";
-import MainImageCarousel from "../components/MainImageCarousel";
-import CardCarousalContainer from "../components/CardCarousalContainer";
+import IntroductionWithImage from "../components/IntroductionWithImage/IntroductionWithImage";
+import MainImageCarousel from "../components/Carousel/MainImageCarousal/MainImageCarousel";
+import CardCarousalContainer from "../components/Container/CarouselCardContainer/CardCarousalContainer";
 import StickyNavAndFooter from "./layout/StickyNavAndFooter";
-import { mainPageIntroduction, missionCards, visionCards } from "../data/data";
-import IEngg from "../components/IE";
+import { mainPageIntroduction } from "../components/IntroductionWithImage/IntroductionWithImageData";
+import { visionCards, missionCards } from "../components/Card/CarousalCard/CarouselCardData";
+import IEngg from "../components/IE/IEngg";
 import blossomintoinnerfreedom from '../resources/images/blossomintoinnerfreedom.png'
 import { Box, Card, CardBody } from "@chakra-ui/react";
 

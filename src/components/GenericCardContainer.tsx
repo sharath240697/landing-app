@@ -21,7 +21,7 @@ export default function GenericCardContainer({ cardList }: CardProps_t) {
                     </CardBody>
                     <CardFooter>
                         <Button as="a"
-                        href={"/" + card.name}>View here</Button>
+                            href={"/" + card.name}>View here</Button>
                     </CardFooter>
                 </Card>)
             })}

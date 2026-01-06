@@ -5,7 +5,7 @@ import { maxWidth } from "../../config";
 import ResponsiveFooter from '../../components/Footer/ResponsiveFooter';
 import { useTheme } from '@emotion/react';
 import { NavBar } from '@sharath240697/sds-ui';
-import { NAV_ITEMS } from '../../data/data';
+import { NAV_ITEMS } from '../../components/NavBar/NavBarData';
 
 export default function StickyNavAndFooter({ children }: PropsWithChildren) {
     const theme = useTheme()

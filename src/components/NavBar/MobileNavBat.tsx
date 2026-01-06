@@ -7,12 +7,12 @@ import {
     useColorModeValue,
     useDisclosure,
 } from '@chakra-ui/react'
-import { 
+import {
     ChevronDownIcon,
 } from '@chakra-ui/icons'
 import { NavItem, NavProps_t } from './NavBarTypes.ts/NavItem'
 
-export default function MobileNavBar({navItems} : NavProps_t) {
+export default function MobileNavBar({ navItems }: NavProps_t) {
     return (
         <Stack bg={useColorModeValue('white', 'gray.800')} p={4} display={{ lg: 'none' }} >
             {navItems.map((navItem) => (
@@ -26,7 +26,7 @@ const MobileNavItem = ({ label, children, href }: NavItem) => {
     const { isOpen, onToggle, onClose, onOpen } = useDisclosure()
 
     return (
-        <Stack spacing={4} onClick={children && onToggle} onMouseEnter = { onOpen }onMouseLeave = { onClose } >
+        <Stack spacing={4} onClick={children && onToggle} onMouseEnter={onOpen} onMouseLeave={onClose} >
             <Box
                 py={2}
                 as="a"
@@ -38,7 +38,7 @@ const MobileNavItem = ({ label, children, href }: NavItem) => {
                     textDecoration: 'none',
                 }}
                 display={'flex'}
-                
+
             >
                 <Text fontWeight={600} color={useColorModeValue('gray.600', 'gray.200')}>
                     {label}
@@ -63,11 +63,11 @@ const MobileNavItem = ({ label, children, href }: NavItem) => {
                     borderStyle={'solid'}
                     borderColor={useColorModeValue('gray.200', 'gray.700')}
                     align={'start'}
-                    >
+                >
                     {children &&
                         children.map((child) => (
                             <Box as="a" key={child.label} py={2} href={child.href}
-                            target={child.target ?? ''}>
+                                target={child.target ?? ''}>
                                 {child.label}
                                 <br></br>
                                 {child.subLabel}

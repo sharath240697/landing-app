@@ -1,17 +1,16 @@
-import IntroductionWithImage from "../components/IntroductionWithImage";
-import MainImageCarousel from "../components/MainImageCarousel";
+import IntroductionWithImage from "../components/IntroductionWithImage/IntroductionWithImage";
+import MainImageCarousel from "../components/Carousel/MainImageCarousal/MainImageCarousel";
 import StickyNavAndFooter from "./layout/StickyNavAndFooter";
-import {
-    libraryMainBlog, genericLearningPageIntroduction,
-    LearningProgramme, CulturalLearningProgramme
-} from "../data/data";
+import { LearningProgramme, CulturalLearningProgramme } from "../components/Card/ElevatedSideImageCard/ElevatedSideImageCardData";
+import { libraryMainBlog } from "../components/Card/CarousalCard/CarouselCardData";
+import { genericLearningPageIntroduction } from "../components/IntroductionWithImage/IntroductionWithImageData";
 import { Box, Card, CardBody, CardHeader, Text, useDisclosure } from "@chakra-ui/react";
 import krishnamutrthi from '../resources/images/krishnamutrthi.jpg'
 import { bodyBGColor, headingPrimaryFont, headingSecondaryFont, primaryColor, primaryFontSize, secondaryColorTwo, white } from "../config";
-import Post from "../components/ModalPost";
-import { CarouselCardDetails_t } from "../components/Carousels/CarouselCard";
-import DividerAbsoluteCenter from "../components/DividerAbsoluteCenter";
-import ElevatedCardCarousal from "../components/Carousels/ElevatedSideImageCardCarousal";
+import ModalPost from "../components/Post/ModalPost/ModalPost";
+import { CarouselCardDetails_t } from "../components/Card/CarousalCard/CarouselCardTypes";
+import DividerAbsoluteCenter from "../components/CustomUtilComponents/DividerAbsoluteCenter/DividerAbsoluteCenter";
+import ElevatedCardCarousal from "../components/Carousel/ElevatedCardCarousal/ElevatedCardCarousal";
 
 export default function GenericLearning() {
     const { isOpen, onToggle } = useDisclosure()
@@ -98,7 +97,7 @@ export default function GenericLearning() {
                 </CardBody>
                 <br />
             </Card>
-            {isOpen && <Post card={libraryMainBlogForLibPage}
+            {isOpen && <ModalPost card={libraryMainBlogForLibPage}
                 isOpen={isOpen}
                 onClose={onClose} />}
         </StickyNavAndFooter>

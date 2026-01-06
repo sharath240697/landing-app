@@ -1,10 +1,10 @@
 
 import { PropsWithChildren } from 'react'
 import { Box } from "@chakra-ui/react";
-import { maxWidth} from "../../config";
+import { maxWidth } from "../../config";
 import { NavBar } from '@sharath240697/sds-ui';
 import ResponsiveFooter from '../../components/Footer/ResponsiveFooter';
-import { NAV_ITEMS } from '../../data/data';
+import { NAV_ITEMS } from '../../components/NavBar/NavBarData';
 
 
 export default function NonStickyNavAndFooter({ children }: PropsWithChildren) {
@@ -21,7 +21,7 @@ export default function NonStickyNavAndFooter({ children }: PropsWithChildren) {
                 <br />
                 <br />
             </Box>
-            <ResponsiveFooter/> 
+            <ResponsiveFooter />
         </>
     )
 }

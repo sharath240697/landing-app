@@ -31,7 +31,7 @@ export default function DesktopNavBar({ navItems }: NavProps_t) {
                 <Box display={"flex"} width={"7rem"} justifyContent={"space-around"} alignItems={"center"} key={navItem.label}>
                     <Box key={navItem.label}
                         rounded={'xl'}
-                        h={{ lg:"2.5rem"}}
+                        h={{ lg: "2.5rem" }}
                         alignContent={"center"}
                         _hover={{
                             backgroundColor: secondaryColorTwo,
