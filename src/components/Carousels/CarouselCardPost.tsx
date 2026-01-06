@@ -36,7 +36,7 @@ export default function CarouselCardPost({ card, imageHeight, footerButtonHandle
             <CardHeader textAlign={"center"} pb={0} >
                 <Heading size='md' color={primaryColor}> {card.title}</Heading>
             </CardHeader>
-            <CardBody pt={primaryFontSize} pr={useBreakpointValue({ base: 0, md: "3rem" })} pl={useBreakpointValue({ base: 0, md: "3rem" })} h="40%" >
+            <CardBody className="body1" pt={primaryFontSize} pr={useBreakpointValue({ base: 0, md: "3rem" })} pl={useBreakpointValue({ base: 0, md: "3rem" })} h="40%" >
                 <Box height={imageHeight} width={"full"} overflow={"hidden"}
                     pr={{ base: "0", md: primaryFontSize }}
                     pl={{ base: "0", md: primaryFontSize }}
@@ -50,10 +50,10 @@ export default function CarouselCardPost({ card, imageHeight, footerButtonHandle
                     <Box p={"0.5rem"}>
                         <Heading textAlign="center" fontSize={secondaryFontSize} color={primaryColor}>{card.body.title}</Heading>
                         <br />
-                        <Box overflow={"scroll"} height={"11rem"}>
-                            <Text pr={"0.5rem"} pl={"0.5rem"} justifyContent={"center"} color={secondaryColorTwo} >
+                        <Box className="some"  overflow={"scroll"} maxHeight={"10rem"}>
+                            <Box maxHeight={"8rem"} pr={"0.5rem"} pl={"0.5rem"} justifyContent={"center"} color={secondaryColorTwo} >
                                 {card.body.shortContent}
-                            </Text>
+                            </Box>
                         </Box>
                     </Box>
                 </Box>

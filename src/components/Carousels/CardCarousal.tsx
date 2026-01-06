@@ -53,15 +53,14 @@ export default function CardCarousal({ cards, imageHeight, containerTitle, subTi
             <CarouselCard key={card.id} card={card} imageHeight={imageHeight!} />
     ))
 
-    const arrows = useBreakpointValue({ ssr: false, base: true, lg: false })
+    const arrows = useBreakpointValue({ ssr: false, base: true, lg: cards.length > 3 })
     if (!carouselSettings.arrows) {
         carouselSettings.arrows = arrows
     }
 
     const carouselContainerStyle: CarouselcontainerStyles_t = {
         position: useBreakpointValue({ base: "relative", lg: "static" })!,
-        height: useBreakpointValue({ base: "30rem" })!,
-
+        height: useBreakpointValue({ base: "31rem" })!,
         width: 'full',
         overflow: 'hidden',
         zIndex: 0
@@ -73,10 +72,11 @@ export default function CardCarousal({ cards, imageHeight, containerTitle, subTi
             mr={headingSecondaryFont}
             mb={{ base: headingSecondaryFont, lg: primaryFontSize }}
             maxW={{ base: "100vW", "2xl": maxWidth }}
+            h={"38rem"}
         >
             {containerTitle &&
                 (<DividerAbsoluteCenter bg={bodyBGColor} dividerBorderColor={primaryColor}>
-                    <Text fontSize={headingPrimaryFont} color={primaryColor}>{containerTitle}</Text>
+                    <Text fontSize={{base: containerTitle.length > 8 || containerTitle.includes(" ") ? "1.2rem" : "3rem" , md:headingPrimaryFont}} color={primaryColor}>{containerTitle}</Text>
                 </DividerAbsoluteCenter>)
             }
             {
@@ -85,10 +85,10 @@ export default function CardCarousal({ cards, imageHeight, containerTitle, subTi
                 </Box>
             }
             <br />
-            <Carousel cards={carouselItems} carouselSettings={carouselSettings}
-                sliderArrowLeftTop={useBreakpointValue({ base: "30%" })}
-                sliderArrowRightTop={useBreakpointValue({ base: "30%" })}
-                containerStyles={carouselContainerStyle}
-            />
+                <Carousel cards={carouselItems} carouselSettings={carouselSettings}
+                    sliderArrowLeftTop={useBreakpointValue({ base: "30%" })}
+                    sliderArrowRightTop={useBreakpointValue({ base: "30%" })}
+                    containerStyles={carouselContainerStyle}
+                />
         </Box>)
 }

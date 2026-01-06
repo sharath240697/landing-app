@@ -1,6 +1,5 @@
 import { Box, Text, useBreakpointValue } from "@chakra-ui/react";
 import { bodyBGColor, headingPrimaryFont, headingSecondaryFont, primaryColor } from "../config";
-import { libraryCards } from "../data/data";
 import Post from "./ModalPost";
 import CarouselCardPost from "./Carousels/CarouselCardPost";
 import DividerAbsoluteCenter from "./DividerAbsoluteCenter";
@@ -8,41 +7,47 @@ import { useEffect, useState } from "react";
 import { CarouselCardDetails_t } from "./Carousels/CarouselCard";
 import { useNavigate } from "react-router-dom";
 
-export default function LibraryBlog() {
+interface BlogPostProps {
+    post: CarouselCardDetails_t
+    title?: string
+    id?: string
+}
+
+export default function BlogPost({ post, title="", id=undefined }: BlogPostProps) {
     const urlParam = new URLSearchParams(window.location.search);
     const imageHeight = useBreakpointValue({ base: "15rem", md: "20rem" }, { ssr: false })
     const [isOpen, setIsOpen] = useState(true);
     const navigate = useNavigate();
+    const postId = id? id : post.groupId
     function onClose() {
         setIsOpen(false)
-        navigate(`/blog#${libraryCards[0].groupId}`)
+        navigate(`/blog#${post.groupId}`)
     }
 
     const [modelPost, setModelPost] = useState<CarouselCardDetails_t | undefined>(undefined);
 
     useEffect(() => {
         if (urlParam.get("id") && !modelPost) {
-            const redirectedPost = [...libraryCards].filter(card => card.groupId + "_" + card.id == urlParam.get("id"))
-            redirectedPost.length === 1 ? setModelPost(redirectedPost[0]) : setModelPost(undefined)
+            const redirectedPost = post.groupId + "_" + post.id == urlParam.get("id")
+            setModelPost(redirectedPost ? post : undefined)
         }
     }, [modelPost])
 
     function handleClick(id: string) {
         setIsOpen(true)
-        const selectedPost = libraryCards.filter(card => card.groupId+"_"+card.id == id)
-        setModelPost(selectedPost.length == 1 ? selectedPost[0] : undefined)
+        setModelPost(post)
     }
 
     return (
-        <Box id="library">
+        <Box id={ postId }>
             <DividerAbsoluteCenter bg={bodyBGColor} dividerBorderColor={primaryColor} >
-                <Text fontSize={{ base: headingSecondaryFont, lg: headingPrimaryFont }} textAlign={"center"}
+                {title && <Text fontSize={{ base: headingSecondaryFont, lg: headingPrimaryFont }} textAlign={"center"}
                     color={primaryColor}
-                >Library</Text>
+                >{title}</Text>}
             </DividerAbsoluteCenter>
             <Box >
                 <br />
-                <CarouselCardPost card={libraryCards[0]} imageHeight={imageHeight!} footerButtonHandleClick={handleClick} />
+                <CarouselCardPost card={post} imageHeight={imageHeight!} footerButtonHandleClick={handleClick} />
                 {modelPost
                     && <Post card={modelPost}
                         isOpen={isOpen}

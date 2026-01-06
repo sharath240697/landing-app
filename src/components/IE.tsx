@@ -106,7 +106,7 @@ export default function IEngg({ id }: IEnggProps_t) {
                         <Button bg={primaryColor} color={"white"} minW={"4rem"}
                             m={2}
                             as='a'
-                            href="/our-experiences"
+                            href="/blog/our-experiences"
                             _hover={{
                                 backgroundColor: secondaryColorTwo,
                             }}> Our Experience</Button>

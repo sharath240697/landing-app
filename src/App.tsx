@@ -4,13 +4,15 @@ import Home from "./pages/Home";
 import About from "./pages/About";
 import BlogPage from "./pages/BlogPage";
 import HomeSchool from "./pages/HomeSchool";
-import Library from "./pages/Library";
+import Library from "./pages/learn/Library";
 import SoftwareSystems from "./pages/SoftwareSystems";
 import ExperiencesPage from "./pages/ExperiencesPage";
-import GenericLearning from "./pages/GenericLearning";
+import GenericLearning from "./pages/learn/GenericLearning";
 import PDSupport from "./pages/PDSupport";
 import TeamMembers from "./pages/TeamMembers";
-
+import Yoga from "./pages/learn/yoga/Yoga";
+import ClassicalIndianArts from "./pages/learn/ClassicalIndianArts";
+import HathaYoga from "./pages/learn/yoga/HathaYoga";
 
 const router = createBrowserRouter([
   {'path': '/', element: <Home />},
@@ -22,6 +24,9 @@ const router = createBrowserRouter([
   {'path': '/learn', element: <GenericLearning />},
   {'path': '/learn/pd-support', element: <PDSupport />},
   {'path': '/learn/library', element: <Library />},
+  {'path': '/learn/yoga', element: <Yoga />},
+  {'path': '/learn/yoga/hatha-yoga', element: <HathaYoga />},
+  {'path': '/learn/cultural-arts', element: <ClassicalIndianArts />},
   {'path': '/softwaresystems', element: <SoftwareSystems />},  
   {'path': '/blog/our-experiences', element: <ExperiencesPage />},
   {'path': '/blog/way-of-life', element: <ExperiencesPage />},

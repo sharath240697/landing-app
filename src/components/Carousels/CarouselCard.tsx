@@ -4,7 +4,7 @@ import { ReactElement } from "react";
 
 export interface CarouselCardBody {
     title: string;
-    shortContent: string;
+    shortContent: string | ReactElement;
     content: string | ReactElement;
 }
 export interface CarouselCardDetails_t {
@@ -58,26 +58,28 @@ export default function CarouselCard({ card, footerButtonHandleClick }: Carousel
                         <Heading textAlign="center" fontSize={secondaryFontSize} color={primaryColor}>{card.body.title}</Heading>
                         <br />
                         <Box overflow={"scroll"} height={"6rem"} >
-                            <Text pr={"0.5rem"} pl={"0.5rem"} justifyContent={"center"} color={secondaryColorTwo} >
+                            <Box pr={"0.5rem"} pl={"0.5rem"} justifyContent={"center"} color={secondaryColorTwo} >
                                 {card.body.shortContent}
-                            </Text>
+                            </Box>
                         </Box>
                     </Box>
                 </Box>
             </CardBody>
-            <CardFooter justifyContent={"center"}>
+            <CardFooter justifyContent={"center"} className=" text-right-test">
                 {
                     footerButtonHandleClick ?
                         <Button bg={primaryColor} color={"white"} onClick={() => footerButtonHandleClick(card.groupId+"_"+card.id)}
-                            _hover={{
+                        className=" text-right-test"    
+                        _hover={{
                                 backgroundColor: secondaryColorTwo,
                             }}
-                        >{card.footer}</Button> :
+                        >{card.footer}</Button> : card.footer ?
                         <Button bg={primaryColor} color={"white"} as={"a"} href={card.href}
+                        className=" text-right-test"
                             _hover={{
                                 backgroundColor: secondaryColorTwo,
                             }}
-                        >{card.footer}</Button>
+                        >{card.footer}</Button> : null
                 }
             </CardFooter>
         </Card>

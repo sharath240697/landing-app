@@ -67,10 +67,11 @@ export default function ElevatedSideImageCard({ img, title, subtitle, shortConte
                             position={"relative"}
                             mr = {"2rem"}
                             zIndex={0}
+                            borderRadius={"2rem"}
                             className={className + "_main-paper"}
                         >
                             <Box pt={{ base: "4rem" }}
-                                ml={{ base: "6rem" }}
+                                ml={{ base: "10rem" }}
                                 textAlign={{ base: "center" }}
                             >
                                 <Text
@@ -87,9 +88,10 @@ export default function ElevatedSideImageCard({ img, title, subtitle, shortConte
                                 >{subtitle}</Box>
                             </Box>
                             <Box
-                                mt={{ base: "6rem", md: "3rem" }}
+                            className="short-content"
+                                mt={{ base: "6rem", md: "2rem" }}
                                 ml={{ base: "1rem", md: "8rem", lg: "12rem" }}
-                                maxH={{ base: "10rem", lg: "15rem" }}
+                                maxH={{ base: "10rem", lg: "14rem" }}
                                 overflow={"scroll"}
                                 css={{
                                     '&::-webkit-scrollbar': {
@@ -97,9 +99,9 @@ export default function ElevatedSideImageCard({ img, title, subtitle, shortConte
                                     }
                                 }}
                             >
-                                <Text textAlign={"justify"} color={"#6D6358"}>
+                                <Box textAlign={"justify"} color={"#6D6358"}>
                                 {shortContent}
-                                </Text>
+                                </Box>
                                 <br />
                             </Box>
                         </Box>

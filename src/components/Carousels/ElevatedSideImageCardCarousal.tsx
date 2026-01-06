@@ -29,7 +29,7 @@ export default function ElevatedCardCarousal({ elevatedCards, containerTitle, su
                     slidesToShow: 1,
                     slidesToScroll: 1,
                     infinite: elevatedCards.length > 2,
-                    autoplay: elevatedCards.length > 2 ,
+                    autoplay: elevatedCards.length < 2,
                     autoplaySpeed: 2000,
                     dots: elevatedCards.length > 2 ,
                 }
@@ -40,7 +40,7 @@ export default function ElevatedCardCarousal({ elevatedCards, containerTitle, su
                     slidesToShow: elevatedCards.length > 2 ? 2 : elevatedCards.length,
                     slidesToScroll: 1,
                     infinite: elevatedCards.length > 2,
-                    autoplay: elevatedCards.length > 1 ,
+                    autoplay: elevatedCards.length < 2 ,
                     autoplaySpeed: 2000,
                     dots: elevatedCards.length > 2 ,
                 }
@@ -52,7 +52,7 @@ export default function ElevatedCardCarousal({ elevatedCards, containerTitle, su
                     slidesToScroll: 1,
                     infinite: elevatedCards.length > 1,
                     dots: elevatedCards.length > 1 ,
-                    autoplay: elevatedCards.length > 2,
+                    autoplay: elevatedCards.length < 2,
                     autoplaySpeed: 1000,
                     arrows: elevatedCards.length > 1,
                 }

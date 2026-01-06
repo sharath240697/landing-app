@@ -1,4 +1,4 @@
-import { Box, Button, Flex, Heading, Text } from "@chakra-ui/react";
+import { Box, Flex, Heading, Text, Tooltip } from "@chakra-ui/react";
 import { headingPrimaryFont, headingSecondaryFont, primaryColor, secondaryColorOne, secondaryColorTwo, secondaryFontSize } from "../config";
 import { Author, ItalicText } from "../components/CustomUtilComponents";
 import coulditbeeasy from '../resources/images/coulditbeeasy.png'
@@ -9,9 +9,20 @@ import spreadingjoy from '../resources/images/spreadingjoy.png'
 import intelligence from '../resources/images/intelligence.png'
 import me from '../resources/images/me.png'
 import read from '../resources/images/read.jpeg'
+import meditation from '../resources/images/meditation.jpg'
 import foodWastage from '../resources/images/foodWastage.jpg'
 import suicideprevention from '../resources/images/suicideprevention.png'
 import { NavItem } from "../components/NavBar/NavBarTypes.ts/NavItem";
+import upaYogaImg from '../resources/images/upayoga.jpg'
+import suryaShakthiImg from '../resources/images/suryashakthi.jpg'
+import angamardhanaImg from '../resources/images/angamardhana.jpg'
+import bhutashudhiImg from '../resources/images/bhutashuddhi.jpg'
+import suryaKriyaImg from '../resources/images/suryakriya.jpg'
+import yogasanasImg from '../resources/images/yogasanas.jpg'
+import hathaSymbolImg from '../resources/images/hathasymbol.jpeg'
+import nadaYogaImg from '../resources/images/nadayoga.png'
+import bhakthiYogaImg from '../resources/images/bhakthiYoga.jpg'
+
 
 export const NAV_ITEMS: Array<NavItem> = [
     { label: "Home", href: '/' },
@@ -41,16 +52,16 @@ export const NAV_ITEMS: Array<NavItem> = [
                 subLabel: 'Keeping MIND Young!',
                 href: '/learn',
             },
-            {
-                label: 'Professional Development',
-                subLabel: 'Moving on from Labour to Profession...',
-                href: '/learn/pd-support',
-            },
-            {
-                label: 'Library',
-                subLabel: 'Books are a great companion...',
-                href: '/learn/library',
-            },
+            // {
+            //     label: 'Professional Development',
+            //     subLabel: 'Moving on from Labour to Profession...',
+            //     href: '/learn/pd-support',
+            // },
+            // {
+            //     label: 'Library',
+            //     subLabel: 'Books are a great companion...',
+            //     href: '/learn/library',
+            // },
             // {
             //     label: 'Of Age Learning Center',
             //     subLabel: 'Does Learning ever end?',
@@ -146,11 +157,16 @@ export const NAV_ITEMS: Array<NavItem> = [
     {
         label: "Activities",
         children: [
+            // {
+            //     label: "Our Life",
+            //     subLabel: "is the work we do! coming soon...",
+            //     href: '/initiatives',
+            // }
             {
                 label: "Our Life",
-                subLabel: "is the work we do!",
-                href: '/initiatives',
-            }
+                subLabel: "is the work we do! coming soon...",
+                href: '#',
+            },
         ]
     },
     {
@@ -167,11 +183,11 @@ export const NAV_ITEMS: Array<NavItem> = [
                 subLabel: 'Events, News Letters Coming Soon',
                 href: '/blog/our-experiences',
             },
-            {
-                label: 'The Way of Life',
-                subLabel: 'beyond physilogy & psychology',
-                href: '/blog/way-of-life',
-            },
+            // {
+            //     label: 'The Way of Life',
+            //     subLabel: 'beyond physilogy & psychology',
+            //     href: '/blog/way-of-life',
+            // },
             {
                 label: 'Team',
                 subLabel: 'behind Swadharma Spandana',
@@ -195,13 +211,14 @@ const visionOneArticle = <>
         &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
         The story delicately addresses how the journey of life begins under the servitude of elements,
         bound by the rules of of nature, with various analogies such as fish being bound to the water and unfolds the journey on how
-        life traverses through the barrier of multitude of elements, like a amphibian tortoise, terrestrial boar and apparently surfacing
+        life traverses through the barrier of multitude of elements, from a amphibian tortoise to a terrestrial boar and apparently surfacing
         something subtle that is unbounded by the nature, bit by bit, step by step; Instincts (Vasanas), that can be calmed by commitment
-        and devotion (Narasimha - Lion), the thought and intellect that can scale the three world in other words dimensions of life, death
-        and beyond (Vamana), focus, dedication, discrimination (parashurama) the qualitative aspects of life narrated in these stories nudging
-        towards existential reality of awareness that starts to illuminate one’s true nature as historical figures like Rama, Krishna showcased.
+        and devotion (Narasimha - Lion). The thought and intellect that can scale the three worlds in other words life, death
+        and beyond (Vamana), and it goes on talking about focus, dedication, discrimination (parashurama) the qualitative aspects of life.
+        These qualitative aspects of life narrated in these stories nudges one towards existential reality of awareness that starts to illuminate
+        one’s true nature as historical figures like Rama, Krishna showcased.
         Their life is the epitome of Intelligence, unbridled love and joy beyond reasons, and gently, subtly surfacing the jewel of freedom as Buddhas,
-        leading towards the true nature of life beyond elemental play described as kalki, mystic, consciousness or god a mere word can’t do justice!
+        leading towards the true nature of life beyond elemental play described as kalki, mystic, consciousness or god, a mere word can’t do justice!
     </Text>
     <br />
 
@@ -596,7 +613,7 @@ const missionThreeArticle = (<>
     <br />
 
     <Text>
-        Though our "ithihasa", the rich history, whihc seem like mixture of many things, in all its essence is just an attempt to convey a single fact;
+        Though our "ithihasa", the rich history, which seem like mixture of many things, in all its essence is just an attempt to convey a single fact;
         To put it in words relevant to today's world by borrowing the words of swami vivekananda,
     </Text>
     <br />
@@ -634,6 +651,10 @@ const libraryHref = {
     three: "/blog?id=library_three"
 }
 
+const yogaHref = {
+    one: "/blog?id=yoga_one",
+}
+
 const visionBlogTitle = {
     one: "Having Doing Being!",
     two: "Intelligence Amid AI!",
@@ -647,6 +668,10 @@ const missionBlogTitle = {
 
 const libraryBlogTitle = {
     one: "Why Read?!"
+}
+
+const yogaBlogTitle = {
+    one: "Why Yoga?!",
 }
 
 
@@ -797,9 +822,198 @@ const missionThree = {
     }
 }
 
+const hathaYogaShortContent = (<Box>
+    The body is a very large part of who you are right now.
+    The science of using the body to hasten one&apos;s evolutionary process is hatha yoga.
+    Health and fitness are just the side-benefits of Hatha Yoga.
+    Classical Hatha Yoga is a powerful system to prepare the system to explore our full potential.
+</Box>)
+
+const hataYoga = {
+    "id": "hata-yoga",
+    "groupId": "paths-to-yoga",
+    "title": "Hatha Yoga",
+    "image": hathaSymbolImg,
+    "imageAlt": "Hatha Yoga Symbol    Image source: https://www.instagram.com/isha.foundation/",
+    "body": {
+        "title": "Ha Sun; tha Moon",
+        "content": "",
+        "shortContent": hathaYogaShortContent
+    },
+    "footer": "Learn",
+    "isArticle": false,
+    "isInitiallyOpen": false,
+    "href": "/learn/yoga/hatha-yoga",
+}
+
+const nadaYoga = {
+    "id": "nada-yoga",
+    "groupId": "paths-to-yoga",
+    "title": "Nada Yoga",
+    "image": nadaYogaImg,
+    "imageAlt": "Nada Yoga    Image source: unknown",
+    "body": {
+        "title": "In the beginning was the Word, and the Word was with God, and the Word was God.",
+        "content": "Coming soon...",
+        "shortContent": `Sound has an impact on both the body and the mind. 
+        A mantra is a mathematically organized sound pattern that has a deep impact on the system. 
+        One can break through limitations in so many different ways just by uttering certain mantras.`
+    },
+    "footer": "Chant",
+    "isArticle": false,
+    "isInitiallyOpen": false,
+    "href": visionBlogHref.one
+}
+
+const bhakthiYoga = {
+    "id": "bhakthi-yoga",
+    "groupId": "paths-to-yoga",
+    "title": "Bhakthi Yoga",
+    "image": bhakthiYogaImg,
+    "imageAlt": "Bhakthi Yoga    Image source: unknown",
+    "body": {
+        "title": "Using intensity of emotion for transcendence",
+        "content": "Coming soon...",
+        "shortContent": `The only thing is, emotion can take different forms. It can take very sweet and wonderful forms, 
+        it can take absolutely nasty and horrendous forms. The thing is to train it to take a sweet and beautiful
+        form. Devotion is a way of transforming your emotion from negativity to pleasantness.`
+    },
+    "footer": "Become",
+    "isArticle": false,
+    "isInitiallyOpen": false,
+    "href": visionBlogHref.one
+}
+
+const hataYogaUpaYoga = {
+    "id": "upa-yoga",
+    "groupId": "hatha-yoga-beginner",
+    "title": "UpaYoga",
+    "image": upaYogaImg,
+    "imageAlt": "UpaYoga    Image source: https://www.instagram.com/isha.foundation/",
+    "body": {
+        "title": "A Start Line...",
+        "content": ``,
+        "shortContent": `Upa Yoga, a powerful practice which activates the physical, psychological 
+        and energy dimensions of a human being,
+        allowing one to live a complete physical life. It is best for casual practitioners seeking
+        higher levels of physical and psychological wellbeing."`
+    },
+    "footer": "",
+    "isArticle": false,
+    "isInitiallyOpen": false,
+    "href": visionBlogHref.one,
+}
+
+const hataYogaSuryaShakti = {
+    "id": "surya-shakti",
+    "groupId": "hata-yoga-beginner",
+    "title": "Surya Shakti",
+    "image": suryaShakthiImg,
+    "imageAlt": "Surya Shakti    Image source: https://www.instagram.com/isha.foundation/",
+    "body": {
+        "title": "Gratitude to the Source...",
+        "content": "Coming soon...",
+        "shortContent": `A human being is ill only because he does not know how to be still.
+        if one has to be still, they must have a good strong spine otherwise they can't. Surya Shakti is
+        a complete process which strengthens the spine and the various aspects of the body such as the muscles, 
+        tendons, ligaments joints, and the internal organs.`
+    },
+    "footer": "",
+    "isArticle": false,
+    "isInitiallyOpen": false,
+    "href": visionBlogHref.one,
+}
+
+const hataYogaAngamardhana = {
+    "id": "angamardhana",
+    "groupId": "hata-yoga-beginner",
+    "title": "Angamardhana",
+    "image": angamardhanaImg,
+    "imageAlt": "Angamardhana    Image source: https://www.instagram.com/isha.foundation/",
+    "body": {
+        "title": "Mastering the Limbs, Physically and Mentally...",
+        "content": "Coming soon...",
+        "shortContent": `The word “Angamardana” means to have mastery over your limbs or body parts. 
+        Whatever action you want to perform in this world, how much mastery you have over your 
+        limbs determines how well you are going to do it.
+        Even if you just look at it as an exercise form, Angamardana will definitely pass the test.
+        But strengthening the muscle and bringing fat levels down are just fringe benefits. 
+        The important thing about whatever sadhana you are doing, whether it is Angamardana or anything else,
+        is that we are trying to work up the energy system to a certain level of energy and integrity of energy.`
+    },
+    "footer": "",
+    "isArticle": false,
+    "isInitiallyOpen": false,
+    "href": visionBlogHref.one
+}
+
+const hataYogaBhutaShudhi = {
+    "id": "bhutashudhi",
+    "groupId": "hatha-yoga-advanced",
+    "title": "Bhuta Shudhi",
+    "image": bhutashudhiImg,
+    "imageAlt": "Bhuta Shudhi    Image source: https://www.instagram.com/isha.foundation/",
+    "body": {
+        "title": "Knowing the source...",
+        "content": "Coming soon...",
+        "shortContent": `The basis for all creation, including the physical body, is the group of five elements,
+        earth, water, wind, fire, and space. The wellbeing of the body and mind can be established by purifying
+        these five elements within the human system. This process also shapes the body into a stepping stone 
+        towards one’s ultimate wellbeing.`
+    },
+    "footer": "",
+    "isArticle": false,
+    "isInitiallyOpen": false,
+    "href": visionBlogHref.one,
+}
+
+const hataYogaSuryaKriya = {
+    "id": "surya-kriya",
+    "groupId": "hata-yoga-advanced",
+    "title": "Surya Kriya",
+    "image": suryaKriyaImg,
+    "imageAlt": "Surya Kriya    Image source: https://www.instagram.com/isha.foundation/",
+    "body": {
+        "title": "Intimacy with the source...",
+        "content": "Coming soon...",
+        "shortContent": `Surya Kriya is the fundamental practice and a powerful process of activating the sun within us. 
+        This is a refined process that needs enormous attention in terms of the geometry of the body.
+        Surya Kriya has more spiritual intentions and more powerful connotations attached to it which need to be
+        taught carefully and learnt with a certain level of involvement.`
+    },
+    "footer": "",
+    "isArticle": false,
+    "isInitiallyOpen": false,
+    "href": visionBlogHref.one,
+}
+
+const hataYogaYogasanas = {
+    "id": "yogasanas",
+    "groupId": "hata-yoga-advanced",
+    "title": "Yogasanas",
+    "image": yogasanasImg,
+    "imageAlt": "Yogasanas    Image source: https://www.instagram.com/isha.foundation/",
+    "body": {
+        "title": "Becoming the source...",
+        "content": "Coming soon...",
+        "shortContent": `Yoga is about creating a union between these two dimensions – inner and outer,
+        you and the rest, you and the other. When there is no “you” and “the other,” when there is just
+        “you” and “you,” that is yoga. Asanas are a physical form of approaching this ultimate union,
+        because the physical body is the easiest thing to work with.`
+    },
+    "footer": "",
+    "isArticle": false,
+    "isInitiallyOpen": false,
+    "href": visionBlogHref.one
+}
+
+
 
 export const visionCards = [visionOne, visionTwo, visionThree]
 export const missionCards = [missionOne, missionTwo, missionThree]
+export const hataYogaBeginnerCards = [hataYogaUpaYoga, hataYogaAngamardhana, hataYogaSuryaShakti]
+export const hataYogaAdvancedCards = [hataYogaBhutaShudhi, hataYogaSuryaKriya, hataYogaYogasanas]
+export const pathsToYogaCards = [hataYoga, nadaYoga, bhakthiYoga]
 
 export const mainPageIntroduction = (<Box
     width={{ base: "100%", lg: "40vw" }}
@@ -904,7 +1118,7 @@ const libraryOneArticle = (<>
     <Text>
         &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
         As the inner movements grow in its complications, the meaning, the language itself becomes fuzzy! isn't it? There's little or no misunderstanding
-        when the expression of humana originates from survival aspects of life like hunger, physical pain and needs or need for respect to a certain extent
+        when the expression of human originates from survival aspects of life like hunger, physical pain and needs or need for respect to a certain extent
         but man oh man, beyond these, there are whole bunch of pandora boxes!
     </Text>
     <br />
@@ -920,7 +1134,7 @@ const libraryOneArticle = (<>
     </Text>
     <br />
     <Text>
-        Once we pass the horizon of survival aspects, the process of readin g acquires a whole different quality! An awareness that meanings were given to the
+        Once we pass the horizon of survival aspects, the process of reading acquires a whole different quality! An awareness that meanings were given to the
         words by inner movements and the understanding of the inner realm is not in expressing but in experience. Philosophy is a great intermediary tool but understanding of the complicated human emotions doesn't happen from the patterns of philosophical expressions
         but by the sophisticated practice of stillness!
     </Text>
@@ -962,6 +1176,132 @@ export const libraryMainBlog = {
     "previous": {
         "href": missionBlogHref.three,
         "title": missionBlogTitle.three
+    },
+    "next": {
+        "href": yogaHref.one,
+        "title": yogaBlogTitle.one
+    }
+}
+
+const whyYoga = (<Box color={secondaryColorTwo} >
+    <Text color={primaryColor}>Why Yoga?</Text>
+    <Text>
+        is not the question, Why not Yoga? is the question.
+    </Text>
+    <Text>
+        We don&apos;t let this grow in us! but there&apos;s always a thought, feeling, emotion in the background that
+    </Text>
+    <Text textAlign={"center"} color={primaryColor}>
+        &quot;nothing truly satisfies me&quot;
+    </Text>
+    <Text textAlign={"center"} color={primaryColor}>
+        &quot;nobody truly understands me&quot;
+    </Text>
+    <Text>
+        haven&apos;t you been here?
+    </Text>
+    <Text>
+        This is neither to be ignored, nor to be flaunted, but to be with!
+        For one&apos;s own growth; And now yoga...
+    </Text>
+</Box>)
+
+const yogaMainBlogContent = (<Box>
+    <Text>
+        In current times considering the state of human predicament, direction of the society,
+        it is easy to define, communicate what YOGA is not, rather than attempting to define what YOGA is.
+        Any attempt to define YOGA would be like searching for a number that&apos;s infinite. When human,
+        an individual state of mind is such that it is only concerned with the number, counting slightly
+        higher number than they come across; What is the point of defining infinity? but as long as Life
+        exists, human consciousness will not settle.
+    </Text>
+    <Text>
+        &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+        Whether one is aware or not, able to handle it or not, desires it or not, life does not care!
+        Consciousness in various ways drives the life towards the infinite and life propagates that drive
+        to the field of mind in innumerable forms. In the form of desire, jealousy, greed, envy, pride,
+        arrogance, ambition to name a few. One is successful in the society when they have more money,
+        bigger home, better car or slightly richer than their neighbors. In most of the humans life the only
+        purpose or aspect of living is being better than someone else, utmost being better than their past
+        self, but comparison has become inevitable.
+    </Text>
+    <br />
+
+    <Text>
+        When the mind is questioning only from the point of comparison, is it not better and effective
+        to say no rather than attempting to convey that comparison is not the way? There is no way
+        life would let the mind be stuck at comparison forever anyway, hence there is no way seeking
+        would stop, so till thers is an evolution till the point where a individual perceives the limitation
+        of mind, it becomes rather very important to entertain the mind, which otherwise feels subjugated,
+        oppressed. A patient &quot;no&quot; is important.
+    </Text>
+    <Text>
+        &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+        It is of great importance, relavence and urgent to address what YOGA is not. In the world of economics,
+        where the word &quot;profit&quot; has become the only metric, the word &quot;YOGA&quot; has become a
+        new business for cashing in little more money than the other. While it being used as such, &quot;YOGA&quot;
+        is no business, &quot;YOGA&quot; is no label that is being put on age old trade of acrobatics, physical
+        exercises, breathing exercise or fitness industry. &quot;YOGA&quot; is no maketing strategy for gaining customers.
+        &quot;YOGA&quot; is no method for achieving spot light, recognition. &quot;YOGA&quot; is no way for becoming
+        famous, rich or successful than the other. &quot;YOGA&quot; is no demostration of blind fold reading, driving or
+        bending spoons. &quot;YOGA&quot; is no special ability or a circus trick. &quot;YOGA&quot; is no way of becoming
+        better than somebody or oneself for that matter; So Why YOGA?
+    </Text>
+    <br />
+    {whyYoga}
+    <br />
+    <Text>
+        Yoga is no number, it is infinite. In culture and tradition the literal representation and the
+        translation would be &quot;union&quot;, becoming infinite from being one or two. While there are
+        many ways and practices to experience &quot;YOGA&quot;, it is wise not to put a definition on the
+        experience; it is very important to keep the knowledge of the possibility alive. This is important,
+        to preserve this shard of compassion for those who acknowledge the limitation of mind and confront
+        the scathing and wrenching pain of ignorance.
+    </Text>
+    <Text>
+        &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+        Though everyone keeps playing blind eye to the obvious questions, at some point in time an individual
+        can not ignore the basis and the fragile nature of one&apos;s own existence. An individual will have
+        to come face to face with questions and the facts that is been taken for granted, that
+    </Text>
+    <Text textAlign={"center"} color={secondaryColorTwo}>
+        <br />
+        we don&apos;t know the source of our own breath that keeps us alive <br />
+        we don&apos;t know who we are when we are asleep <br />
+        we don&apos;t know what happens when body&apos;s time is up <br />
+    </Text>
+    <br />
+    <Box>
+        An individual has to face them, which is each and every one of us but in a different point of time.
+
+    </Box>
+    <Tooltip label="Click">
+        <Text as="a" href={"https://isha.sadhguru.org/yoga/new-to-yoga/what-is-yoga/"}
+            color={primaryColor}
+            target="_blank">
+            So what is yoga? Read on ...
+        </Text>
+    </Tooltip>
+</Box>)
+
+export const yogaMainBlog = {
+    "id": "one",
+    "groupId": "yoga",
+    "title": yogaBlogTitle.one,
+    "image": meditation,
+    "imageAlt": "PlaceHolder",
+    "body": {
+        "title": "YOGA - Your Only Guide is Awareness",
+        "content": yogaMainBlogContent,
+        "shortContent": whyYoga
+    },
+    "footer": "Read",
+    "href": yogaHref.one,
+    "isArticle": false,
+    "isInitiallyOpen": false,
+    "previous": {
+        "href": libraryHref.one,
+        "title": libraryBlogTitle.one
     }
 }
 
@@ -988,16 +1328,75 @@ export const libraryPageIntroduction = (<>
     </Box>
 </>)
 
+export const yogaPageIntroduction = (<>
+    <Box
+        width={{ base: "100%", lg: "35vw" }}
+        maxW={{ base: "100%", lg: "40rem" }}
+        pr={"3rem"}
+        paddingTop={{ base: headingSecondaryFont, lg: "0" }}>
 
+        <Text fontSize={headingPrimaryFont} textAlign={"center"} color={primaryColor}>Your Only Guide is Awareness</Text>
+        <Box textAlign={"justify"} color={secondaryColorTwo}>
+            <Box textAlign={"right"} >
+                <ItalicText> ~~~ YOGA</ItalicText>
+            </Box>
+            <br />
+            <Text color={primaryColor} fontSize={secondaryFontSize}>Why Yoga?</Text>
+            <Box>
+                is not the question, Why not Yoga? is the question.
+                <Box>
+                    We don&apos;t let this grow in us! but there&apos;s always a thought,
+                    feeling, emotion in the background that
+                    <Box color={primaryColor} textAlign={"center"}>
+                        &quot;nothing truly satisfies me&quot;
+                    </Box>
+                    <Box color={primaryColor} textAlign={"center"}>
+                        &quot;nobody truly understands me&quot;
+                    </Box>
+                    haven&apos;t you been here?
+                    <br />
+                    This is neither to be ignored, nor to be flaunted,
+                    but to be with!
+                    <br />
+                    For one&apos;s own growth; And now yoga...
+                </Box>
+            </Box>
+            <Author />
+        </Box>
+    </Box>
+</>)
 
+export const hathaYogaPageIntroduction = (<>
+    <Box
+        width={{ base: "100%", lg: "35vw" }}
+        maxW={{ base: "100%", lg: "40rem" }}
+        pr={"3rem"}
+        paddingTop={{ base: headingSecondaryFont, lg: "0" }}>
 
-
-export const libraryCards = [libraryMainBlog]
+        <Text fontSize={headingPrimaryFont} textAlign={"center"} color={primaryColor}>Classical Hatha Yoga</Text>
+        <Box textAlign={"justify"} color={secondaryColorTwo}>
+            <br />
+            <Box>
+                The body is a very large part of who you are right now.
+                The science of using the body to hasten one&apos;s evolutionary process is hatha yoga.
+                Health and fitness are just the side-benefits of Hatha Yoga.
+                Classical Hatha Yoga is a powerful system to prepare the human system to explore our full potential.
+            </Box>
+            <br />
+            <Text>
+                &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                Dedicating a certain amount of effort and time to see that the body does not
+                become a barrier is important, hence Hatha Yoga.
+            </Text>
+            <Author>Sadhguru</Author>
+        </Box>
+    </Box>
+</>)
 
 const sharathExperienceModel = (
     <>
         <Text textAlign={"justify"} color={"#6D6358"}>
-            As i anguished the strangling of the subjective boundries of the limited perception, Inner Enggineering came like a natural phenomenon,
+            As i anguished the strangling subjective boundries of the limited perception, Inner Enggineering came like a natural phenomenon,
             akin to a season for the flowers to  bloom.
         </Text>
 
@@ -1020,7 +1419,7 @@ export const iEExperiences = [{
     "imgAlt": "Sharath",
     "title": "Sharath",
     "subtitle": "Software Engineer",
-    "shortContent": "\"As i anguish the strangling of the subjective boundries of the limited perception, Inner Enggineering came like a natural phenomenon, akin to a season for the flowers to  bloom.\"",
+    "shortContent": "\"As i anguished the strangling subjective boundries of the limited perception, Inner Enggineering came like a natural phenomenon, akin to a season for the flowers to  bloom.\"",
     "content": `Though it is obvious that the life stems from the objective, progressing through the subjective and ultimately culminating where it all began,
                 the mind struggled to come to terms with it being torn apart by the subjective boundries; Inner Enggineering is a way of liting a lamp to see that
                 its not life and death but birth, living and death are nothing but a phases of life;
@@ -1042,29 +1441,98 @@ export const TeamMembersIntro = [{
     "href": "/blog/sharath"
 },]
 
-export const LearningProgramme = [{
-    "card": {
-        "img": read,
-        "imgAlt": "Learn",
-        "title": "Learn Skills",
-        "subtitle": "Start Where You Left!",
-        "shortContent": "The Education ",
-        "content": ``,
-        "hoverTitle": "Read More"
+const yogastha = (
+    <Box ml={"4.5rem"}>
+        <Text>योगस्थः कुरु कर्माणि</Text>
+        <Text>सङ्गं त्यक्त्वा धनञ्जय ।</Text>
+        <Text>सिद्ध्यसिद्ध्योः समो भूत्वा</Text>
+        <Text>समत्वं योग उच्यते ॥</Text>
+    </Box>
+)
+
+const yogasthaTranslation = (
+    <Box textAlign={"center"} mb={0}>
+        <Text >Established in yoga, perform action</Text>
+        <Text >abandoning attachment;</Text>
+        <Text >remaining equal in success and failure—</Text>
+        <Text >this equanimity is called yoga.</Text>
+    </Box>
+)
+
+const yogasthaContent = (
+    <Flex direction={"column"}>
+        <Box mb={{ base: "0", md: "1rem" }}>
+            {yogastha}
+        </Box>
+        <Box>
+            {yogasthaTranslation}
+        </Box>
+    </Flex>
+)
+
+export const LearningProgramme = [
+    // {
+    //     "card": {
+    //         "img": spreadingjoy,
+    //         "imgAlt": "PD Support",
+    //         "title": "Professional",
+    //         "subtitle": "Development Support",
+    //         "shortContent": "A way to explore the term Profession from various perspectives, with the ultimate goal of having a taste of wellbeing and fullfillment.",
+    //         "content": ``,
+    //         "hoverTitle": "Read More"
+    //     },
+    //     "href": "/learn/pd-support"
+    // }, 
+    // {
+    //     "card": {
+    //         "img": read,
+    //         "imgAlt": "Learn",
+    //         "title": "Learn Skills",
+    //         "subtitle": "Start Where You Left!",
+    //         "shortContent": "It's a myth that learning ends, our mission is to nurture a environment where learning paves the path to come together and explore life in its entirety.",
+    //         "content": ``,
+    //         "hoverTitle": "Read More"
+    //     },
+    //     "href": "/learn"
+    // }
+    {
+        "card": {
+            "img": meditation,
+            "imgAlt": "Yoga",
+            "title": "Yoga",
+            "subtitle": "SwaDharma Spandana",
+            "shortContent": yogasthaContent,
+            "content": `something`,
+            "hoverTitle": "Read More"
+        },
+        "href": "/learn/yoga"
     },
-    "href": "/learn"
-}, {
-    "card": {
-        "img": spreadingjoy,
-        "imgAlt": "PD Support",
-        "title": "Professional",
-        "subtitle": "Development Support",
-        "shortContent": "The Education ",
-        "content": ``,
-        "hoverTitle": "Read More"
+    // {
+    //     "card": {
+    //         "img": samaskriti,
+    //         "imgAlt": "Cultural",
+    //         "title": "Cultural",
+    //         "subtitle": "Indian Clasical Arts",
+    //         "shortContent": "",
+    //         "content": ``,
+    //         "hoverTitle": "Read More"
+    //     },
+    //     "href": "/learn/cultural-arts"
+    // },
+    {
+        "card": {
+            "img": read,
+            "imgAlt": "Library",
+            "title": "Library",
+            "subtitle": "Worth a read!",
+            "shortContent": "In the age of social media, instant gratification is the norm, the books are a great companion for a slower, thoughtful, and sensitive life.",
+            "content": ``,
+            "hoverTitle": "Read More"
+        },
+        "href": "/learn/library"
     },
-    "href": "/learn/pd-support"
-}]
+
+]
 
 
 export const CulturalLearningProgramme = [{
@@ -1147,7 +1615,7 @@ export const libraryWeAcceptBooks = (<Box
         <br />
         <Text >
             Please drop the books to us personally or mail it to our
-            <Box as='a' href='/library#contactUs' color={primaryColor}> location.</Box>
+            <Box as='a' href='/learn/library#contactUs' color={primaryColor}> location.</Box>
         </Text>
     </Box>
 </Box>)
@@ -1276,12 +1744,11 @@ export const professionLevel3 = (<Box
 
         <Text>
             Are you ready to find something beyond the image you hold as yourself? We are dedicated to evolve tools for the purpose!
-            <Text as={'a'} href='/blog?id=mission_three' color={"#2c43f5"}> Read More...</Text>
+            <Text as={'a'} href='/blog#vision' color={"#2c43f5"}> Read More...</Text>
         </Text>
         <Text>
             &nbsp; &nbsp; Or do you think you have already found it? Then we are sure we will have a story
-            to share together inline with our mission!
-            <Text as={'a'} href='/blog?id=mission_three' color={"#2c43f5"}> Write to us...</Text>
+            to share together inline with our mission! Write to us...
         </Text>
         <br />
     </Box>

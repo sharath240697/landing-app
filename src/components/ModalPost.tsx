@@ -11,10 +11,11 @@ export interface PostProps_t {
     onClose: Function;
     isOpen: boolean;
     closeButtonHref?: string;
+    hideNavigation?: boolean;
 }
 
 
-export default function ModalPost({ card, onClose, isOpen, closeButtonHref }: PostProps_t) {
+export default function ModalPost({ card, onClose, isOpen, closeButtonHref, hideNavigation=false }: PostProps_t) {
     return (<>
         <Modal scrollBehavior="outside" isOpen={isOpen} onClose={() => onClose()} size={"full"} >
             <ModalOverlay />
@@ -64,7 +65,7 @@ export default function ModalPost({ card, onClose, isOpen, closeButtonHref }: Po
                 <ModalFooter justifyContent={"center"}>
                     <Box display={"flex"} m="1rem" justifyContent={"space-between"}>
 
-                        <Tooltip label={card.previous?.title}>
+                        {!hideNavigation && <Tooltip label={card.previous?.title}>
                             <IconButton
                                 mr={{ base: primaryFontSize, md: headingPrimaryFont }}
                                 aria-label="left-arrow"
@@ -81,7 +82,7 @@ export default function ModalPost({ card, onClose, isOpen, closeButtonHref }: Po
                             >
                                 <BiLeftArrow />
                             </IconButton>
-                        </Tooltip>
+                        </Tooltip>}
                         {
                             closeButtonHref ? <Button bg={primaryColor} color={"white"} as="a" href={closeButtonHref}
                                 onClick={() => onClose()}
@@ -97,7 +98,7 @@ export default function ModalPost({ card, onClose, isOpen, closeButtonHref }: Po
 
 
 
-                        <Tooltip label={card.next?.title}>
+                        {!hideNavigation && <Tooltip label={card.next?.title}>
                             <IconButton ml={{ base: primaryFontSize, md: headingPrimaryFont }}
                                 aria-label="left-arrow"
                                 bgColor={primaryColor}
@@ -112,7 +113,7 @@ export default function ModalPost({ card, onClose, isOpen, closeButtonHref }: Po
                             >
                                 <BiRightArrow />
                             </IconButton>
-                        </Tooltip>
+                        </Tooltip>}
 
                     </Box>
                 </ModalFooter>

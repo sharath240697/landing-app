@@ -102,7 +102,7 @@ export default function SelfIntroduction() {
                             <Text textAlign={"justify"} color={secondaryColorThree} fontSize={secondaryFontSize}>
                                 I have always grappled with questions, one or the other, of all kinds, relevant, irrelevant,
                                 sane, stupid, and some were answered, some are lingering in the corner of mind
-                                waiting for their time while some are forgotten, but each and every one of them have taught
+                                waiting for their time, while some are forgotten, but each and every one of them have taught
                                 me or rather made me realize the fact that someone else can’t answer my questions for me;
                                 It’s only “I” can to myself, but not without the people, life around me.
                             </Text>
@@ -127,12 +127,14 @@ export default function SelfIntroduction() {
                             <Box fontSize={headingTertiaryFont} display={'inline-block'} color={primaryColor} as='a' href='/blog' _hover={{
                                 color: secondaryColorOne
                             }}>
-                                The Next Phase {String.fromCodePoint(parseInt("0x1F60E", 16))}
+                                Zerofion {String.fromCodePoint(parseInt("0x1F60E", 16))}
                             </Box>
                             <br />
                             <br />
                             <Text textAlign={"justify"} color={secondaryColorThree} fontSize={secondaryFontSize}>
-                                The technology is neither good nor bad, it is just a tool to be used.
+                                The technology is neither good nor bad, it is just a tool to be used for wellbeing.
+                                <br />
+                                Watch This space for The Next Phase...
                             </Text>
                         </Box>
                     </Box>
@@ -187,7 +189,7 @@ export default function SelfIntroduction() {
                                     <br />
                                     I have always grappled with questions, one or the other, of all kinds, relevant, irrelevant,
                                     sane, stupid, and some were answered, some are lingering in the corner of mind
-                                    waiting for their time while some are forgotten, but each and every one of them have taught
+                                    waiting for their time, while some are forgotten, but each and every one of them have taught
                                     me or rather made me realize the fact that someone else can’t answer my questions for me;
                                     It’s only “I” can to myself, but not without the people, life around me.
                                     <br />
@@ -208,8 +210,8 @@ export default function SelfIntroduction() {
                                     <br />
                                     <br />
                                     Our earth is my inspiration! If she’s doing it why can’t we? And with that, this is an earnest attempt in bringing together
-                                    our community, friends and family, kutumbam, vasudhivya kutumbakam, in the spirit of ‘Sanatána Dharma’ to create the ambiance,
-                                    situations necessary for individuals to bloom to their fullest; only which can reverse the direction we are heading towards.
+                                    our community, friends and family - kutumbam, vasudhivya kutumbakam, in the spirit of ‘Sanatána Dharma’, The eternal law to
+                                    create the ambiance, situations necessary for individuals to bloom to their fullest; only which can reverse the direction we are heading towards.
                                     The direction of apathy, indifference, superficiality and ignorance of one’s own nature. One’s nature can only be discovered
                                     individually by their one way of deep enquiry and questioning.
                                     <br />
@@ -227,16 +229,15 @@ export default function SelfIntroduction() {
                                         And Who am I? <br />
                                     </Text>
                                     <br />
-                                    Iornically these are the questions shunned in ignorance but are revered and hailed as the harbinger of awareness and consciousness of
-                                    truth untouched by time; in this spirit of enquiry it's an earnest attempt to revive the symbiotic environment of life, the only
+                                    Iornically these are the questions shunned in ignorance but are revered and hailed as the harbinger of awareness and consciousness,
+                                    truth untouched by time; in this spirit of enquiry it&apos;s an earnest attempt to revive the symbiotic environment of life, the only
                                     way demonstrated by our earth, to find the ultimate well being, to grow, bloom and find fulfillment,
                                     <Text as='span' display='block' textAlign={"center"}>
-                                        Let’s grow being step to one another! <br /> <br />
+                                        Let’s grow by being a step for one another! <br /> <br />
                                         World full of Love, Light and Laughter; <br />
                                         It’s time has come, Let’s make it happen. <br />
                                         <Text as='span' display='block' textAlign={"center"}>
                                             - Sadhguru <br /> <br />
-                                            Shivoam Shivoam Shivoam
                                         </Text>
                                     </Text>
                                 </Text>

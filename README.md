@@ -30,4 +30,7 @@ See the section about [deployment](https://facebook.github.io/create-react-app/d
 
 ### `yarn eject`
 
-
+### firebase deploy commands
+firebase deploy --only hosting --project <project_name>
+# or
+firebase deploy --only hosting --project <project_name>

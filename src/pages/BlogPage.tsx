@@ -1,5 +1,6 @@
-import LibraryBlog from "../components/LibraryBlog";
+import BlogPost from "../components/BlogPost";
 import MainBlog from "../components/MainBlog";
+import { libraryMainBlog, yogaMainBlog } from "../data/data";
 import NonStickyNavAndFooter from "./layout/NonStickyNavAndFooter";
 
 export default function BlogPage() {
@@ -7,7 +8,9 @@ export default function BlogPage() {
         <NonStickyNavAndFooter>
             <MainBlog />
             <br />
-            <LibraryBlog />
+            <BlogPost post={libraryMainBlog} title="Library"  id="library"/>
+            <br />
+            <BlogPost post={yogaMainBlog} title="Yoga"  id="yoga"/>
         </NonStickyNavAndFooter>
     )
 }
