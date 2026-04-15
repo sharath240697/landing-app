@@ -1,14 +1,13 @@
 import IntroductionWithImage from "../../../components/IntroductionWithImage";
 import MainImageCarousel from "../../../components/MainImageCarousel";
 import StickyNavAndFooter from "../../layout/StickyNavAndFooter";
-import { hataYogaBeginnerCards, hataYogaAdvancedCards, yogaMainBlog, yogaPageIntroduction, pathsToYogaCards } from "../../../data/data";
-import { Box, Button, Card, CardBody, Tooltip, useDisclosure } from "@chakra-ui/react";
+import { yogaMainBlog, yogaPageIntroduction, pathsToYogaCards } from "../../../data/data";
+import { Box, Button, useDisclosure } from "@chakra-ui/react";
 import meditation from '../../../resources/images/meditation.jpg'
-import { headingTertiaryFont, primaryColor, secondaryColorTwo } from "../../../config";
+import { primaryColor, secondaryColorTwo } from "../../../config";
 import { CarouselCardDetails_t } from "../../../components/Carousels/CarouselCard";
 import CardCarousalContainer from "../../../components/CardCarousalContainer";
 import ModalPost from "../../../components/ModalPost";
-import { useState } from "react";
 
 
 export default function Yoga() {

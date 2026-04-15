@@ -164,8 +164,8 @@ export const NAV_ITEMS: Array<NavItem> = [
             // }
             {
                 label: "Our Life",
-                subLabel: "is the work we do! coming soon...",
-                href: '#',
+                subLabel: "is the work we do!",
+                href: '/activities',
             },
         ]
     },
@@ -862,7 +862,7 @@ const nadaYoga = {
     "footer": "Chant",
     "isArticle": false,
     "isInitiallyOpen": false,
-    "href": visionBlogHref.one
+    "href": "/learn/yoga/nada-yoga"
 }
 
 const bhakthiYoga = {
@@ -881,7 +881,7 @@ const bhakthiYoga = {
     "footer": "Become",
     "isArticle": false,
     "isInitiallyOpen": false,
-    "href": visionBlogHref.one
+    "href": "/learn/yoga/bhakthi-yoga"
 }
 
 const hataYogaUpaYoga = {
@@ -1045,7 +1045,7 @@ export const mainPageIntroduction = (<Box
             without being held back by fear and propagate tools in supporting them.
             In a nutshell this is an attempt to re evaluate modern problems in the light
             of timeless wisdom of Inclusiveness and perception of life beyond limitation
-            of ego and, understand self in the moment without the frame of past, present and future.
+            of thoughts and, understand self in the moment without the frame of past, present and future.
         </Text>
     </Box>
 </Box>)
@@ -1229,7 +1229,7 @@ const yogaMainBlogContent = (<Box>
 
     <Text>
         When the mind is questioning only from the point of comparison, is it not better and effective
-        to say no rather than attempting to convey that comparison is not the way? There is no way
+        to say no, rather than attempting to convey that comparison is not the way? There is no way
         life would let the mind be stuck at comparison forever anyway, hence there is no way seeking
         would stop, so till thers is an evolution till the point where a individual perceives the limitation
         of mind, it becomes rather very important to entertain the mind, which otherwise feels subjugated,
@@ -1388,6 +1388,68 @@ export const hathaYogaPageIntroduction = (<>
                 Dedicating a certain amount of effort and time to see that the body does not
                 become a barrier is important, hence Hatha Yoga.
             </Text>
+            <Author>Sadhguru</Author>
+        </Box>
+    </Box>
+</>)
+
+export const nadaYogaPageIntroduction = (<>
+    <Box
+        width={{ base: "100%", lg: "35vw" }}
+        maxW={{ base: "100%", lg: "40rem" }}
+        pr={"3rem"}
+        paddingTop={{ base: headingSecondaryFont, lg: "0" }}>
+
+        <Text fontSize={headingPrimaryFont} textAlign={"center"} color={primaryColor}>Nada Yoga</Text>
+        <Box textAlign={"justify"} color={secondaryColorTwo}>
+            <Box>
+                In Yoga they say as there is physical body there is energy body
+                made up of  72,000 nadis which meet and redistribute in 114 significant ways or there is 114
+                junction boxes in the human system, of these 2 are outside the physical nature and 112 are within.
+                Out of these 112, four are dormant to a large extent so 108 are active energy centers in the body
+                or chakras.
+            </Box>
+
+            <Box>
+                &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                These 108 are divded on the right and the left in the form of ida and pingala, they are divded as
+                54 each, based on this sankrit alphabets of 54 sounds are formed. These 54 sounds in 2 manifestations of
+                feminine and masculine amounting to 108 has a significance and the whole music system evolved out of these 108.
+            </Box>
+            <br />
+            This dimension of activating the human system, this dimension of allowing the human system to evolve
+            to its ultimate possibility by using these 108 sounds is called nada yoga.
+            <Author>Sadhguru</Author>
+        </Box>
+    </Box>
+</>)
+
+export const bhakthiYogaPageIntroduction = (<>
+    <Box
+        width={{ base: "100%", lg: "35vw" }}
+        maxW={{ base: "100%", lg: "40rem" }}
+        pr={"3rem"}
+        paddingTop={{ base: headingSecondaryFont, lg: "0" }}>
+
+        <Text fontSize={headingPrimaryFont} textAlign={"center"} color={primaryColor}>Bhakthi Yoga</Text>
+        <Box textAlign={"justify"} color={secondaryColorTwo}>
+            <Box>
+                In Yoga they say as there is physical body there is energy body
+                made up of  72,000 nadis which meet and redistribute in 114 significant ways or there is 114
+                junction boxes in the human system, of these 2 are outside the physical nature and 112 are within.
+                Out of these 112, four are dormant to a large extent so 108 are active energy centers in the body
+                or chakras.
+            </Box>
+
+            <Box>
+                &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                These 108 are divded on the right and the left in the form of ida and pingala, they are divded as
+                54 each, based on this sankrit alphabets of 54 sounds are formed. These 54 sounds in 2 manifestations of
+                feminine and masculine amounting to 108 has a significance and the whole music system evolved out of these 108.
+            </Box>
+            <br />
+            This dimension of activating the human system, this dimension of allowing the human system to evolve
+            to its ultimate possibility by using these 108 sounds is called nada yoga.
             <Author>Sadhguru</Author>
         </Box>
     </Box>
@@ -1641,6 +1703,118 @@ export const genericLearningPageIntroduction = (<>
         </Box>
     </Box>
 </>)
+
+export const choiceOfAWisePoem = (<>
+    <Box
+        width={{ base: "100%", lg: "35vw" }}
+        maxW={{ base: "100%", lg: "40rem" }}
+        pr={"3rem"}
+        paddingTop={{ base: headingSecondaryFont, lg: "0" }}>
+
+        <Text fontSize={headingPrimaryFont} textAlign={"center"} color={primaryColor}>
+            A Choice of a Wise
+        </Text>
+        <Box textAlign={"justify"} color={secondaryColorTwo}>
+            <br />
+            <Flex justifyContent={"space-between"} >
+                <Text textAlign={"center"}>
+                    When all that matters is the fruit,
+                    <br />
+                    not the root;
+                    <br />
+                    Everyone wants to relish the fruit.
+                    <br />
+                    <br />
+                    The smart climbs the tree,
+                    <br />
+                    may or may not taste the fruit,
+                    <br />
+                    may or may not share the fruit.
+                    <br />
+                    <br />
+                    A fool throws a stone,
+                    <br />
+                    may or may not strike the fruit,
+                    <br />
+                    might strike the man or himself;
+                    <br />
+                    desperately or accidentally.
+                    <br />
+                    <br />
+                </Text>
+                <Text textAlign={"center"}>
+                    The wise may or may not
+                    <br />
+                    taste the fruit,
+                    <br />
+                    but at the least are never struck,
+                    <br />
+                    for the choice that was made,
+                    <br />
+                    the root over the fruit.
+                    <br />
+                    <br />
+                    And in time,
+                    <br />
+                    surely,
+                    <br />
+                    someone will taste the fruit.
+                </Text>
+            </Flex>
+            <Author />
+        </Box>
+    </Box>
+</>)
+
+export const independentThinkingAndIndividualDevelopment = (<Box
+    width={{ base: "100%", lg: "40vw" }}
+    maxW={{ base: "100%", lg: "50rem" }}
+    h={{ base: "16rem", lg: "20rem" }}
+>
+    <Box className="heading" mt="1rem">
+        <Heading color={primaryColor} textAlign={"center"} pb={"1rem"}>Independent Thinking & Individual Development!</Heading>
+    </Box>
+
+    <Box textAlign={"justify"} color={secondaryColorTwo} h={{ base: "10rem" }} alignContent="center" overflow={"scroll"} >
+        <Text>
+            It&apos;s a norm where a child is told what to do, what to be, or at best they get influenced by the
+            environment they are in.
+        </Text>
+
+        <Text>
+            &nbsp; &nbsp; &nbsp; &nbsp; The child slowly stops asking questions, stops wondering and starts to
+            imitate, and in the day and age of social media, Artificial Intelligence, the world is losing Individuality.
+            <br />
+            We focus on reigniting the spark of wonder needed to explore life not just career, in a holistic way.
+        </Text>
+    </Box>
+</Box>)
+
+export const individualAndProfessionalDevelopment = (<Box
+    width={{ base: "100%", lg: "40vw" }}
+    maxW={{ base: "100%", lg: "50rem" }}
+    h={{ base: "16rem", lg: "20rem" }}
+>
+    <Box className="heading" mt="1rem">
+        <Heading color={primaryColor} textAlign={"center"} pb={"1rem"}>Individual & Professional Development!</Heading>
+    </Box>
+
+    <Box textAlign={"justify"} color={secondaryColorTwo} h={{ base: "10rem" }} alignContent="center" overflow={"scroll"} >
+        <Text>
+            Why is the profession being defined and driven by the capitalists and not the individual?
+        </Text>
+
+        <Text>
+            &nbsp; &nbsp; &nbsp; &nbsp; Who is defining the business values in the economy? How is it contributing
+            to the human wellbeing?
+        </Text>
+        <br />
+        <Text >
+            We aim to bring fresh perspective on business values to ensure we do not leave the next generation
+            deprived of what is not even ours. 
+        </Text>
+    </Box>
+</Box>)
 
 export const professionDevelopmentPageIntroduction = (<>
     <Box

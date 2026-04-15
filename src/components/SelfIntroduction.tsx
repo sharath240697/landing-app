@@ -5,6 +5,7 @@ import { GenericTableContainer } from "./GenericTableContainer";
 import { ImLinkedin, ImMail, ImWhatsapp } from "react-icons/im";
 import { headingPrimaryFont, maxWidth, primaryColor, secondaryColorThree, secondaryColorTwo, headingTertiaryFont, headingSecondaryFont, secondaryFontSize, bodyBGColor, secondaryColorOne } from "../config";
 import NavigatableIcon from "./NavigatableIcon";
+import { Author } from "./CustomUtilComponents";
 export default function SelfIntroduction() {
 
     const { isOpen, onOpen, onClose } = useDisclosure()
@@ -234,15 +235,12 @@ export default function SelfIntroduction() {
                                     way demonstrated by our earth, to find the ultimate well being, to grow, bloom and find fulfillment,
                                     <Text as='span' display='block' textAlign={"center"}>
                                         Let’s grow by being a step for one another! <br /> <br />
-                                        World full of Love, Light and Laughter; <br />
-                                        It’s time has come, Let’s make it happen. <br />
-                                        <Text as='span' display='block' textAlign={"center"}>
-                                            - Sadhguru <br /> <br />
-                                        </Text>
+                                        Individuality is an ideology of the mind; <br />
+                                        Love is the intelligence that is the essence of all. <br />
                                     </Text>
                                 </Text>
                             </Box>
-                            <Text color={secondaryColorTwo} textAlign={"right"}>~~~</Text>
+                            <Author />
                         </Box>
 
                         <ModalFooter justifyContent={"center"}>

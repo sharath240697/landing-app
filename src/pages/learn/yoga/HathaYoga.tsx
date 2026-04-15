@@ -1,7 +1,7 @@
 import IntroductionWithImage from "../../../components/IntroductionWithImage";
 import MainImageCarousel from "../../../components/MainImageCarousel";
 import StickyNavAndFooter from "../../layout/StickyNavAndFooter";
-import { hataYogaBeginnerCards, hataYogaAdvancedCards, yogaMainBlog, hathaYogaPageIntroduction, pathsToYogaCards } from "../../../data/data";
+import { hataYogaBeginnerCards, hataYogaAdvancedCards, yogaMainBlog, hathaYogaPageIntroduction } from "../../../data/data";
 import { Box, Button, Tooltip, useDisclosure } from "@chakra-ui/react";
 import hathaYogaSymbolImg from '../../../resources/images/hathasymbol.jpeg'
 import { headingTertiaryFont, primaryColor, secondaryColorTwo } from "../../../config";
