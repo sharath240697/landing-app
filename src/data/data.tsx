@@ -22,6 +22,7 @@ import yogasanasImg from '../resources/images/yogasanas.jpg'
 import hathaSymbolImg from '../resources/images/hathasymbol.jpeg'
 import nadaYogaImg from '../resources/images/nadayoga.png'
 import bhakthiYogaImg from '../resources/images/bhakthiYoga.jpg'
+import { routes } from "./path";
 
 
 export const NAV_ITEMS: Array<NavItem> = [
@@ -341,7 +342,7 @@ const visionTwoArticle = <>
     </Text>
     <br />
     <Text>
-        If the nature of of universe it truly “uni” - versa; one and not two or three, timeless in nature without the beginning and the end!
+        If the nature of universe is truly “uni” - versa; one and not two or three, timeless in nature without the beginning and the end!
         The intelligence that ever expands, the intelligence utilizing the intellect; doesn’t that mean human intelligence is universal in nature?!
         But what is the nature of this seemingly timeless intelligence unbounded by the contradiction of time, now and then, Here and there,
         Life and death?
@@ -1503,6 +1504,7 @@ export const TeamMembersIntro = [{
     "href": "/blog/sharath"
 },]
 
+
 const yogastha = (
     <Box ml={"4.5rem"}>
         <Text>योगस्थः कुरु कर्माणि</Text>
@@ -1591,7 +1593,7 @@ export const LearningProgramme = [
             "content": ``,
             "hoverTitle": "Read More"
         },
-        "href": "/learn/library"
+        "href": routes.library
     },
 
 ]
@@ -1677,7 +1679,7 @@ export const libraryWeAcceptBooks = (<Box
         <br />
         <Text >
             Please drop the books to us personally or mail it to our
-            <Box as='a' href='/learn/library#contactUs' color={primaryColor}> location.</Box>
+            <Box as='a' href={`${routes.library}#contactUs`} color={primaryColor}> location.</Box>
         </Text>
     </Box>
 </Box>)

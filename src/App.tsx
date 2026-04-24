@@ -16,27 +16,28 @@ import HathaYoga from "./pages/learn/yoga/HathaYoga";
 import NadaYoga from "./pages/learn/yoga/NadaYoga";
 import BhakthiYoga from "./pages/learn/yoga/BhakthiYoga";
 import LifeActivities from "./pages/learn/LifeActivities";
+import { routes } from "./data/path";
 
 const router = createBrowserRouter([
-  {'path': '/', element: <Home />},
-  {'path': '/home', element: <Home />},
-  {'path': '/blog/team-members', element: <TeamMembers />},
-  {'path': '/blog/sharath', element: <About />},
-  {'path': '/blog', element: <BlogPage />},
-  {'path': '/homeschool', element: <HomeSchool />},
-  {'path': '/learn', element: <GenericLearning />},
-  {'path': '/activities', element: <LifeActivities />},
-  {'path': '/learn/pd-support', element: <PDSupport />},
-  {'path': '/learn/library', element: <Library />},
-  {'path': '/learn/yoga', element: <Yoga />},
-  {'path': '/learn/yoga/hatha-yoga', element: <HathaYoga />},
-  {'path': '/learn/yoga/nada-yoga', element: <NadaYoga />},
-  {'path': '/learn/yoga/bhakthi-yoga', element: <BhakthiYoga />},
-  {'path': '/learn/cultural-arts', element: <ClassicalIndianArts />},
-  {'path': '/softwaresystems', element: <SoftwareSystems />},  
-  {'path': '/blog/our-experiences', element: <ExperiencesPage />},
-  {'path': '/blog/way-of-life', element: <ExperiencesPage />},
-  {'path': '/initiatives', element: <Home />}  
+  {'path': routes.root, element: <Home />},
+  {'path': routes.home2, element: <Home />},
+  {'path': routes.teamMembers, element: <TeamMembers />},
+  {'path': routes.sharath, element: <About />},
+  {'path': routes.blog, element: <BlogPage />},
+  {'path': routes.homeschool, element: <HomeSchool />},
+  {'path': routes.learn, element: <GenericLearning />},
+  {'path': routes.activities, element: <LifeActivities />},
+  {'path': routes.pdSupport, element: <PDSupport />},
+  {'path': routes.library, element: <Library />},
+  {'path': routes.yoga, element: <Yoga />},
+  {'path': routes.hathaYoga, element: <HathaYoga />},
+  {'path': routes.nadaYoga, element: <NadaYoga />},
+  {'path': routes.bhakthiYoga, element: <BhakthiYoga />},
+  {'path': routes.culturalArts, element: <ClassicalIndianArts />},
+  {'path': routes.softwaresystems, element: <SoftwareSystems />},  
+  {'path': routes.experiences, element: <ExperiencesPage />},
+  {'path': routes.wayOfLife, element: <ExperiencesPage />},
+  {'path': routes.initiatives, element: <Home />}  
 ])
 
 export default function App() {

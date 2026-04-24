@@ -4,9 +4,7 @@ import { BiLogoFacebookCircle, BiLogoGmail, BiLogoInstagram } from "react-icons/
 import { ImLocation } from "react-icons/im";
 import { headingSecondaryFont, headingTertiaryFont, maxWidth, primaryColor, secondaryColorOne } from "../../config";
 import { PhoneIcon } from "@chakra-ui/icons";
-
-
-
+import { routes } from "../../data/path";
 
 export default function ResponsiveFooter() {
 
@@ -31,7 +29,7 @@ export default function ResponsiveFooter() {
                         </Box>
                         Oppurtunities
                     </Box>
-                    <Box as='a' href='/library' >Library  </Box>
+                    <Box as='a' href={routes.library} >Library  </Box>
                     {/* <ListItem ><Box ml={"1rem"} as='a' href='/our-experiences' > EXPERIENCES  </Box></ListItem>
                 <ListItem ><Box ml={"1rem"} as='a' href='/blog' > BLOG  </Box></ListItem> */}
                 </Flex>
@@ -67,9 +65,9 @@ export default function ResponsiveFooter() {
                     justifyItems={"center"}
                     pt={"0.2rem"}
                 >
-                    <Link href='https://www.facebook.com/' target="_blank" pr={"0.5rem"}><BiLogoFacebookCircle /></Link>
+                    <Link href='#contactUs' pr={"0.5rem"}><BiLogoFacebookCircle /></Link>
                     <Box pr={"0.5rem"}>|</Box>
-                    <Link href='https://www.instagram.com/' target="_blank"><BiLogoInstagram /></Link>
+                    <Link href='#contactUs' ><BiLogoInstagram /></Link>
                 </Box>
             </Box>
         </Box>
