@@ -8,6 +8,8 @@ import savesoil from '../resources/images/savesoil.jpeg'
 import spreadingjoy from '../resources/images/spreadingjoy.png'
 import intelligence from '../resources/images/intelligence.png'
 import me from '../resources/images/me.png'
+import roopa from '../resources/images/roopa.jpeg'
+import manju from '../resources/images/manju.jpeg'
 import read from '../resources/images/read.jpeg'
 import meditation from '../resources/images/meditation.jpg'
 import foodWastage from '../resources/images/foodWastage.jpg'
@@ -1491,18 +1493,65 @@ export const iEExperiences = [{
     "modelContent": sharathExperienceModel
 }]
 
+const roopaIntoeModel = (
+    <>
+        <Text textAlign={"justify"} color={"#6D6358"}>
+            I aim to be a dynamic and thoughtful individual who stays actively engaged in all 
+            aspects of life.
+            My thinking and actions are consciously aligned, to be involved, curious, and continuously learning.
+        </Text>
+
+        <Text textAlign={"justify"} color={"#6D6358"}>
+            &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+            More than just education or qualifications, I enjoy meaningful interactions, personally, professionally,
+            and humanely. I value creating a comfortable space where people feel heard, understood, and connected. 
+        </Text>
+        <br />
+        <Text textAlign={"justify"} color={"#6D6358"}>
+            I value living consciously, learning continuously, and contributing positively in order to 
+            understand how the quality of life is defined and what truly makes life worth it.
+            As a child, I had the freedom to explore, play, express, and experience life fully. 
+            Today, I often reflect on how modern lifestyles and limited social environments can restrict 
+            that kind of growth in children. 
+            These reflections have shaped my desire to create spaces where learning and joy coexist irrespective
+            of career and direction.
+        </Text>
+    </>
+)
+
+
 export const TeamMembersIntro = [{
-    "card": {
-        "img": me,
-        "imgAlt": "Sharath",
-        "title": "Sharath",
-        "subtitle": "",
-        "shortContent": "The Manifestation is my mother, The Unmanifestation my father, \n while the commited and devoted people are my family.",
-        "content": ``,
-        "hoverTitle": "Read More"
-    },
+    "img": me,
+    "imgAlt": "Sharath",
+    "title": "Sharath",
+    "subtitle": "",
+    "shortContent": "The Manifestation is my mother, The Unmanifestation my father, \n while the commited and devoted people are my family.",
+    "content": ``,
+    "hoverTitle": "Read More",
     "href": "/blog/sharath"
-},]
+},
+{
+    "img": roopa,
+    "imgAlt": "roopa",
+    "title": "Dr. Roopa J",
+    "subtitle": "Assistant Professor",
+    "shortContent": "More than just education or qualifications, I see myself as someone who enjoys meaningful interactions, personally, professionally, and humanely.",
+    "content": '',
+    "hoverTitle": "Read More",
+    "modelContent": roopaIntoeModel
+},
+{
+    "img": manju,
+    "imgAlt": "manjushri",
+    "title": "Manjushri",
+    "subtitle": "",
+    "shortContent": "In the journey of learning and observing. Trying to understand who is the one that is learning and observing.",
+    "content": ``,
+    "hoverTitle": "Read More",
+    "modelContent": ""
+}]
+
+
 
 
 const yogastha = (
@@ -1560,15 +1609,14 @@ export const LearningProgramme = [
     //     "href": "/learn"
     // }
     {
-        "card": {
-            "img": meditation,
-            "imgAlt": "Yoga",
-            "title": "Yoga",
-            "subtitle": "SwaDharma Spandana",
-            "shortContent": yogasthaContent,
-            "content": `something`,
-            "hoverTitle": "Read More"
-        },
+
+        "img": meditation,
+        "imgAlt": "Yoga",
+        "title": "Yoga",
+        "subtitle": "SwaDharma Spandana",
+        "shortContent": yogasthaContent,
+        "content": `something`,
+        "hoverTitle": "Read More",
         "href": "/learn/yoga"
     },
     // {
@@ -1584,15 +1632,14 @@ export const LearningProgramme = [
     //     "href": "/learn/cultural-arts"
     // },
     {
-        "card": {
-            "img": read,
-            "imgAlt": "Library",
-            "title": "Library",
-            "subtitle": "Worth a read!",
-            "shortContent": "In the age of social media, instant gratification is the norm, the books are a great companion for a slower, thoughtful, and sensitive life.",
-            "content": ``,
-            "hoverTitle": "Read More"
-        },
+
+        "img": read,
+        "imgAlt": "Library",
+        "title": "Library",
+        "subtitle": "Worth a read!",
+        "shortContent": "In the age of social media, instant gratification is the norm, the books are a great companion for a slower, thoughtful, and sensitive life.",
+        "content": ``,
+        "hoverTitle": "Read More",
         "href": routes.library
     },
 
@@ -1813,7 +1860,7 @@ export const individualAndProfessionalDevelopment = (<Box
         <br />
         <Text >
             We aim to bring fresh perspective on business values to ensure we do not leave the next generation
-            deprived of what is not even ours. 
+            deprived of what is not even ours.
         </Text>
     </Box>
 </Box>)

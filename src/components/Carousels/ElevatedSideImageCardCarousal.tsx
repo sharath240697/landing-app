@@ -6,10 +6,10 @@ import { bodyBGColor, headingPrimaryFont, primaryColor, secondaryColorTwo, secon
 import { CarouselcontainerStyles_t } from "./carousalTypes";
 import DividerAbsoluteCenter from "../DividerAbsoluteCenter";
 import ElevatedSideImageCard, { ElevatedSideImageCardProps_t } from "../ElevatedSideImageCard/ElevatedSideImageCard";
-import NavigatableIntroCard, { NavigatableIntroCardProps_t } from "../NavigatableIntroCard";
+import NavigatableIntroCard from "../NavigatableIntroCard";
 
 export interface CardCarousalProps_t {
-    elevatedCards: ElevatedSideImageCardProps_t[] | NavigatableIntroCardProps_t[];
+    elevatedCards: ElevatedSideImageCardProps_t[];
     // imageHeight: string;
     containerTitle?: string;
     subTitle?: string;
@@ -40,8 +40,8 @@ export default function ElevatedCardCarousal({ elevatedCards, containerTitle, su
                     slidesToShow: elevatedCards.length > 2 ? 2 : elevatedCards.length,
                     slidesToScroll: 1,
                     infinite: elevatedCards.length > 2,
-                    autoplay: elevatedCards.length < 2 ,
-                    autoplaySpeed: 2000,
+                    autoplay: elevatedCards.length > 2 ,
+                    autoplaySpeed: 5000,
                     dots: elevatedCards.length > 2 ,
                 }
             },
@@ -51,33 +51,28 @@ export default function ElevatedCardCarousal({ elevatedCards, containerTitle, su
                     slidesToShow: 1,
                     slidesToScroll: 1,
                     infinite: elevatedCards.length > 1,
-                    dots: elevatedCards.length > 1 ,
-                    autoplay: elevatedCards.length < 2,
-                    autoplaySpeed: 1000,
+                    autoplay: elevatedCards.length > 2,
+                    autoplaySpeed: 5000,
                     arrows: elevatedCards.length > 1,
+                    dots: elevatedCards.length > 1 ,
                 }
             },
         ]
     } }: CardCarousalProps_t) {
     const carouselItems = elevatedCards.map(card => {
-        const href = (card as NavigatableIntroCardProps_t).href
+        const href = card.href
         if ( href !== undefined && href !==  "") {
-            card = (card as NavigatableIntroCardProps_t).card
             return (
                 <Box maxW={"90rem"} pl={{ "3xl": "20rem" }} key={card.title} pt={{ base: "5rem"} }>
                     <NavigatableIntroCard card={card} href={href} />
                 </Box>
             )
         }
-        if (href ===  "") {
-            card = (card as NavigatableIntroCardProps_t).card
-        }
-        card = (card as ElevatedSideImageCardProps_t)
         return (
             <Box maxW={"90rem"} pl={{ "3xl": "20rem" }} key={card.title} pt={{ base: "5rem"} }>
                 <ElevatedSideImageCard img={card.img} title={card.title} subtitle={card.subtitle}
                     imgAlt={card.imgAlt} hoverTitle={card.hoverTitle}
-                    shortContent={card.shortContent} content={card.content}
+                    shortContent={card.shortContent}
                     modelContent={card.modelContent ? card.modelContent : undefined}
                     className="elevated-card" />
             </Box>

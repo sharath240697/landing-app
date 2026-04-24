@@ -3,18 +3,12 @@ import MainImageCarousel from "../../components/MainImageCarousel";
 import StickyNavAndFooter from "../layout/StickyNavAndFooter";
 import {
     choiceOfAWisePoem,
-    genericLearningPageIntroduction,
     independentThinkingAndIndividualDevelopment,
-    individualAndProfessionalDevelopment,
-    LearningProgramme,
-    libraryWeAcceptBooks,
-    libraryWeHaveBooks
-} from "../../data/data";
-import { Box, Card, CardBody, CardFooter, CardHeader, Text, Tooltip, useBreakpointValue } from "@chakra-ui/react";
+    individualAndProfessionalDevelopment} from "../../data/data";
+import { Box, Card, CardBody, CardHeader, Text, Tooltip, useBreakpointValue } from "@chakra-ui/react";
 import choiceOfAWise from '../../resources/images/choiceOfAWise.png'
 import { bodyBGColor, headingPrimaryFont, headingSecondaryFont, headingTertiaryFont, primaryColor, primaryFontSize, secondaryColorTwo } from "../../config";
 import DividerAbsoluteCenter from "../../components/DividerAbsoluteCenter";
-import ElevatedCardCarousal from "../../components/Carousels/ElevatedSideImageCardCarousal";
 import wehavebooks from '../../resources/images/wehavebooks.jpg'
 import mailUsBooks from '../../resources/images/mailusbooks.jpg'
 

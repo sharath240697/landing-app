@@ -1,4 +1,4 @@
-import { Box, Text, useDisclosure, Modal, ModalHeader, ModalOverlay, ModalContent, ModalCloseButton, ModalBody, ModalFooter, Button } from "@chakra-ui/react";
+import { Box, Text, useDisclosure, Modal, ModalHeader, ModalOverlay, ModalContent, ModalCloseButton, ModalBody, ModalFooter, Button, Flex } from "@chakra-ui/react";
 import { headingPrimaryFont, headingSecondaryFont, headingTertiaryFont, primaryColor, primaryFontSize, secondaryColorThree, secondaryColorTwo, secondaryFontSize, white } from "../../config";
 
 
@@ -8,14 +8,14 @@ export interface ElevatedSideImageCardProps_t {
     title: string;
     subtitle: string;
     shortContent: React.ReactNode;
-    content?: string;
     hoverTitle?: string;
     className?: string;
     modelContent?: React.ReactNode
     onClick?: (e: React.MouseEvent<HTMLDivElement, MouseEvent>) => void | undefined
+    href?: string;
 }
 
-export default function ElevatedSideImageCard({ img, title, subtitle, shortContent, content, hoverTitle, className, onClick,
+export default function ElevatedSideImageCard({ img, title, subtitle, shortContent, hoverTitle, className, onClick,
     modelContent
  }: ElevatedSideImageCardProps_t) {
 
@@ -30,7 +30,7 @@ export default function ElevatedSideImageCard({ img, title, subtitle, shortConte
                     maxW={{ base: "auto", lg: "50rem" }}
                     h={{ base: "auto", lg: "25rem" }}
                     minW={{ base: "auto", lg: "40rem" }}
-                    title={content || onClick ? hoverTitle : undefined}
+                    title={modelContent || onClick ? hoverTitle : undefined}
                     className={className + "_container"}
                 >
                     <Box
@@ -43,7 +43,7 @@ export default function ElevatedSideImageCard({ img, title, subtitle, shortConte
                         backgroundSize={{ base: "8rem", md: "10rem", lg: "12rem" }}
                         backgroundRepeat={"no-repeat"}
                         mt={{ base: "1rem", md: "4rem" }}
-                        cursor={content || onClick ? "pointer" : "default"}
+                        cursor={modelContent || onClick ? "pointer" : "default"}
                         onClick={onClick || onToggle}
                     />
 
@@ -53,9 +53,9 @@ export default function ElevatedSideImageCard({ img, title, subtitle, shortConte
                         display={{ base: "block", md: "flex" }}
                         maxW={{ base: "auto", lg: "35rem" }}
                         justifyContent={"center"}
-                        cursor={content || onClick ? "pointer" : "default"}
+                        cursor={modelContent || onClick ? "pointer" : "default"}
                         onClick={onClick || onToggle}>
-                        <Box
+                        <Flex
                             width={{ base: "60vw", md: "50vw", lg:"40rem" }}
                             minW={{ base: "65vw", md: "25rem" }}
                             minH={{ base: "60vh", md: "25rem" }}
@@ -68,10 +68,11 @@ export default function ElevatedSideImageCard({ img, title, subtitle, shortConte
                             mr = {"2rem"}
                             zIndex={0}
                             borderRadius={"2rem"}
+                            flexDir={"column"}
                             className={className + "_main-paper"}
                         >
-                            <Box pt={{ base: "4rem" }}
-                                ml={{ base: "10rem" }}
+                            <Box pt={{ base: "16rem", sm: "8rem" }}
+                                ml={{ base: "1rem", sm: "10rem" }}
                                 textAlign={{ base: "center" }}
                             >
                                 <Text
@@ -104,7 +105,7 @@ export default function ElevatedSideImageCard({ img, title, subtitle, shortConte
                                 </Box>
                                 <br />
                             </Box>
-                        </Box>
+                        </Flex>
                     </Box>
                 </Box>
                 <br />
@@ -178,9 +179,6 @@ export default function ElevatedSideImageCard({ img, title, subtitle, shortConte
                                             <Box
                                                 fontSize={primaryFontSize}
                                                 color={"#6D6358"}
-                                                as="a"
-                                                href="/about"
-                                                cursor={content ? "pointer" : "default"}
                                             >{subtitle}</Box>
                                         </Box>
                                     </Box>

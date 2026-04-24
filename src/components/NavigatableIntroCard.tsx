@@ -14,7 +14,7 @@ export default function NavigatableIntroCard({ card, href  }: NavigatableIntroCa
             <Box maxW={"90rem"} pl={{ "3xl": "20rem" }} key={card.title}>
                 <ElevatedSideImageCard img={card.img} title={card.title} subtitle={card.subtitle}
                     imgAlt={card.imgAlt} hoverTitle={card.hoverTitle}
-                    shortContent={card.shortContent} content={card.content}
+                    shortContent={card.shortContent} modelContent={card.modelContent}
                     className="elevated-card" onClick={() => {
                         navigate(href)
                     }} />
