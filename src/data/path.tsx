@@ -17,5 +17,6 @@ export const routes = {
     softwaresystems: '/softwaresystems',
     experiences: '/blog/our-experiences',
     wayOfLife: '/blog/way-of-life',
-    initiatives: '/initiatives'
+    initiatives: '/initiatives',
+    contact: '#contactUs'
 }

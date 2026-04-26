@@ -1,5 +1,5 @@
 import { Box, Flex, Heading, Text, Tooltip } from "@chakra-ui/react";
-import { headingPrimaryFont, headingSecondaryFont, primaryColor, secondaryColorOne, secondaryColorTwo, secondaryFontSize } from "../config";
+import { headingPrimaryFont, headingSecondaryFont, headingTertiaryFont, primaryColor, secondaryColorOne, secondaryColorTwo, secondaryFontSize, smallFontSize } from "../config";
 import { Author, ItalicText } from "../components/CustomUtilComponents";
 import coulditbeeasy from '../resources/images/coulditbeeasy.png'
 import ultimatefreedom from '../resources/images/ultimatefreedom.png'
@@ -8,6 +8,9 @@ import savesoil from '../resources/images/savesoil.jpeg'
 import spreadingjoy from '../resources/images/spreadingjoy.png'
 import intelligence from '../resources/images/intelligence.png'
 import me from '../resources/images/me.png'
+import individualDevelopment from '../resources/images/individual-development.png'
+import professionalDevelopment from '../resources/images/professional-development.png'
+import blossomIntoInnerFreedom from '../resources/images/blossomintoinnerfreedom.png'
 import roopa from '../resources/images/roopa.jpeg'
 import manju from '../resources/images/manju.jpeg'
 import read from '../resources/images/read.jpeg'
@@ -24,6 +27,7 @@ import yogasanasImg from '../resources/images/yogasanas.jpg'
 import hathaSymbolImg from '../resources/images/hathasymbol.jpeg'
 import nadaYogaImg from '../resources/images/nadayoga.png'
 import bhakthiYogaImg from '../resources/images/bhakthiYoga.jpg'
+import profession from '../resources/images/profession.jpeg'
 import { routes } from "./path";
 
 
@@ -1026,7 +1030,13 @@ export const mainPageIntroduction = (<Box
 
 
 
-    <Text fontSize={headingPrimaryFont} color={primaryColor}>Introduction</Text>
+    <Text fontSize={headingPrimaryFont} color={primaryColor}>Swa Dharma Spandana</Text>
+    <Flex justifyContent={"right"}>
+        <Text mr={1} fontSize={headingTertiaryFont} color={primaryColor}>The </Text>
+        <Text mr={1} fontSize={headingTertiaryFont} color={secondaryColorTwo}>Resonance </Text>
+        <Text fontSize={headingTertiaryFont} color={primaryColor}>of Self</Text>
+    </Flex>
+    <br />
     <Box textAlign={"justify"} color={secondaryColorTwo} >
         <Text>
             Two generations ago a picture of a family would be that of a honeycomb;
@@ -1043,12 +1053,11 @@ export const mainPageIntroduction = (<Box
 
         <Text>
             <br />
-            Our Vision and Missions are outlined in a way to create a conducive environment
-            for individuals, and mainly our future generations to explore their potential
-            without being held back by fear and propagate tools in supporting them.
-            In a nutshell this is an attempt to re evaluate modern problems in the light
-            of timeless wisdom of Inclusiveness and perception of life beyond limitation
-            of thoughts and, understand self in the moment without the frame of past, present and future.
+            Our vision, mission, and activities are centered on creating a conducive space where individuals, 
+            particularly future generations, can explore their potential freely without being held back by
+            any factor.
+            A space where, each person can take a step towards one&apos;s wellbeing consistently, 
+            while naturally creating a meaningful impact on others and supporting their journeys as well.
         </Text>
     </Box>
 </Box>)
@@ -1490,13 +1499,14 @@ export const iEExperiences = [{
                 its not life and death but birth, living and death are nothing but a phases of life;
                 its not consciousness and perception but clarity, stability and perception are the phases of consciousness.`,
     "hoverTitle": "Read More",
+    "modelHeader": "#MyInnerEngineering Experience",
     "modelContent": sharathExperienceModel
 }]
 
 const roopaIntoeModel = (
     <>
         <Text textAlign={"justify"} color={"#6D6358"}>
-            I aim to be a dynamic and thoughtful individual who stays actively engaged in all 
+            I aim to be a dynamic and thoughtful individual who stays actively engaged in all
             aspects of life.
             My thinking and actions are consciously aligned, to be involved, curious, and continuously learning.
         </Text>
@@ -1504,15 +1514,15 @@ const roopaIntoeModel = (
         <Text textAlign={"justify"} color={"#6D6358"}>
             &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
             More than just education or qualifications, I enjoy meaningful interactions, personally, professionally,
-            and humanely. I value creating a comfortable space where people feel heard, understood, and connected. 
+            and humanely. I value creating a comfortable space where people feel heard, understood, and connected.
         </Text>
         <br />
         <Text textAlign={"justify"} color={"#6D6358"}>
-            I value living consciously, learning continuously, and contributing positively in order to 
+            I value living consciously, learning continuously, and contributing positively in order to
             understand how the quality of life is defined and what truly makes life worth it.
-            As a child, I had the freedom to explore, play, express, and experience life fully. 
-            Today, I often reflect on how modern lifestyles and limited social environments can restrict 
-            that kind of growth in children. 
+            As a child, I had the freedom to explore, play, express, and experience life fully.
+            Today, I often reflect on how modern lifestyles and limited social environments can restrict
+            that kind of growth in children.
             These reflections have shaped my desire to create spaces where learning and joy coexist irrespective
             of career and direction.
         </Text>
@@ -1551,6 +1561,37 @@ export const TeamMembersIntro = [{
     "modelContent": ""
 }]
 
+export const lifeActivitiesCards = [{
+    "img": profession,
+    "imgAlt": "Professional Development",
+    "title": "Professional Development",
+    "subtitle": "Support",
+    "shortContent": "A way to explore the term Profession from various perspectives, with the ultimate goal of having a taste of wellbeing and fullfillment.",
+    "content": ``,
+    "hoverTitle": "Read More",
+    "href": routes.pdSupport
+},
+{
+    "img": blossomIntoInnerFreedom,
+    "imgAlt": "LearnToBlossomIntoInnerFreedom",
+    "title": "Learn",
+    "subtitle": "Blossoming Into Inner Freedom",
+    "shortContent": "To Learn is to be fully aware in the moment, even of the consequences of past & projections of the future that lives in this moment, and give them their appropriate place in oneself consciously.",
+    "content": '',
+    "hoverTitle": "Read More",
+    "href": routes.learn
+},
+{
+    "img": spreadingjoy,
+    "imgAlt": "OurInitiatives",
+    "title": "Our Initiatives",
+    "subtitle": "",
+    "shortContent": "Our initiatives and activities both aim to bring the community together and support individual and collective wellbeing. Details Coming soon... ",
+    "content": ``,
+    "hoverTitle": "Read More",
+    "modelContent": ""
+}]
+
 
 
 
@@ -1584,18 +1625,17 @@ const yogasthaContent = (
 )
 
 export const LearningProgramme = [
-    // {
-    //     "card": {
-    //         "img": spreadingjoy,
-    //         "imgAlt": "PD Support",
-    //         "title": "Professional",
-    //         "subtitle": "Development Support",
-    //         "shortContent": "A way to explore the term Profession from various perspectives, with the ultimate goal of having a taste of wellbeing and fullfillment.",
-    //         "content": ``,
-    //         "hoverTitle": "Read More"
-    //     },
-    //     "href": "/learn/pd-support"
-    // }, 
+    {
+
+        "img": profession,
+        "imgAlt": "PD Support",
+        "title": "Professional",
+        "subtitle": "Development Support",
+        "shortContent": "A way to explore the term Profession from various perspectives, with the ultimate goal of having a taste of wellbeing and fullfillment.",
+        "content": ``,
+        "hoverTitle": "Read More",
+        "href": "/learn/pd-support"
+    },
     // {
     //     "card": {
     //         "img": read,
@@ -1815,16 +1855,8 @@ export const choiceOfAWisePoem = (<>
     </Box>
 </>)
 
-export const independentThinkingAndIndividualDevelopment = (<Box
-    width={{ base: "100%", lg: "40vw" }}
-    maxW={{ base: "100%", lg: "50rem" }}
-    h={{ base: "16rem", lg: "20rem" }}
->
-    <Box className="heading" mt="1rem">
-        <Heading color={primaryColor} textAlign={"center"} pb={"1rem"}>Independent Thinking & Individual Development!</Heading>
-    </Box>
-
-    <Box textAlign={"justify"} color={secondaryColorTwo} h={{ base: "10rem" }} alignContent="center" overflow={"scroll"} >
+export const independentThinkingAndIndividualDevelopment = (
+    <>
         <Text>
             It&apos;s a norm where a child is told what to do, what to be, or at best they get influenced by the
             environment they are in.
@@ -1836,34 +1868,43 @@ export const independentThinkingAndIndividualDevelopment = (<Box
             <br />
             We focus on reigniting the spark of wonder needed to explore life not just career, in a holistic way.
         </Text>
-    </Box>
-</Box>)
+    </>)
 
-export const individualAndProfessionalDevelopment = (<Box
-    width={{ base: "100%", lg: "40vw" }}
-    maxW={{ base: "100%", lg: "50rem" }}
-    h={{ base: "16rem", lg: "20rem" }}
->
-    <Box className="heading" mt="1rem">
-        <Heading color={primaryColor} textAlign={"center"} pb={"1rem"}>Individual & Professional Development!</Heading>
-    </Box>
+export const individualAndProfessionalDevelopment = (<>
+    <Text>
+        Why is the profession being defined and driven by the capitalists and not the individual?
+    </Text>
 
-    <Box textAlign={"justify"} color={secondaryColorTwo} h={{ base: "10rem" }} alignContent="center" overflow={"scroll"} >
-        <Text>
-            Why is the profession being defined and driven by the capitalists and not the individual?
-        </Text>
+    <Text>
+        &nbsp; &nbsp; &nbsp; &nbsp; Who is defining the business values in the economy? How is it contributing
+        to the human wellbeing?
+    </Text>
+    <br />
+    <Text >
+        We aim to bring fresh perspective on business values to ensure we do not leave the next generation
+        deprived of what is not even ours.
+    </Text>
+</>)
 
-        <Text>
-            &nbsp; &nbsp; &nbsp; &nbsp; Who is defining the business values in the economy? How is it contributing
-            to the human wellbeing?
-        </Text>
-        <br />
-        <Text >
-            We aim to bring fresh perspective on business values to ensure we do not leave the next generation
-            deprived of what is not even ours.
-        </Text>
-    </Box>
-</Box>)
+
+export const pdWorkShops = [{
+    "img": individualDevelopment,
+    "imgAlt": "Independent Thinking & Individual Development!",
+    "title": "Independent Thinking & Individual Development!",
+    "subtitle": "Workshop",
+    "shortContent": "We focus on reigniting the spark of wonder in child that is needed to explore life not just career, in a holistic way.",
+    "hoverTitle": "Read More",
+    "modelContent": independentThinkingAndIndividualDevelopment
+},
+{
+    "img": professionalDevelopment,
+    "imgAlt": "Individual & Professional Development!",
+    "title": "Individual & Professional Development!",
+    "subtitle": "Workshop",
+    "shortContent": "Why is the profession being defined and driven by the capitalists and not the individual?",
+    "hoverTitle": "Read More",
+    "modelContent": individualAndProfessionalDevelopment
+}]
 
 export const professionDevelopmentPageIntroduction = (<>
     <Box

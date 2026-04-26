@@ -2,16 +2,20 @@ import IntroductionWithImage from "../components/IntroductionWithImage";
 import MainImageCarousel from "../components/MainImageCarousel";
 import StickyNavAndFooter from "./layout/StickyNavAndFooter";
 import {
+    pdWorkShops,
     professionDevelopmentPageIntroduction,
     professionLevel1, professionLevel2,
-    professionLevel3
+    professionLevel3,
 } from "../data/data";
-import { Box, Card, CardBody, CardFooter, CardHeader, Text, Tooltip, useBreakpointValue } from "@chakra-ui/react";
+import { Box, Card, CardBody, CardHeader, Flex, Text, useBreakpointValue } from "@chakra-ui/react";
 import profession from '../resources/images/profession.jpeg'
-import { bodyBGColor, headingPrimaryFont, headingSecondaryFont, headingTertiaryFont, primaryColor, primaryFontSize, secondaryColorTwo, secondaryFontSize } from "../config";
-import wehavebooks from '../resources/images/wehavebooks.jpg'
-import mailUsBooks from '../resources/images/mailusbooks.jpg'
+import { bodyBGColor, headingPrimaryFont, headingSecondaryFont, headingTertiaryFont, maxWidth, primaryColor, primaryFontSize, secondaryColorTwo, secondaryFontSize } from "../config";
+import findAStartLine from '../resources/images/find-a-start-line.png'
+import midCareerProfessionalSupport from '../resources/images/mid-career-professional-support.png'
+import gradutionFromPreofession from '../resources/images/graduation-from-profession.png'
 import DividerAbsoluteCenter from "../components/DividerAbsoluteCenter";
+import ElevatedCardCarousal from "../components/Carousels/ElevatedSideImageCardCarousal";
+import { routes } from "../data/path";
 
 export default function PDSupport() {
 
@@ -77,20 +81,20 @@ export default function PDSupport() {
                 <CardBody p={0}>
                     <Box overflow={"scroll"}>
                         <Box id={"main-introduction"}>
-                            <IntroductionWithImage img={wehavebooks}
+                            <IntroductionWithImage img={findAStartLine}
                                 className="library"
                                 invert={useBreakpointValue({ base: false, lg: true })!}>
                                 {professionLevel1}
                             </IntroductionWithImage>
                         </Box>
                         <Box>
-                            <IntroductionWithImage img={mailUsBooks}
+                            <IntroductionWithImage img={midCareerProfessionalSupport}
                                 className="library">
                                 {professionLevel2}
                             </IntroductionWithImage>
                         </Box>
                         <Box id={"main-introduction"}>
-                            <IntroductionWithImage img={wehavebooks}
+                            <IntroductionWithImage img={gradutionFromPreofession}
                                 className="library"
                                 invert={useBreakpointValue({ base: false, lg: true })!}>
                                 {professionLevel3}
@@ -98,17 +102,41 @@ export default function PDSupport() {
                         </Box>
                     </Box>
                 </CardBody>
-                <CardFooter cursor={"default"}>
-                    <Tooltip label="" aria-label="Contact Us for more information">
-                        <Box m='auto' fontSize={headingTertiaryFont}
-                            color={primaryColor}>
-                            Contact Us for more information
-                        </Box>
-                    </Tooltip>
-                </CardFooter>
+                {/* <CardFooter cursor={"default"}>
+                    
+                </CardFooter> */}
             </Card>
             <br />
             <br />
+            <Box >
+                <DividerAbsoluteCenter bg={bodyBGColor} dividerBorderColor={primaryColor} >
+                    <Text
+                        maxW={{ base: "auto", lg: maxWidth }}
+                        
+                        
+                        mb={0}
+                        textAlign={"center"}
+                        fontSize={{ base: primaryFontSize, md: headingPrimaryFont }} color={primaryColor}>
+                        Professional Workshops
+
+                    </Text>
+                </DividerAbsoluteCenter>
+                <Box
+                    display={{ base: "block", "lg": "flex" }}
+                    flexDir={{ base: "column", lg: "row" }}
+                    justifyContent={"space-evenly"} mt={0}>
+                    <ElevatedCardCarousal elevatedCards={pdWorkShops} />
+                </Box>
+
+            </Box>
+
+            <Flex justifyContent="center">
+                <Text as="a" href={routes.contact} textAlign={"center"} fontSize={headingTertiaryFont}
+                    color={primaryColor}>
+                    Contact Us for more information
+                </Text>
+            </Flex>
+
         </StickyNavAndFooter>
     )
 }

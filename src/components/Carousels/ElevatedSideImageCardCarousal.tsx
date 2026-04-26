@@ -63,17 +63,18 @@ export default function ElevatedCardCarousal({ elevatedCards, containerTitle, su
         const href = card.href
         if ( href !== undefined && href !==  "") {
             return (
-                <Box maxW={"90rem"} pl={{ "3xl": "20rem" }} key={card.title} pt={{ base: "5rem"} }>
+                <Box maxW={"90rem"} pl={{ "3xl": "20rem" }} key={card.title} pt={{ base: "2rem", sm: "5rem"} }>
                     <NavigatableIntroCard card={card} href={href} />
                 </Box>
             )
         }
         return (
-            <Box maxW={"90rem"} pl={{ "3xl": "20rem" }} key={card.title} pt={{ base: "5rem"} }>
+            <Box maxW={"90rem"} pl={{ "3xl": "20rem" }} key={card.title} pt={{ base: "2rem", sm: "5rem"} }>
                 <ElevatedSideImageCard img={card.img} title={card.title} subtitle={card.subtitle}
                     imgAlt={card.imgAlt} hoverTitle={card.hoverTitle}
                     shortContent={card.shortContent}
-                    modelContent={card.modelContent ? card.modelContent : undefined}
+                    modelContent={card.modelContent ?? undefined}
+                    modelHeader={card.modelHeader?? undefined}
                     className="elevated-card" />
             </Box>
         )

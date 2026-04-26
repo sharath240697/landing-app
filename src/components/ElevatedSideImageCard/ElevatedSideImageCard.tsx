@@ -11,18 +11,18 @@ export interface ElevatedSideImageCardProps_t {
     hoverTitle?: string;
     className?: string;
     modelContent?: React.ReactNode
+    modelHeader?: string
     onClick?: (e: React.MouseEvent<HTMLDivElement, MouseEvent>) => void | undefined
     href?: string;
 }
 
 export default function ElevatedSideImageCard({ img, title, subtitle, shortContent, hoverTitle, className, onClick,
-    modelContent
- }: ElevatedSideImageCardProps_t) {
-
+    modelContent, modelHeader
+}: ElevatedSideImageCardProps_t) {
     const { isOpen, onToggle } = useDisclosure()
 
     return (
-        <Box maxW={"70rem"}  pb={0}>
+        <Box maxW={"70rem"} pb={0}>
             <Box alignSelf={"center"} >
                 <Box
                     maxH={{ base: "auto", lg: "25rem" }}
@@ -56,7 +56,7 @@ export default function ElevatedSideImageCard({ img, title, subtitle, shortConte
                         cursor={modelContent || onClick ? "pointer" : "default"}
                         onClick={onClick || onToggle}>
                         <Flex
-                            width={{ base: "60vw", md: "50vw", lg:"40rem" }}
+                            width={{ base: "60vw", md: "50vw", lg: "40rem" }}
                             minW={{ base: "65vw", md: "25rem" }}
                             minH={{ base: "60vh", md: "25rem" }}
                             paddingTop={{ base: headingSecondaryFont, mg: "0" }}
@@ -65,7 +65,7 @@ export default function ElevatedSideImageCard({ img, title, subtitle, shortConte
                             pr={{ base: primaryFontSize }}
                             pb={{ base: "2rem" }}
                             position={"relative"}
-                            mr = {"2rem"}
+                            mr={"2rem"}
                             zIndex={0}
                             borderRadius={"2rem"}
                             flexDir={"column"}
@@ -84,12 +84,12 @@ export default function ElevatedSideImageCard({ img, title, subtitle, shortConte
                                     fontSize={primaryFontSize}
                                     color={"#6D6358"}
                                     as="a"
-                                    
+
                                     cursor={"pointer"}
                                 >{subtitle}</Box>
                             </Box>
                             <Box
-                            className="short-content"
+                                className="short-content"
                                 mt={{ base: "6rem", md: "2rem" }}
                                 ml={{ base: "1rem", md: "8rem", lg: "12rem" }}
                                 maxH={{ base: "10rem", lg: "14rem" }}
@@ -101,7 +101,7 @@ export default function ElevatedSideImageCard({ img, title, subtitle, shortConte
                                 }}
                             >
                                 <Box textAlign={"justify"} color={"#6D6358"}>
-                                {shortContent}
+                                    {shortContent}
                                 </Box>
                                 <br />
                             </Box>
@@ -130,9 +130,9 @@ export default function ElevatedSideImageCard({ img, title, subtitle, shortConte
                         }}
                     >
                         <ModalHeader fontWeight={"0"} pb={0}>
-                            <Box>
-                                <Text fontSize={headingSecondaryFont} color={"#2c43f5"} textAlign={"center"}>#MyInnerEngineering Experience</Text>
-                            </Box>
+                            {modelHeader && <Box>
+                                <Text fontSize={headingSecondaryFont} color={"#2c43f5"} textAlign={"center"}>{modelHeader}</Text>
+                            </Box>}
                         </ModalHeader>
                         <ModalCloseButton />
                         <ModalBody m={0} p={0}>
@@ -199,7 +199,7 @@ export default function ElevatedSideImageCard({ img, title, subtitle, shortConte
                                     bg={white}
                                     pr={{ base: primaryFontSize }}
                                 >
-                                 {modelContent}  
+                                    {modelContent}
                                 </Box>
                             </Box>
                             <ModalFooter justifyContent={"center"}>

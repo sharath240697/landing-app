@@ -5,6 +5,7 @@ import StickyNavAndFooter from "./layout/StickyNavAndFooter";
 import { mainPageIntroduction, missionCards, visionCards } from "../data/data";
 import IEngg from "../components/IE";
 import blossomintoinnerfreedom from '../resources/images/blossomintoinnerfreedom.png'
+import aLetterToSelf from '../resources/images/a-letter-to-self.png'
 import { Box, Button, Card, CardBody } from "@chakra-ui/react";
 import { primaryColor, secondaryColorTwo } from "../config";
 
@@ -14,7 +15,7 @@ export default function Home() {
             <MainImageCarousel />
             <Card>
                 <CardBody>
-                    <IntroductionWithImage img={blossomintoinnerfreedom} id={"main-introduction"}>
+                    <IntroductionWithImage img={aLetterToSelf} id={"main-introduction"}>
                         {mainPageIntroduction}
                         <br />
                         <Box textAlign={"right"}>
@@ -23,7 +24,7 @@ export default function Home() {
                                 href={"/activities"}
                                 _hover={{
                                     backgroundColor: secondaryColorTwo,
-                                }}>Explore</Button>
+                                }}>Take a Step!</Button>
                         </Box>
                     </IntroductionWithImage>
                 </CardBody>

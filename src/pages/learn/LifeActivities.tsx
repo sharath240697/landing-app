@@ -3,14 +3,12 @@ import MainImageCarousel from "../../components/MainImageCarousel";
 import StickyNavAndFooter from "../layout/StickyNavAndFooter";
 import {
     choiceOfAWisePoem,
-    independentThinkingAndIndividualDevelopment,
-    individualAndProfessionalDevelopment} from "../../data/data";
-import { Box, Card, CardBody, CardHeader, Text, Tooltip, useBreakpointValue } from "@chakra-ui/react";
+    lifeActivitiesCards} from "../../data/data";
+import { Box, Card, CardBody, Text, Tooltip } from "@chakra-ui/react";
 import choiceOfAWise from '../../resources/images/choiceOfAWise.png'
-import { bodyBGColor, headingPrimaryFont, headingSecondaryFont, headingTertiaryFont, primaryColor, primaryFontSize, secondaryColorTwo } from "../../config";
+import { bodyBGColor, headingSecondaryFont, headingTertiaryFont, primaryColor, primaryFontSize, secondaryColorTwo } from "../../config";
 import DividerAbsoluteCenter from "../../components/DividerAbsoluteCenter";
-import wehavebooks from '../../resources/images/wehavebooks.jpg'
-import mailUsBooks from '../../resources/images/mailusbooks.jpg'
+import ElevatedCardCarousal from "../../components/Carousels/ElevatedSideImageCardCarousal";
 
 export default function LifeActivities() {
 
@@ -42,68 +40,19 @@ export default function LifeActivities() {
                     </Text>
                     <Text fontSize={{ base: primaryFontSize, md: primaryFontSize }} color={secondaryColorTwo}
                         alignSelf={"center"}>
-                        Every moment shall we choose...
+                        We choose our Activities every moment...
                     </Text>
                 </Box>
             </DividerAbsoluteCenter>
             <br />
 
-            {/* <Card pl={{ base: 0, md: "4rem" }} pr={{ base: 0, md: "4rem" }} id="lets-read">
-                <CardHeader p={0} pt={"2rem"}>
-                    <Text fontSize={headingPrimaryFont}
-                        color={primaryColor}
-                        textAlign={"center"}></Text>
-                </CardHeader>
-                <CardBody p={0} bg={"#000054"}>
-                    <Box overflow={"scroll"}>
+            <Box
+                display={{ base: "block", "lg": "flex" }}
+                flexDir={{ base: "column", lg: "row" }}
+                justifyContent={"space-evenly"} mt={0}>
+                <ElevatedCardCarousal elevatedCards={lifeActivitiesCards} />
+            </Box>
 
-                        <Box >
-                            <Box
-                                display={{ base: "block", "lg": "flex" }}
-                                flexDir={{ base: "column", lg: "row" }}
-                                justifyContent={"space-evenly"} className="custom-slick-dots">
-                                <ElevatedCardCarousal elevatedCards={LearningProgramme} />
-                            </Box>
-                        </Box>
-                    </Box>
-                    <br />
-
-                </CardBody>
-                <CardFooter cursor={"pointer"} as="a" href={"#contactUs"}>
-                    <Tooltip label="" aria-label="Contact Us for more information">
-                        <Box m='auto' fontSize={headingTertiaryFont}
-                            color={primaryColor}>
-                            Contact Us for more information
-                        </Box>
-                    </Tooltip>
-                </CardFooter>
-                <br />
-            </Card> */}
-
-            <Card pl={{ base: 0, md: "4rem" }} id="lets-read">
-                <CardHeader p={0} pt={"2rem"}>
-                    <Text fontSize={headingPrimaryFont} color={primaryColor}
-                        textAlign={"center"}
-                    >Holistic Development Activities</Text>
-                </CardHeader>
-                <CardBody p={0}>
-                    <Box overflow={"scroll"}>
-                        <Box id={"main-introduction"}>
-                            <IntroductionWithImage img={wehavebooks}
-                                className="library"
-                                invert={useBreakpointValue({ base: false, lg: true })!}>
-                                {independentThinkingAndIndividualDevelopment}
-                            </IntroductionWithImage>
-                        </Box>
-                        <Box>
-                            <IntroductionWithImage img={mailUsBooks}
-                                className="library">
-                                {individualAndProfessionalDevelopment}
-                            </IntroductionWithImage>
-                        </Box>
-                    </Box>
-                </CardBody>
-            </Card>
             <Box textAlign={"center"} as="a" href={"#contactUs"}>
                 <Tooltip label="" aria-label="Contact Us for more information">
                     <Box m='auto' fontSize={headingTertiaryFont}

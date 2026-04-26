@@ -67,7 +67,7 @@ export default function ResponsiveFooter() {
                 >
                     <Link href='#contactUs' pr={"0.5rem"}><BiLogoFacebookCircle /></Link>
                     <Box pr={"0.5rem"}>|</Box>
-                    <Link href='#contactUs' ><BiLogoInstagram /></Link>
+                    <Link href={routes.contact} ><BiLogoInstagram /></Link>
                 </Box>
             </Box>
         </Box>
