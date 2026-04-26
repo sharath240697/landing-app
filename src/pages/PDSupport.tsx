@@ -102,9 +102,6 @@ export default function PDSupport() {
                         </Box>
                     </Box>
                 </CardBody>
-                {/* <CardFooter cursor={"default"}>
-                    
-                </CardFooter> */}
             </Card>
             <br />
             <br />

@@ -18,5 +18,7 @@ export const routes = {
     experiences: '/blog/our-experiences',
     wayOfLife: '/blog/way-of-life',
     initiatives: '/initiatives',
-    contact: '#contactUs'
+    contact: '#contactUs',
+    instagramProfile: "https://www.instagram.com/swadharmaspandana/",
+    linkedInProfile: "https://linkedin.com/company/swadharma-spandana/"
 }

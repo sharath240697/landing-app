@@ -1,6 +1,6 @@
 
 import { Box, Text, Link, Heading, Tooltip, Flex } from "@chakra-ui/react"
-import { BiLogoFacebookCircle, BiLogoGmail, BiLogoInstagram } from "react-icons/bi"
+import { BiLogoGmail, BiLogoInstagram, BiLogoLinkedin } from "react-icons/bi"
 import { ImLocation } from "react-icons/im";
 import { headingSecondaryFont, headingTertiaryFont, maxWidth, primaryColor, secondaryColorOne } from "../../config";
 import { PhoneIcon } from "@chakra-ui/icons";
@@ -65,9 +65,9 @@ export default function ResponsiveFooter() {
                     justifyItems={"center"}
                     pt={"0.2rem"}
                 >
-                    <Link href='#contactUs' pr={"0.5rem"}><BiLogoFacebookCircle /></Link>
+                    <Link href={routes.linkedInProfile} target="_blank" pr={"0.5rem"}><BiLogoLinkedin /></Link>
                     <Box pr={"0.5rem"}>|</Box>
-                    <Link href={routes.contact} ><BiLogoInstagram /></Link>
+                    <Link href={routes.instagramProfile} target="_blank"><BiLogoInstagram /></Link>
                 </Box>
             </Box>
         </Box>

@@ -4,6 +4,9 @@ import StickyNavAndFooter from "../../layout/StickyNavAndFooter";
 import { yogaMainBlog, nadaYogaPageIntroduction } from "../../../data/data";
 import nadaYogaImg from '../../../resources/images/nadayoga.png'
 import { CarouselCardDetails_t } from "../../../components/Carousels/CarouselCard";
+import { Flex, Text } from "@chakra-ui/react";
+import { headingTertiaryFont, primaryColor } from "../../../config";
+import { routes } from "../../../data/path";
 
 
 export default function NadaYoga() {
@@ -19,6 +22,12 @@ export default function NadaYoga() {
                 <br />
             </IntroductionWithImage>
             <br />
+            <Flex justifyContent="center">
+                <Text as="a" href={routes.contact} textAlign={"center"} fontSize={headingTertiaryFont}
+                    color={primaryColor}>
+                    Contact Us for more information
+                </Text>
+            </Flex>
         </StickyNavAndFooter>
     )
 }
