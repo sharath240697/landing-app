@@ -3,16 +3,15 @@ import MainImageCarousel from "../components/MainImageCarousel";
 import CardCarousalContainer from "../components/CardCarousalContainer";
 import StickyNavAndFooter from "./layout/StickyNavAndFooter";
 import { mainPageIntroduction, missionCards, visionCards } from "../data/data";
-import IEngg from "../components/IE";
-import blossomintoinnerfreedom from '../resources/images/blossomintoinnerfreedom.png'
 import aLetterToSelf from '../resources/images/a-letter-to-self.png'
 import { Box, Button, Card, CardBody } from "@chakra-ui/react";
 import { primaryColor, secondaryColorTwo } from "../config";
 
+
 export default function Home() {
     return (
         <StickyNavAndFooter>
-            <MainImageCarousel />
+            <MainImageCarousel  />
             <Card>
                 <CardBody>
                     <IntroductionWithImage img={aLetterToSelf} id={"main-introduction"}>

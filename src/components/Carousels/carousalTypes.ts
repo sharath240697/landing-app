@@ -3,6 +3,19 @@ import * as CSS from 'csstype';
 import { ResponsiveValue } from "@chakra-ui/react";
 import { Settings } from 'react-slick';
 
+
+export type MainImageCarouselProps = {
+    imageList?: MainCarouselImageListItem_t[];
+}
+
+export type MainCarouselImageListItem_t = {
+    img: '*.png' | '*.jpg' | '*.jpeg' | '*.webp' | '*.svg';
+    size: string | object;
+    position: string | object;
+    navigatableLink: string;
+    alt: string;
+}
+
 export interface CarouselcontainerStyles_t {
     position: ResponsiveValue<CSS.Property.Position>,
     width: string,

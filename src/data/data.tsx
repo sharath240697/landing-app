@@ -20,7 +20,7 @@ import suicideprevention from '../resources/images/suicideprevention.png'
 import { NavItem } from "../components/NavBar/NavBarTypes.ts/NavItem";
 import upaYogaImg from '../resources/images/upayoga.jpg'
 import suryaShakthiImg from '../resources/images/suryashakthi.jpg'
-import angamardhanaImg from '../resources/images/angamardhana.jpg'
+import angamardhanaImg from '../resources/images/angamardhana_standing.png'
 import bhutashudhiImg from '../resources/images/bhutashuddhi.jpg'
 import suryaKriyaImg from '../resources/images/suryakriya.jpg'
 import yogasanasImg from '../resources/images/yogasanas.jpg'
@@ -567,13 +567,13 @@ const missionTwoArticle = (<>
             yet life breaths into ecstasy; <br />
             Water flows with no agenda,<br />
             yet merges & becomes everything; <br />
-            Worm needs no harvest,<br />
+            The Worm needs no harvest,<br />
             yet ploughs the soil; <br />
-            Flower possess no fragrance,<br />
+            Flowers possess no fragrance,<br />
             yet blooms; <br />
             <br />
             When everything are in action, inclusive of existence; <br />
-            what else action of self can be?
+            what else, &quot;action of self&quot; can be?
         </Text>
     </Box>
 </>)

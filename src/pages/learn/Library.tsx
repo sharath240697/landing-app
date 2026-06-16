@@ -9,6 +9,8 @@ import wehavebooks from '../../resources/images/wehavebooks.jpg'
 import mailUsBooks from '../../resources/images/mailusbooks.jpg'
 import Post from "../../components/ModalPost";
 import { CarouselCardDetails_t } from "../../components/Carousels/CarouselCard";
+import readingSpace from '../../resources/images/sds_space.jpeg'
+import books from '../../resources/images/books.jpeg'
 
 export default function Library() {
     const { isOpen, onToggle } = useDisclosure()
@@ -21,7 +23,22 @@ export default function Library() {
 
     return (
         <StickyNavAndFooter>
-            <MainImageCarousel />
+            <MainImageCarousel imageList={[
+                {
+                    img: readingSpace,
+                    size: { base: "contain", md: "95rem 45rem" },
+                    position: { base: "center", md: "2.5rem -1.5rem" },
+                    navigatableLink: "",
+                    alt: ""
+                },
+                {
+                    img: books,
+                    size: "contain",
+                    position: "center",
+                    navigatableLink: "/learn/yoga/hatha-yoga",
+                    alt: ""
+                }
+            ]} />
             <IntroductionWithImage img={read}>
                 {libraryPageIntroduction}
                 <br />

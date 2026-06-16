@@ -16,7 +16,7 @@ export default function NonStickyNavAndFooter({ children }: PropsWithChildren) {
                 position={"relative"}
                 margin={"auto"} >
                 <NavBar navItems={NAV_ITEMS} sticky={false}
-                    maxWidth={maxWidth} logoUrl="https://s3.ap-south-1.amazonaws.com/swadharmaspandana.org/logo.svg" />
+                    maxWidth={maxWidth} logoUrl="https://s3.ap-south-1.amazonaws.com/swadharmaspandana.org/logov2.png" />
                 {children}
                 <br />
                 <br />
