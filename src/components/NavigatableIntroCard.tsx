@@ -7,7 +7,7 @@ export interface NavigatableIntroCardProps_t {
     href: string
 }
 
-export default function NavigatableIntroCard({ card, href  }: NavigatableIntroCardProps_t) {
+export default function NavigatableIntroCard({ card, href }: NavigatableIntroCardProps_t) {
     const navigate = useNavigate();
     return (
         <Box >
@@ -15,7 +15,12 @@ export default function NavigatableIntroCard({ card, href  }: NavigatableIntroCa
                 <ElevatedSideImageCard img={card.img} title={card.title} subtitle={card.subtitle}
                     imgAlt={card.imgAlt} hoverTitle={card.hoverTitle}
                     shortContent={card.shortContent} modelContent={card.modelContent}
+                    titleIcon={card.titleIcon}
                     className="elevated-card" onClick={() => {
+                        if (href.includes('http') || href.includes('www')) {
+                            window.open(href)
+                            return
+                        }
                         navigate(href)
                     }} />
             </Box>

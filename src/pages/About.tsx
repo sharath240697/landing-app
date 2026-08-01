@@ -1,4 +1,4 @@
-import SelfIntroduction from "../components/SelfIntroduction";
+import SelfIntroduction from "../components/SharathSelfIntroduction";
 import NonStickyNavAndFooter from "./layout/NonStickyNavAndFooter";
 
 export default function About() {

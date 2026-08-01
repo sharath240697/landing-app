@@ -13,6 +13,7 @@ import professionalDevelopment from '../resources/images/professional-developmen
 import blossomIntoInnerFreedom from '../resources/images/blossomintoinnerfreedom.png'
 import roopa from '../resources/images/roopa.jpeg'
 import manju from '../resources/images/manju.jpeg'
+import jagadeesh from '../resources/images/Jagadeesh.jpeg'
 import read from '../resources/images/read.jpeg'
 import meditation from '../resources/images/meditation.jpg'
 import foodWastage from '../resources/images/foodWastage.jpg'
@@ -29,6 +30,8 @@ import nadaYogaImg from '../resources/images/nadayoga.png'
 import bhakthiYogaImg from '../resources/images/bhakthiYoga.jpg'
 import profession from '../resources/images/profession.jpeg'
 import { routes } from "./path";
+import { ImLinkedin } from "react-icons/im";
+import NavigatableIcon from "../components/NavigatableIcon";
 
 
 export const NAV_ITEMS: Array<NavItem> = [
@@ -1053,10 +1056,10 @@ export const mainPageIntroduction = (<Box
 
         <Text>
             <br />
-            Our vision, mission, and activities are centered on creating a conducive space where individuals, 
+            Our vision, mission, and activities are centered on creating a conducive space where individuals,
             particularly future generations, can explore their potential freely without being held back by
             any factor.
-            A space where, each person can take a step towards one&apos;s wellbeing consistently, 
+            A space where, each person can take a step towards one&apos;s wellbeing consistently,
             while naturally creating a meaningful impact on others and supporting their journeys as well.
         </Text>
     </Box>
@@ -1503,7 +1506,7 @@ export const iEExperiences = [{
     "modelContent": sharathExperienceModel
 }]
 
-const roopaIntoeModel = (
+const roopaIntroeModel = (
     <>
         <Text textAlign={"justify"} color={"#6D6358"}>
             I aim to be a dynamic and thoughtful individual who stays actively engaged in all
@@ -1529,12 +1532,51 @@ const roopaIntoeModel = (
     </>
 )
 
+const roopaTitleIcon = (
+    <NavigatableIcon
+        size={24}
+        icon={ImLinkedin}
+        color='#0077B5'
+        label="Connect"
+        href="https://www.linkedin.com/in/dr-roopa-j-a2618188/" />
+)
+
+const jagadishIntroeModel = (
+    <>
+        <Text textAlign={"justify"} color={"#6D6358"}>
+            ⁠I see yoga not merely as a practice but as a framework for cultivating an intelligence quieter
+            and steadier than the noise of everyday life.
+        </Text>
+
+        <Text textAlign={"justify"} color={"#6D6358"}>
+            &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+            I join this in swadharma, my focus is helping build something collective 
+            and enduring: a space where people can re-anchor, find clarity,
+            and learn to live fully.
+        </Text>
+        <br />
+        <Text textAlign={"justify"} color={"#6D6358"}>
+            I am the founder of CITTAM SYSTEMS — named for chitta, the field of mind that yoga works upon — and I build
+            tools in that same spirit: creating conditions for people to discover the intelligence already within them.
+        </Text>
+    </>
+)
+
+const jagadishTitleIcon = (
+    <NavigatableIcon
+        size={24}
+        icon={ImLinkedin}
+        color='#0077B5'
+        label="Connect"
+        href="https://www.linkedin.com/in/cittam/" />
+)
+
 
 export const TeamMembersIntro = [{
     "img": me,
     "imgAlt": "Sharath",
     "title": "Sharath",
-    "subtitle": "",
+    "subtitle": "MS University of Auckland",
     "shortContent": "The Manifestation is my mother, The Unmanifestation my father, \n while the commited and devoted people are my family.",
     "content": ``,
     "hoverTitle": "Read More",
@@ -1544,21 +1586,33 @@ export const TeamMembersIntro = [{
     "img": roopa,
     "imgAlt": "roopa",
     "title": "Dr. Roopa J",
-    "subtitle": "Assistant Professor",
+    "titleIcon": roopaTitleIcon,
+    "subtitle": "Post Doc, IISc, CeNSE",
     "shortContent": "More than just education or qualifications, I see myself as someone who enjoys meaningful interactions, personally, professionally, and humanely.",
     "content": '',
     "hoverTitle": "Read More",
-    "modelContent": roopaIntoeModel
+    "modelContent": roopaIntroeModel
 },
 {
     "img": manju,
     "imgAlt": "manjushri",
     "title": "Manjushri",
     "subtitle": "",
-    "shortContent": "In the journey of learning and observing. Trying to understand who is the one that is learning and observing.",
+    "shortContent": "In the movement of learning and observing, on a journey to realise the learner and the observer.",
     "content": ``,
     "hoverTitle": "Read More",
     "modelContent": ""
+},
+{
+    "img": jagadeesh,
+    "imgAlt": "Jagadish Kumar",
+    "title": "Jagadish Kumar",
+    "titleIcon": jagadishTitleIcon,
+    "subtitle": "Founder AT CITTAM SYSTEMS",
+    "shortContent": "My focus is helping build something collective and enduring: a space where people can re-anchor, find clarity, and learn to live fully.",
+    "content": ``,
+    "hoverTitle": "Read More",
+    "modelContent": jagadishIntroeModel
 }]
 
 export const lifeActivitiesCards = [{

@@ -31,7 +31,7 @@ export default function ElevatedCardCarousal({ elevatedCards, containerTitle, su
                     infinite: elevatedCards.length > 2,
                     autoplay: elevatedCards.length < 2,
                     autoplaySpeed: 2000,
-                    dots: elevatedCards.length > 2 ,
+                    dots: elevatedCards.length > 2,
                 }
             },
             {
@@ -40,9 +40,9 @@ export default function ElevatedCardCarousal({ elevatedCards, containerTitle, su
                     slidesToShow: elevatedCards.length > 2 ? 2 : elevatedCards.length,
                     slidesToScroll: 1,
                     infinite: elevatedCards.length > 2,
-                    autoplay: elevatedCards.length > 2 ,
+                    autoplay: elevatedCards.length > 2,
                     autoplaySpeed: 5000,
-                    dots: elevatedCards.length > 2 ,
+                    dots: elevatedCards.length > 2,
                 }
             },
             {
@@ -54,27 +54,28 @@ export default function ElevatedCardCarousal({ elevatedCards, containerTitle, su
                     autoplay: elevatedCards.length > 2,
                     autoplaySpeed: 5000,
                     arrows: elevatedCards.length > 1,
-                    dots: elevatedCards.length > 1 ,
+                    dots: elevatedCards.length > 1,
                 }
             },
         ]
     } }: CardCarousalProps_t) {
     const carouselItems = elevatedCards.map(card => {
         const href = card.href
-        if ( href !== undefined && href !==  "") {
+        if (href !== undefined && href !== "") {
             return (
-                <Box maxW={"90rem"} pl={{ "3xl": "20rem" }} key={card.title} pt={{ base: "2rem", sm: "5rem"} }>
+                <Box maxW={"90rem"} pl={{ "3xl": "20rem" }} key={card.title} pt={{ base: "2rem", sm: "5rem" }}>
                     <NavigatableIntroCard card={card} href={href} />
                 </Box>
             )
         }
         return (
-            <Box maxW={"90rem"} pl={{ "3xl": "20rem" }} key={card.title} pt={{ base: "2rem", sm: "5rem"} }>
-                <ElevatedSideImageCard img={card.img} title={card.title} subtitle={card.subtitle}
+            <Box maxW={"90rem"} pl={{ "3xl": "20rem" }} key={card.title} pt={{ base: "2rem", sm: "5rem" }}>
+                <ElevatedSideImageCard img={card.img} title={card.title} titleIcon={card.titleIcon}
+                    subtitle={card.subtitle}
                     imgAlt={card.imgAlt} hoverTitle={card.hoverTitle}
                     shortContent={card.shortContent}
                     modelContent={card.modelContent ?? undefined}
-                    modelHeader={card.modelHeader?? undefined}
+                    modelHeader={card.modelHeader ?? undefined}
                     className="elevated-card" />
             </Box>
         )
@@ -111,7 +112,7 @@ export default function ElevatedCardCarousal({ elevatedCards, containerTitle, su
                     <Text fontSize={secondaryFontSize} color={secondaryColorTwo}>{subTitle}</Text>
                 </Box>
             }
-            
+
             <Carousel cards={carouselItems} carouselSettings={carouselSettings}
                 sliderArrowLeftTop={useBreakpointValue({ base: "60%", md: "8%" })}
                 sliderArrowLeftSide={useBreakpointValue({ base: "", md: "80%", "2xl": "70rem" })}

@@ -1,6 +1,4 @@
 import { Box } from "@chakra-ui/react";
-import IEExperience from "../components/IEExperience";
-import NavigatableIntroCard from "../components/NavigatableIntroCard";
 import NonStickyNavAndFooter from "./layout/NonStickyNavAndFooter";
 import { headingPrimaryFont, headingSecondaryFont, maxWidth, primaryFontSize, secondaryColorTwo } from "../config";
 import { TeamMembersIntro } from "../data/data";

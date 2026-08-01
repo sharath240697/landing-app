@@ -6,6 +6,7 @@ export interface ElevatedSideImageCardProps_t {
     img: any;
     imgAlt: string;
     title: string;
+    titleIcon?: React.ReactNode;
     subtitle: string;
     shortContent: React.ReactNode;
     hoverTitle?: string;
@@ -16,7 +17,7 @@ export interface ElevatedSideImageCardProps_t {
     href?: string;
 }
 
-export default function ElevatedSideImageCard({ img, title, subtitle, shortContent, hoverTitle, className, onClick,
+export default function ElevatedSideImageCard({ img, title, titleIcon, subtitle, shortContent, hoverTitle, className, onClick,
     modelContent, modelHeader
 }: ElevatedSideImageCardProps_t) {
     const { isOpen, onToggle } = useDisclosure()
@@ -171,11 +172,14 @@ export default function ElevatedSideImageCard({ img, title, subtitle, shortConte
                                             pb={{ base: "2rem" }}
                                             textAlign={{ base: "center" }}
                                         >
-                                            <Text
-                                                fontSize={headingTertiaryFont}
-                                                color={"#6D6358"}
+                                            <Flex alignItems={"center"} justifyContent={"space-between"}>
+                                                <Text
+                                                    fontSize={headingTertiaryFont}
+                                                    color={"#6D6358"}
 
-                                            >{title}</Text>
+                                                >{title}</Text>
+                                                {titleIcon && <Box>{titleIcon}</Box>}
+                                            </Flex>
                                             <Box
                                                 fontSize={primaryFontSize}
                                                 color={"#6D6358"}
