@@ -24,7 +24,7 @@ export default function ElevatedSideImageCard({ img, title, titleIcon, subtitle,
 
     return (
         <Box maxW={"70rem"} pb={0} >
-            <Box alignSelf={"center"} >
+            <Box alignSelf={"center"}>
                 <Box
                     maxH={{ base: "auto", lg: "25rem" }}
                     w={{ base: "auto", lg: "40rem" }}
@@ -36,12 +36,14 @@ export default function ElevatedSideImageCard({ img, title, titleIcon, subtitle,
                         h={{ base: "12rem", md: "15rem", lg: "18rem" }}
                         w={{ base: "12rem", md: "15rem", lg: "18rem" }}
                         ml={{ base: "1rem", md: "6rem", lg: "1rem" }}
+                        cursor={modelContent || onClick || href ? "pointer" : "default"}
                         position={"absolute"}
                         zIndex={1}
                         backgroundImage={img}
                         backgroundSize={{ base: "8rem", md: "10rem", lg: "12rem" }}
                         backgroundRepeat={"no-repeat"}
                         mt={{ base: "1rem", md: "4rem" }}
+                        onClick={onClick || onToggle}
                     />
 
                     <Box
@@ -52,11 +54,7 @@ export default function ElevatedSideImageCard({ img, title, titleIcon, subtitle,
                         justifyContent={"center"}
                         cursor={modelContent || onClick || href ? "pointer" : "default"}
                         title={modelContent || onClick ? hoverTitle : undefined}
-                        as={href ? 'a' : 'div'}
-                        {...(href && {
-                            href,
-                            target: href.includes('http') ? "_blank" : "_self"
-                        })}
+                        onClick={onClick || onToggle}
                     >
                         <Flex
                             width={{ base: "60vw", md: "50vw", lg: "40rem" }}
@@ -68,7 +66,7 @@ export default function ElevatedSideImageCard({ img, title, titleIcon, subtitle,
                             pr={{ base: primaryFontSize }}
                             pb={{ base: "2rem" }}
                             position={"relative"}
-                            
+
                             zIndex={0}
                             borderRadius={"2rem"}
                             flexDir={"column"}
@@ -87,7 +85,6 @@ export default function ElevatedSideImageCard({ img, title, titleIcon, subtitle,
                                     fontSize={primaryFontSize}
                                     color={"#6D6358"}
                                     as="a"
-
                                     cursor={"pointer"}
                                 >{subtitle}</Box>
                             </Box>
