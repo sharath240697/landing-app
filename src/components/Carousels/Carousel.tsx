@@ -39,16 +39,7 @@ export default function Carousel({ cards,
     // const infinite = cards.length >  3;
     // Settings for the slider
     const settings = {
-        dots: carouselSettings.dots,
-        arrows: carouselSettings.arrows,
-        fade: carouselSettings.fade,
-        slidesToShow: carouselSettings.slidesToShow,
-        infinite: carouselSettings.infinite,
-        autoplay: carouselSettings.autoplay,
-        speed: carouselSettings.speed,
-        autoplaySpeed: carouselSettings.autoplaySpeed,
-        adaptiveHeight: carouselSettings.adaptiveHeight,
-        responsive: carouselSettings.responsive,
+        ...carouselSettings,
         nextArrow: <RightCarouselArrow arrowClassName={cauouselContainerClassName + "_slider-arrow-right"} slider={slider} top={rightTop} side={rightSide} />,
         prevArrow: <LeftCarouselArrow arrowClassName={cauouselContainerClassName + "_slider-arrow-left"} slider={slider} top={leftTop} side={leftSide} />,
 

@@ -1,5 +1,5 @@
 import { Box, Flex, Heading, Text, Tooltip } from "@chakra-ui/react";
-import { headingPrimaryFont, headingSecondaryFont, headingTertiaryFont, primaryColor, secondaryColorOne, secondaryColorTwo, secondaryFontSize, smallFontSize } from "../config";
+import { headingPrimaryFont, headingSecondaryFont, headingTertiaryFont, primaryColor, secondaryColorOne, secondaryColorThree, secondaryColorTwo, secondaryFontSize, smallFontSize } from "../config";
 import { Author, ItalicText } from "../components/CustomUtilComponents";
 import coulditbeeasy from '../resources/images/coulditbeeasy.png'
 import ultimatefreedom from '../resources/images/ultimatefreedom.png'
@@ -14,6 +14,7 @@ import blossomIntoInnerFreedom from '../resources/images/blossomintoinnerfreedom
 import roopa from '../resources/images/roopa.jpeg'
 import manju from '../resources/images/manju.jpeg'
 import jagadeesh from '../resources/images/Jagadeesh.jpeg'
+import praveen from '../resources/images/praveen.jpeg'
 import read from '../resources/images/read.jpeg'
 import meditation from '../resources/images/meditation.jpg'
 import foodWastage from '../resources/images/foodWastage.jpg'
@@ -26,7 +27,7 @@ import bhutashudhiImg from '../resources/images/bhutashuddhi.jpg'
 import suryaKriyaImg from '../resources/images/suryakriya.jpg'
 import yogasanasImg from '../resources/images/yogasanas.jpg'
 import hathaSymbolImg from '../resources/images/hathasymbol.jpeg'
-import nadaYogaImg from '../resources/images/nadayoga.png'
+import nadaYogaImg from '../resources/images/sanskrit_mantra.jpeg'
 import bhakthiYogaImg from '../resources/images/bhakthiYoga.jpg'
 import profession from '../resources/images/profession.jpeg'
 import { routes } from "./path";
@@ -55,23 +56,29 @@ export const NAV_ITEMS: Array<NavItem> = [
         ],
     },
     {
-        label: 'Explore *',
+        label: 'Learn *',
+         href: '/learn',
         children: [
             {
-                label: 'Learn *',
-                subLabel: 'Keeping MIND Young!',
-                href: '/learn',
+                label: 'Yoga',
+                subLabel: 'A State of Being...',
+                href: routes.yoga,
             },
-            // {
-            //     label: 'Professional Development',
-            //     subLabel: 'Moving on from Labour to Profession...',
-            //     href: '/learn/pd-support',
-            // },
-            // {
-            //     label: 'Library',
-            //     subLabel: 'Books are a great companion...',
-            //     href: '/learn/library',
-            // },
+            {
+                label: 'Physical Fitness',
+                subLabel: 'Move freely. Live fully.',
+                href: routes.hathaYoga,
+            },
+            {
+                label: 'Music',
+                subLabel: 'Sound is An Experience',
+                href: routes.nadaYoga,
+            },
+            {
+                label: 'Library',
+                subLabel: 'Books are a great companion...',
+                href: '/learn/library',
+            },
             // {
             //     label: 'Of Age Learning Center',
             //     subLabel: 'Does Learning ever end?',
@@ -166,6 +173,7 @@ export const NAV_ITEMS: Array<NavItem> = [
     // },
     {
         label: "Activities",
+        href: "/activities",
         children: [
             // {
             //     label: "Our Life",
@@ -173,15 +181,20 @@ export const NAV_ITEMS: Array<NavItem> = [
             //     href: '/initiatives',
             // }
             {
-                label: "Our Life",
-                subLabel: "is the work we do!",
-                href: '/activities',
+                label: 'U2L',
+                subLabel: 'From Parents To Children By the Community...',
+                href: routes.u2l,
+            },
+            {
+                label: 'Professional Development',
+                subLabel: 'Moving on from Labour to Profession...',
+                href: routes.pdSupport,
             },
         ]
     },
     {
         label: 'Blog',
-        href: '#',
+        href: '/blog',
         children: [
             {
                 label: 'SwaDharma Spandana',
@@ -683,7 +696,6 @@ const libraryBlogTitle = {
 const yogaBlogTitle = {
     one: "Why Yoga?!",
 }
-
 
 const visionOne = {
     "id": "one",
@@ -1392,7 +1404,7 @@ export const hathaYogaPageIntroduction = (<>
         <Box textAlign={"justify"} color={secondaryColorTwo}>
             <br />
             <Box>
-                The body is a very large part of who you are right now.
+                The body is a very large part of who we are right now.
                 The science of using the body to hasten one&apos;s evolutionary process is hatha yoga.
                 Health and fitness are just the side-benefits of Hatha Yoga.
                 Classical Hatha Yoga is a powerful system to prepare the human system to explore our full potential.
@@ -1403,7 +1415,7 @@ export const hathaYogaPageIntroduction = (<>
                 Dedicating a certain amount of effort and time to see that the body does not
                 become a barrier is important, hence Hatha Yoga.
             </Text>
-            <Author>Sadhguru</Author>
+            <Author></Author>
         </Box>
     </Box>
 </>)
@@ -1416,25 +1428,27 @@ export const nadaYogaPageIntroduction = (<>
         paddingTop={{ base: headingSecondaryFont, lg: "0" }}>
 
         <Text fontSize={headingPrimaryFont} textAlign={"center"} color={primaryColor}>Nada Yoga</Text>
-        <Box textAlign={"justify"} color={secondaryColorTwo}>
+        <Box textAlign={"justify"} color={secondaryColorThree}>
             <Box>
-                In Yoga they say as there is physical body there is energy body
-                made up of  72,000 nadis which meet and redistribute in 114 significant ways or there is 114
-                junction boxes in the human system, of these 2 are outside the physical nature and 112 are within.
-                Out of these 112, four are dormant to a large extent so 108 are active energy centers in the body
-                or chakras.
+                Yoga describes the human being as a physical and subtle system of prāṇa and nāḍīs.
+                Classical texts such as the Dhyāna-bindu Upaniṣad and Haṭha Yoga Pradīpikā speak of 72,000 nāḍīs,
+                with iḍā, piṅgalā, and suṣumṇā as the principal channels.
             </Box>
 
             <Box>
                 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-                These 108 are divded on the right and the left in the form of ida and pingala, they are divded as
-                54 each, based on this sankrit alphabets of 54 sounds are formed. These 54 sounds in 2 manifestations of
-                feminine and masculine amounting to 108 has a significance and the whole music system evolved out of these 108.
+                The number 108 has deep significance in yogic traditions.
+                The contemporary yogic understanding of 114 energetic junctions, with 112 within the body and 108
+                as significant active centers, expands upon this classical subtle-body framework.
             </Box>
             <br />
-            This dimension of activating the human system, this dimension of allowing the human system to evolve
-            to its ultimate possibility by using these 108 sounds is called nada yoga.
-            <Author>Sadhguru</Author>
+            The yogic tradition regards Sanskrit sounds as fundamental expressions of śabda,
+            while the Nāda-bindu Upaniṣad describes nāda, the inner sound, as a means of transcending the mind and
+            realizing the soundless.
+            <Box>
+                &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                This use of sound as a means of transforming and evolving the human system is known as Nāda Yoga.
+            </Box>
         </Box>
     </Box>
 </>)
@@ -1550,14 +1564,41 @@ const jagadishIntroeModel = (
 
         <Text textAlign={"justify"} color={"#6D6358"}>
             &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-            I join this in swadharma, my focus is helping build something collective 
+            I join this in swadharma, my focus is helping build something collective
             and enduring: a space where people can re-anchor, find clarity,
             and learn to live fully.
         </Text>
         <br />
         <Text textAlign={"justify"} color={"#6D6358"}>
-            I am the founder of CITTAM SYSTEMS — named for chitta, the field of mind that yoga works upon — and I build
+            I am the founder of CITTAM SYSTEMS, named for chitta, the field of mind that yoga works upon, and I build
             tools in that same spirit: creating conditions for people to discover the intelligence already within them.
+        </Text>
+    </>
+)
+
+const praveenIntroeModel = (
+    <>
+        <Text textAlign={"justify"} color={"#6D6358"}>
+            I am an Electrical ⁠engineer by profession holding M.S. in Electrical Engineering from the
+            University of Texas at Dallas and a B.E. in Electronics and Communication from PES University.
+            I live and work in the United States for the past 15 years now.
+        </Text>
+
+        <Text textAlign={"justify"} color={"#6D6358"}>
+            &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+            I spend my days designing chips to run at their peak without burning out
+            for years now. Yet, over time, I realized I wasn&apos;t asking the same question about myself.
+            After Thirteen years in semiconductor design at Apple and Intel has taught me what sustained pressure does
+            to a person and I took to a path of yoga not merely as a practice of physical well-being, but as a path
+            toward greater awareness, resilience, and balance.
+        </Text>
+        <br />
+        <Text textAlign={"justify"} color={"#6D6358"}>
+            It is from this personal journey that I engage with Swadharma Spandana at my personal capacity
+            with intention to create a space where curiosity is encouraged, lived experience is valued over
+            unquestioned authority, and learning emerges through exploration rather than adherence to rigid or
+            burdensome theories. I believe meaningful growth comes not from idolizing ideas or individuals, but
+            from discovering what resonates through direct experience and thoughtful inquiry.
         </Text>
     </>
 )
@@ -1569,6 +1610,15 @@ const jagadishTitleIcon = (
         color='#0077B5'
         label="Connect"
         href="https://www.linkedin.com/in/cittam/" />
+)
+
+const praveenTitleIcon = (
+    <NavigatableIcon
+        size={24}
+        icon={ImLinkedin}
+        color='#0077B5'
+        label="Connect"
+        href="https://www.linkedin.com/in/praveen-kumar-r-9108b940/" />
 )
 
 
@@ -1613,9 +1663,32 @@ export const TeamMembersIntro = [{
     "content": ``,
     "hoverTitle": "Read More",
     "modelContent": jagadishIntroeModel
-}]
+},
+{
+    "img": praveen,
+    "imgAlt": "Praveen Kumar",
+    "title": "Praveen Kumar",
+    "titleIcon": praveenTitleIcon,
+    "subtitle": "Sr.Pixel IP Design Engineer | Apple",
+    "shortContent": "I spend my days designing chips to run at their peak without burning out for years now. Yet, over time, I realized I wasn't asking the same question about myself.",
+    "content": ``,
+    "hoverTitle": "Read More",
+    "modelContent": praveenIntroeModel
+}
+]
 
 export const lifeActivitiesCards = [{
+    "img": spreadingjoy,
+    "imgAlt": "OurInitiatives",
+    "title": "Our Initiatives",
+    "subtitle": "",
+    "shortContent": "Our initiatives and activities both aim to bring the community together and support individual and collective wellbeing.",
+    "content": ``,
+    "hoverTitle": "Read More",
+    "modelContent": "",
+    "href": routes.u2l
+},
+{
     "img": profession,
     "imgAlt": "Professional Development",
     "title": "Professional Development",
@@ -1634,16 +1707,6 @@ export const lifeActivitiesCards = [{
     "content": '',
     "hoverTitle": "Read More",
     "href": routes.learn
-},
-{
-    "img": spreadingjoy,
-    "imgAlt": "OurInitiatives",
-    "title": "Our Initiatives",
-    "subtitle": "",
-    "shortContent": "Our initiatives and activities both aim to bring the community together and support individual and collective wellbeing. Details Coming soon... ",
-    "content": ``,
-    "hoverTitle": "Read More",
-    "modelContent": ""
 }]
 
 
@@ -1662,7 +1725,7 @@ const yogasthaTranslation = (
     <Box textAlign={"center"} mb={0}>
         <Text >Established in yoga, perform action</Text>
         <Text >abandoning attachment;</Text>
-        <Text >remaining equal in success and failure—</Text>
+        <Text >remaining equal in success and failure,</Text>
         <Text >this equanimity is called yoga.</Text>
     </Box>
 )
@@ -1688,7 +1751,7 @@ export const LearningProgramme = [
         "shortContent": "A way to explore the term Profession from various perspectives, with the ultimate goal of having a taste of wellbeing and fullfillment.",
         "content": ``,
         "hoverTitle": "Read More",
-        "href": "/learn/pd-support"
+        "href": routes.pdSupport
     },
     // {
     //     "card": {
@@ -1761,7 +1824,7 @@ export const CulturalLearningProgramme = [{
         "content": ``,
         "hoverTitle": "Read More"
     },
-    "href": "/learn/pd-support"
+    "href": routes.pdSupport
 }, {
     "card": {
         "img": spreadingjoy,
@@ -1772,7 +1835,7 @@ export const CulturalLearningProgramme = [{
         "content": ``,
         "hoverTitle": "Read More"
     },
-    "href": "/learn/pd-support"
+    "href": routes.pdSupport
 }]
 
 export const libraryWeHaveBooks = (<Box

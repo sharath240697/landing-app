@@ -18,12 +18,12 @@ export interface ElevatedSideImageCardProps_t {
 }
 
 export default function ElevatedSideImageCard({ img, title, titleIcon, subtitle, shortContent, hoverTitle, className, onClick,
-    modelContent, modelHeader
+    modelContent, modelHeader, href
 }: ElevatedSideImageCardProps_t) {
     const { isOpen, onToggle } = useDisclosure()
 
     return (
-        <Box maxW={"70rem"} pb={0}>
+        <Box maxW={"70rem"} pb={0} >
             <Box alignSelf={"center"} >
                 <Box
                     maxH={{ base: "auto", lg: "25rem" }}
@@ -31,8 +31,6 @@ export default function ElevatedSideImageCard({ img, title, titleIcon, subtitle,
                     maxW={{ base: "auto", lg: "50rem" }}
                     h={{ base: "auto", lg: "25rem" }}
                     minW={{ base: "auto", lg: "40rem" }}
-                    title={modelContent || onClick ? hoverTitle : undefined}
-                    className={className + "_container"}
                 >
                     <Box
                         h={{ base: "12rem", md: "15rem", lg: "18rem" }}
@@ -44,8 +42,6 @@ export default function ElevatedSideImageCard({ img, title, titleIcon, subtitle,
                         backgroundSize={{ base: "8rem", md: "10rem", lg: "12rem" }}
                         backgroundRepeat={"no-repeat"}
                         mt={{ base: "1rem", md: "4rem" }}
-                        cursor={modelContent || onClick ? "pointer" : "default"}
-                        onClick={onClick || onToggle}
                     />
 
                     <Box
@@ -54,8 +50,14 @@ export default function ElevatedSideImageCard({ img, title, titleIcon, subtitle,
                         display={{ base: "block", md: "flex" }}
                         maxW={{ base: "auto", lg: "35rem" }}
                         justifyContent={"center"}
-                        cursor={modelContent || onClick ? "pointer" : "default"}
-                        onClick={onClick || onToggle}>
+                        cursor={modelContent || onClick || href ? "pointer" : "default"}
+                        title={modelContent || onClick ? hoverTitle : undefined}
+                        as={href ? 'a' : 'div'}
+                        {...(href && {
+                            href,
+                            target: href.includes('http') ? "_blank" : "_self"
+                        })}
+                    >
                         <Flex
                             width={{ base: "60vw", md: "50vw", lg: "40rem" }}
                             minW={{ base: "65vw", md: "25rem" }}
@@ -66,7 +68,7 @@ export default function ElevatedSideImageCard({ img, title, titleIcon, subtitle,
                             pr={{ base: primaryFontSize }}
                             pb={{ base: "2rem" }}
                             position={"relative"}
-                            mr={"2rem"}
+                            
                             zIndex={0}
                             borderRadius={"2rem"}
                             flexDir={"column"}

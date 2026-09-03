@@ -6,15 +6,31 @@ import { mainPageIntroduction, missionCards, visionCards } from "../data/data";
 import aLetterToSelf from '../resources/images/a-letter-to-self.png'
 import { Box, Button, Card, CardBody } from "@chakra-ui/react";
 import { primaryColor, secondaryColorTwo } from "../config";
+import RandomQuestionField from "../components/RandomQuestionField";
+import { useEffect, useState } from "react";
+import elephant_in_the_room from '../resources/images/elephant_in_the_room.png'
+
 
 
 export default function Home() {
+
+    const [currentImage, setCurrentImage] = useState(aLetterToSelf);
+
+    useEffect(() => {
+        const timeout = setTimeout(() => {
+            setCurrentImage(currentImage === aLetterToSelf ? elephant_in_the_room : aLetterToSelf);
+        }, 5000);
+
+        return () => clearTimeout(timeout);
+    }, [currentImage]);
+
     return (
         <StickyNavAndFooter>
-            <MainImageCarousel  />
-            <Card>
-                <CardBody>
-                    <IntroductionWithImage img={aLetterToSelf} id={"main-introduction"}>
+            {/* <MainImageCarousel /> */}
+            <RandomQuestionField />
+            <Card borderRadius={20}>
+                <CardBody  >
+                    <IntroductionWithImage img={currentImage} id={"main-introduction"}>
                         {mainPageIntroduction}
                         <br />
                         <Box textAlign={"right"}>

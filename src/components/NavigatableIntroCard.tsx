@@ -11,19 +11,20 @@ export default function NavigatableIntroCard({ card, href }: NavigatableIntroCar
     const navigate = useNavigate();
     return (
         <Box >
-            <Box maxW={"90rem"} pl={{ "3xl": "20rem" }} key={card.title}>
-                <ElevatedSideImageCard img={card.img} title={card.title} subtitle={card.subtitle}
-                    imgAlt={card.imgAlt} hoverTitle={card.hoverTitle}
-                    shortContent={card.shortContent} modelContent={card.modelContent}
-                    titleIcon={card.titleIcon}
-                    className="elevated-card" onClick={() => {
+                <Box maxW={"90rem"} pl={{ "3xl": "20rem" }} key={card.title}>
+                    <ElevatedSideImageCard img={card.img} title={card.title} subtitle={card.subtitle}
+                        imgAlt={card.imgAlt} hoverTitle={card.hoverTitle}
+                        shortContent={card.shortContent} modelContent={card.modelContent}
+                        titleIcon={card.titleIcon}
+                        href={href} 
+                        onClick={() => {
                         if (href.includes('http') || href.includes('www')) {
                             window.open(href)
                             return
                         }
                         navigate(href)
+                        window.scrollTo(0, 0)
                     }} />
-            </Box>
-
+                </Box>
         </Box>)
 }

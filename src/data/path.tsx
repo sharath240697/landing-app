@@ -7,7 +7,7 @@ export const routes = {
     homeschool: '/homeschool',
     learn: '/learn',
     activities: '/activities',
-    pdSupport: '/learn/pd-support',
+    pdSupport: '/pd-support',
     library: '/learn/library',
     yoga: '/learn/yoga',
     hathaYoga: '/learn/yoga/hatha-yoga',
@@ -18,6 +18,7 @@ export const routes = {
     experiences: '/blog/our-experiences',
     wayOfLife: '/blog/way-of-life',
     initiatives: '/initiatives',
+    u2l: '/u2l',
     contact: '#contactUs',
     instagramProfile: "https://www.instagram.com/swadharmaspandana/",
     linkedInProfile: "https://linkedin.com/company/swadharma-spandana/"

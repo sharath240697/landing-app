@@ -14,9 +14,11 @@ export interface CardCarousalProps_t {
     containerTitle?: string;
     subTitle?: string;
     carouselSettings?: Settings;
+    rows?: number;
 }
 
 export default function ElevatedCardCarousal({ elevatedCards, containerTitle, subTitle,
+    rows = 1,
     carouselSettings = {
         fade: false,
         slidesToShow: elevatedCards.length > 2 ? 3 : elevatedCards.length,
@@ -59,6 +61,7 @@ export default function ElevatedCardCarousal({ elevatedCards, containerTitle, su
             },
         ]
     } }: CardCarousalProps_t) {
+    carouselSettings.rows = rows
     const carouselItems = elevatedCards.map(card => {
         const href = card.href
         if (href !== undefined && href !== "") {

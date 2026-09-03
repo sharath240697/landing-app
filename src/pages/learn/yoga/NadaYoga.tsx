@@ -7,6 +7,8 @@ import { CarouselCardDetails_t } from "../../../components/Carousels/CarouselCar
 import { Flex, Text } from "@chakra-ui/react";
 import { headingTertiaryFont, primaryColor } from "../../../config";
 import { routes } from "../../../data/path";
+import SoundExperience from "./SoundExperience";
+import NadaBenefits from "./NadaBenefits";
 
 
 export default function NadaYoga() {
@@ -16,12 +18,13 @@ export default function NadaYoga() {
 
     return (
         <StickyNavAndFooter>
-            <MainImageCarousel />
-            <IntroductionWithImage img={nadaYogaImg}>
+            {/* <MainImageCarousel /> */}
+            {/* <IntroductionWithImage img={nadaYogaImg}>
                 {nadaYogaPageIntroduction}
                 <br />
-            </IntroductionWithImage>
+            </IntroductionWithImage> */}
             <br />
+            <SoundExperience />
             <Flex justifyContent="center">
                 <Text as="a" href={routes.contact} textAlign={"center"} fontSize={headingTertiaryFont}
                     color={primaryColor}>

@@ -7,14 +7,25 @@ import sadhanaFood from "../resources/images/sadhana_food.png"
 import consciouslyShoply from "../resources/images/consciously_shoply.png"
 import donateBooks from "../resources/images/donateBooks.jpeg"
 import { Link } from "react-router-dom";
+import aLetterToSelf from '../resources/images/a-letter-to-self.png'
+import elephant_in_the_room from '../resources/images/elephant_in_the_room.png'
 
 export default function MainImageCarousel({ imageList = [
     {
-        img: banner,
-        size: { base: "contain", md: "95rem 45rem" },
-        position: { base: "center", md: "2.5rem -1.5rem" },
+        img: aLetterToSelf,
+        size: "contain",
+        position: "center",
         navigatableLink: "",
         alt: ""
+
+    },
+    {
+        img: elephant_in_the_room,
+        size: "contain",
+        position: "center",
+        navigatableLink: "",
+        alt: ""
+
     },
     {
         img: trikonasana,
@@ -29,14 +40,6 @@ export default function MainImageCarousel({ imageList = [
         position: "center",
         navigatableLink: "",
         alt: ""
-    },
-    {
-        img: sadhanaFood,
-        size: "contain",
-        position: "center",
-        navigatableLink: "",
-        alt: ""
-
     },
     {
         img: donateBooks,

@@ -17,6 +17,7 @@ import NadaYoga from "./pages/learn/yoga/NadaYoga";
 import BhakthiYoga from "./pages/learn/yoga/BhakthiYoga";
 import LifeActivities from "./pages/learn/LifeActivities";
 import { routes } from "./data/path";
+import U2LPage from "./pages/U2L";
 
 const router = createBrowserRouter([
   {'path': routes.root, element: <Home />},
@@ -37,7 +38,8 @@ const router = createBrowserRouter([
   {'path': routes.softwaresystems, element: <SoftwareSystems />},  
   {'path': routes.experiences, element: <ExperiencesPage />},
   {'path': routes.wayOfLife, element: <ExperiencesPage />},
-  {'path': routes.initiatives, element: <Home />}  
+  {'path': routes.initiatives, element: <Home />},  
+  {'path': '/u2l', element: <U2LPage />}
 ])
 
 export default function App() {
