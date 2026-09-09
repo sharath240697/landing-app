@@ -20,7 +20,7 @@ import { NavProps_t } from '../NavBarTypes/NavItem';
 function ResponsiveNavBar({ navItems, logoUrl }: NavProps_t) {
     const { isOpen, onToggle } = useDisclosure()
     return (
-        <Box className={styles['responsive__nav-bar__container']}>
+        <Box className={styles['responsive__nav-bar__container']} zIndex={10000} position="relative">
             <Flex className={styles['responsive__nav-bar__flex-container']}
                 minH={'5rem'}
                 h='10vh'
@@ -79,7 +79,7 @@ function ResponsiveNavBar({ navItems, logoUrl }: NavProps_t) {
 
             </Flex>
 
-            <Collapse in={isOpen} animateOpacity>
+            <Collapse in={isOpen} animateOpacity style={{ zIndex: 9999, position: 'relative' }}>
                 <MobileNavBar navItems={navItems} />
             </Collapse>
         </Box>

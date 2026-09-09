@@ -171,8 +171,6 @@ function Hero() {
       />
 
       <VStack
-        position="relative"
-        zIndex={2}
         textAlign="center"
         maxW="900px"
         px={6}

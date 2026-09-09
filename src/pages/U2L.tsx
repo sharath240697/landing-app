@@ -9,6 +9,7 @@ import { headingTertiaryFont, primaryColor } from "../config";
 import { routes } from "../data/path";
 import SoundExperience from "./learn/yoga/SoundExperience";
 import U2LProto from "./U2LProto";
+import NonStickyNavAndFooter from "./layout/NonStickyNavAndFooter";
 
 
 export default function U2LPage() {
@@ -17,7 +18,7 @@ export default function U2LPage() {
     delete yogaMainBlogForYogaPage.next;
 
     return (
-        <StickyNavAndFooter>
+        <NonStickyNavAndFooter>
             {/* <MainImageCarousel /> */}
             {/* <IntroductionWithImage img={nadaYogaImg}>
                 {nadaYogaPageIntroduction}
@@ -25,6 +26,6 @@ export default function U2LPage() {
             </IntroductionWithImage> */}
             <br />
            <U2LProto />
-        </StickyNavAndFooter>
+        </NonStickyNavAndFooter>
     )
 }

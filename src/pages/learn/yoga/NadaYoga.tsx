@@ -9,6 +9,7 @@ import { headingTertiaryFont, primaryColor } from "../../../config";
 import { routes } from "../../../data/path";
 import SoundExperience from "./SoundExperience";
 import NadaBenefits from "./NadaBenefits";
+import NonStickyNavAndFooter from "../../layout/NonStickyNavAndFooter";
 
 
 export default function NadaYoga() {
@@ -17,7 +18,7 @@ export default function NadaYoga() {
     delete yogaMainBlogForYogaPage.next;
 
     return (
-        <StickyNavAndFooter>
+        <NonStickyNavAndFooter>
             {/* <MainImageCarousel /> */}
             {/* <IntroductionWithImage img={nadaYogaImg}>
                 {nadaYogaPageIntroduction}
@@ -31,6 +32,6 @@ export default function NadaYoga() {
                     Contact Us for more information
                 </Text>
             </Flex>
-        </StickyNavAndFooter>
+        </NonStickyNavAndFooter>
     )
 }

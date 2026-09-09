@@ -12,8 +12,7 @@ export default function StickyNavAndFooter({ children }: PropsWithChildren) {
     const theme = useTheme()
     // console.log(theme)
     return (
-        <>
-
+        <Box position="relative" zIndex={1}>
             <Box className="sticky nav-bar"
                 position={"absolute"}
                 minHeight={"5rem"}
@@ -28,13 +27,13 @@ export default function StickyNavAndFooter({ children }: PropsWithChildren) {
                 height={"10vh"}
                 w={"100vW"}
                 display={"flex"}
-                justifyContent={"center"}>
+                justifyContent={"center"}
+                zIndex={10000}>
 
                 <NavBar navItems={NAV_ITEMS} sticky={true}
                     maxWidth={maxWidth} logoUrl="https://s3.ap-south-1.amazonaws.com/swadharmaspandana.org/logov3.png" />
             </Box >
             <Box maxW={maxWidth}
-                position={"relative"}
                 margin={"auto"}
                 pt={{ base: "5rem", md: "6rem" }}>
 
@@ -61,6 +60,6 @@ export default function StickyNavAndFooter({ children }: PropsWithChildren) {
                 <br />
             </Box>
             <ResponsiveFooter />
-        </>
+        </Box>
     )
 }

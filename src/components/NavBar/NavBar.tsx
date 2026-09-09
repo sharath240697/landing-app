@@ -28,7 +28,7 @@ function NavBar({ navItems, sticky, maxWidth, logoUrl }: NavProps_t) {
                         </Box>
                     </Box>) : <Box className={styles['non-sticky__nav-bar']}
                         bg={"rgba(123, 60, 45, 0.5)"}
-                        position={"relative"} zIndex={1}
+                        position={"relative"} zIndex={99999}
                         top={0}
                         minHeight={"5rem"}
                         height={"10vh"}
