@@ -1,0 +1,28 @@
+.sticky__nav-bar,
+.non-sticky__nav-bar {
+    background-color: rgba(123, 60, 45, 0.5);
+
+    .nav-item__separator-container {
+        font-size: 2rem;
+        color: #2f8554;
+    }
+
+    .nav-item__separator-container:hover {
+        cursor: default;
+    }
+
+    .nav-item__popover-container:hover {
+        background-color: #2f8554;
+    }
+
+    .nav-item__popover-trigger__link {
+        font-size: 1.2rem;
+    }
+}
+
+.sticky__nav-bar__container {
+    height: 15vh;
+    @media (min-width: 640px) {
+        height: 30vh;
+    }
+}

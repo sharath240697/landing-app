@@ -6,7 +6,7 @@ import ResponsiveFooter from '../../components/Footer/ResponsiveFooter';
 import { useTheme } from '@emotion/react';
 
 import { NAV_ITEMS } from '../../data/data';
-import { NavBar } from '@sharath240697/sds-ui';
+import { NavBar } from '../../components/NavBar';
 
 export default function StickyNavAndFooter({ children }: PropsWithChildren) {
     const theme = useTheme()
@@ -35,7 +35,8 @@ export default function StickyNavAndFooter({ children }: PropsWithChildren) {
             </Box >
             <Box maxW={maxWidth}
                 position={"relative"}
-                margin={"auto"}>
+                margin={"auto"}
+                pt={{ base: "5rem", md: "6rem" }}>
 
                 {children}
                 <br />

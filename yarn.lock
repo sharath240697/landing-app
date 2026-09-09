@@ -4169,9 +4169,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sharath240697/sds-ui@npm:^1.0.5":
-  version: 1.0.5
-  resolution: "@sharath240697/sds-ui@npm:1.0.5::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40sharath240697%2Fsds-ui%2F1.0.5%2F38357d86ed0fc668e4a7d9b1d83648afdc5d95dc"
+"@sharath240697/sds-ui@npm:1.0.8":
+  version: 1.0.8
+  resolution: "@sharath240697/sds-ui@npm:1.0.8::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40sharath240697%2Fsds-ui%2F1.0.8%2F78b9a67eeaf7200eb3d9cf8238cad6b403c8bf2a"
   dependencies:
     "@chakra-ui/icons": "npm:^2.2.4"
     "@emotion/react": "npm:^11.13.0"
@@ -4184,7 +4184,7 @@ __metadata:
     "@chakra-ui/react": ^2.8.2
     react: ^18.3.1
     react-dom: ^18.3.1
-  checksum: 10c0/4b5d72c7d71a4c6f8d14be6e72613c29c8b4104341bf4d830c59e7a3a0281ee18406ba91ab2fce3a324c088c89658a8be3c12569b7e84cfe8ac77802b28c9a11
+  checksum: 10c0/6de039c03bc54d983bf4fcb22498852e73c330359af3cc4bc4790a2b93c023da440601ce5e8602abf0fb77ec406ae6e0a5e3376e17b228df7f2a8e8465383eb6
   languageName: node
   linkType: hard
 
@@ -10999,7 +10999,7 @@ __metadata:
     "@emotion/react": "npm:^11.13.0"
     "@emotion/styled": "npm:^11.13.0"
     "@eslint/js": "npm:^9.17.0"
-    "@sharath240697/sds-ui": "npm:^1.0.5"
+    "@sharath240697/sds-ui": "npm:1.0.8"
     "@testing-library/jest-dom": "npm:^5.14.1"
     "@testing-library/react": "npm:^13.0.0"
     "@testing-library/user-event": "npm:^13.2.1"

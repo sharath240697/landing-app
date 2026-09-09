@@ -1,33 +1,13 @@
-import {
-    Box,
-    Text,
-    Stack,
-    Collapse,
-    Icon,
-    useColorModeValue,
-    useDisclosure,
-} from '@chakra-ui/react'
-import { 
-    ChevronDownIcon,
-} from '@chakra-ui/icons'
-import { NavItem, NavProps_t } from './NavBarTypes.ts/NavItem'
+import { Box, Collapse, Flex, Icon, Stack, Text, useColorModeValue, useDisclosure } from "@chakra-ui/react"
+import { ChevronDownIcon } from "@chakra-ui/icons"
+import { NavItem_t } from "../../NavBarTypes/NavItem";
 
-export default function MobileNavBar({navItems} : NavProps_t) {
-    return (
-        <Stack bg={useColorModeValue('white', 'gray.800')} p={4} display={{ lg: 'none' }} >
-            {navItems.map((navItem) => (
-                <MobileNavItem key={navItem.label} {...navItem} />
-            ))}
-        </Stack>
-    )
-}
-
-const MobileNavItem = ({ label, children, href }: NavItem) => {
+function MobileNavItem({ label, children, href }: NavItem_t) {
     const { isOpen, onToggle, onClose, onOpen } = useDisclosure()
 
     return (
-        <Stack spacing={4} onClick={children && onToggle} onMouseEnter = { onOpen }onMouseLeave = { onClose } >
-            <Box
+        <Stack spacing={4} onClick={children && onToggle} onMouseEnter={onOpen} onMouseLeave={onClose} >
+            <Flex
                 py={2}
                 as="a"
                 cursor={"pointer"}
@@ -37,8 +17,6 @@ const MobileNavItem = ({ label, children, href }: NavItem) => {
                 _hover={{
                     textDecoration: 'none',
                 }}
-                display={'flex'}
-                
             >
                 <Text fontWeight={600} color={useColorModeValue('gray.600', 'gray.200')}>
                     {label}
@@ -52,7 +30,7 @@ const MobileNavItem = ({ label, children, href }: NavItem) => {
                         h={6}
                     />
                 )}
-            </Box>
+            </Flex>
 
             {/* transition={{ exit: { duration: 0.5 }, enter: { duration: 0.5 } }} */}
             <Collapse in={isOpen} animateOpacity style={{ marginTop: '0!important' }}  >
@@ -63,11 +41,11 @@ const MobileNavItem = ({ label, children, href }: NavItem) => {
                     borderStyle={'solid'}
                     borderColor={useColorModeValue('gray.200', 'gray.700')}
                     align={'start'}
-                    >
+                >
                     {children &&
                         children.map((child) => (
                             <Box as="a" key={child.label} py={2} href={child.href}
-                            target={child.target ?? ''}>
+                                target={child.target ?? ''}>
                                 {child.label}
                                 <br></br>
                                 {child.subLabel}
@@ -78,3 +56,5 @@ const MobileNavItem = ({ label, children, href }: NavItem) => {
         </Stack>
     )
 }
+
+export default MobileNavItem;

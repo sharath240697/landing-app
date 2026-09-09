@@ -63,7 +63,7 @@ export default function MainImageCarousel({ imageList = [
 
     const imageCard = (image: MainCarouselImageListItem_t, index: number) => {
         return <Box key={index}
-            mt="6rem" sx={{
+             sx={{
                 background: `linear-gradient(135deg, #ab40257b, #da9561)`,
                 backgroundSize: image.size,
                 backgroundRepeat: "no-repeat",

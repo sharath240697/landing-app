@@ -19,7 +19,6 @@ import read from '../resources/images/read.jpeg'
 import meditation from '../resources/images/meditation.jpg'
 import foodWastage from '../resources/images/foodWastage.jpg'
 import suicideprevention from '../resources/images/suicideprevention.png'
-import { NavItem } from "../components/NavBar/NavBarTypes.ts/NavItem";
 import upaYogaImg from '../resources/images/upayoga.jpg'
 import suryaShakthiImg from '../resources/images/suryashakthi.jpg'
 import angamardhanaImg from '../resources/images/angamardhana_standing.png'
@@ -33,9 +32,10 @@ import profession from '../resources/images/profession.jpeg'
 import { routes } from "./path";
 import { ImLinkedin } from "react-icons/im";
 import NavigatableIcon from "../components/NavigatableIcon";
+import { NavItem_t } from "../components/NavBar/NavBarTypes/NavItem";
 
 
-export const NAV_ITEMS: Array<NavItem> = [
+export const NAV_ITEMS: Array<NavItem_t> = [
     { label: "Home", href: '/' },
 
     {

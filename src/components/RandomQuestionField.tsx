@@ -163,11 +163,11 @@ export default function RandomQuestionField() {
     }, []);
 
     return (
+
         <Box
             h={{ base: "15rem", md: "30rem", lg: "45rem" }}
             minH={{ base: "10rem", md: "30rem", lg: "45rem" }}
             maxH={{ base: "40vh", md: "50vH" }}
-            mt={"0.5rem"}
             mb={"5rem"}
             position="relative"
             bg="#f0c89a" //d9c3aa
@@ -230,5 +230,6 @@ export default function RandomQuestionField() {
                 </Box>
             )}
         </Box>
+
     );
 }
