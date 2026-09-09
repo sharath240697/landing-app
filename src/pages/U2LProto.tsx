@@ -164,13 +164,12 @@ function Hero() {
       id={"start"}
       as="section"
       minH="100vh"
-      mt="6rem"
       display="flex"
       justifyContent="center"
       alignItems="center"
       textAlign="center"
       px={6}
-      pt="150px"
+      pt={{ base: "2rem", md: "4rem" }}
       bg={colors.cream}
       color={primaryColor}
     >
