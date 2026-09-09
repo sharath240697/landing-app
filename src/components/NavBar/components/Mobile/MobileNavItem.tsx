@@ -9,18 +9,21 @@ function MobileNavItem({ label, children, href }: NavItem_t) {
         <Stack spacing={4} onClick={children && onToggle} onMouseEnter={onOpen} onMouseLeave={onClose} >
             <Flex
                 py={2}
-                as="a"
-                cursor={"pointer"}
-                href={href ?? '#'}
                 justifyContent="space-between"
                 alignItems="center"
                 _hover={{
                     textDecoration: 'none',
                 }}
             >
-                <Text fontWeight={600} color={useColorModeValue('gray.600', 'gray.200')}>
-                    {label}
-                </Text>
+                <Box 
+                    as={href ? 'a' : 'div'}
+                    cursor={href ? "pointer" : "default"}
+                    {...(href && { href })}
+                >
+                    <Text fontWeight={600} color={useColorModeValue('gray.600', 'gray.200')}>
+                        {label}
+                    </Text>
+                </Box>
                 {children && (
                     <Icon
                         as={ChevronDownIcon}
