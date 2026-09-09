@@ -582,7 +582,6 @@ export default function SoundExperience() {
   return (
     <Box
       bg={colors.bg}
-      mt="6rem"
       color={colors.paper}
       minH="100vh"
       fontFamily="Georgia, 'Times New Roman', serif"
