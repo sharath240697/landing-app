@@ -1,6 +1,6 @@
 
 import { Box, Text, Link, Heading, Tooltip, Flex } from "@chakra-ui/react"
-import { BiLogoGmail, BiLogoInstagram, BiLogoLinkedin } from "react-icons/bi"
+import { BiLogoGmail, BiLogoInstagram, BiLogoLinkedin, BiLogoWhatsapp } from "react-icons/bi"
 import { ImLocation } from "react-icons/im";
 import { headingSecondaryFont, headingTertiaryFont, maxWidth, primaryColor, secondaryColorOne } from "../../config";
 import { PhoneIcon } from "@chakra-ui/icons";
@@ -67,7 +67,19 @@ export default function ResponsiveFooter() {
                 >
                     <Link href={routes.linkedInProfile} target="_blank" pr={"0.5rem"}><BiLogoLinkedin /></Link>
                     <Box pr={"0.5rem"}>|</Box>
-                    <Link href={routes.instagramProfile} target="_blank"><BiLogoInstagram /></Link>
+                    <Link href={routes.instagramProfile} target="_blank" pr={"0.5rem"}><BiLogoInstagram /></Link>
+                    <Box pr={"0.5rem"}>|</Box>
+                    <Tooltip hasArrow label="Join our WhatsApp Community">
+                        <Link
+                            href={routes.whatsappCommunity}
+                            isExternal
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Join SwaDharma Spandana WhatsApp Community"
+                        >
+                            <BiLogoWhatsapp />
+                        </Link>
+                    </Tooltip>
                 </Box>
             </Box>
         </Box>

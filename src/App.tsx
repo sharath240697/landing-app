@@ -18,6 +18,9 @@ import BhakthiYoga from "./pages/learn/yoga/BhakthiYoga";
 import LifeActivities from "./pages/learn/LifeActivities";
 import { routes } from "./data/path";
 import U2LPage from "./pages/U2L";
+import NandiHillsPage from "./pages/nandi-hills/NandiHillsPage";
+import NonStickyNavAndFooter from "./pages/layout/NonStickyNavAndFooter";
+import WhatsAppCommunityPopup from "./components/WhatsAppCommunityPopup";
 
 const router = createBrowserRouter([
   {'path': routes.root, element: <Home />},
@@ -28,6 +31,7 @@ const router = createBrowserRouter([
   {'path': routes.homeschool, element: <HomeSchool />},
   {'path': routes.learn, element: <GenericLearning />},
   {'path': routes.activities, element: <LifeActivities />},
+  {'path': routes.nandiHills, element: <NonStickyNavAndFooter fullBleed><NandiHillsPage showFooter={false} /></NonStickyNavAndFooter>},
   {'path': routes.pdSupport, element: <PDSupport />},
   {'path': routes.library, element: <Library />},
   {'path': routes.yoga, element: <Yoga />},
@@ -43,6 +47,10 @@ const router = createBrowserRouter([
 ])
 
 export default function App() {
-  return (<RouterProvider router={router}/>
+  return (
+    <>
+      <RouterProvider router={router}/>
+      <WhatsAppCommunityPopup />
+    </>
   );
 }

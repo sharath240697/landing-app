@@ -32,8 +32,8 @@ function NavBar({ navItems, sticky, maxWidth, logoUrl }: NavProps_t) {
                         top={0}
                         minHeight={"5rem"}
                         height={"10vh"}
-                        width={"100vW"}
-                        maxW={{ base: "100vW", "2xl": maxWidth }}
+                        width={"100%"}
+                        maxW={{ base: "100%", "2xl": maxWidth }}
                     >
                         <ResponsiveNavBar navItems={navItems} maxWidth={maxWidth} logoUrl={logoUrl} />
                     </Box>

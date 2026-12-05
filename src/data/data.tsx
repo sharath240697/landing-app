@@ -29,6 +29,7 @@ import hathaSymbolImg from '../resources/images/hathasymbol.jpeg'
 import nadaYogaImg from '../resources/images/sanskrit_mantra.jpeg'
 import bhakthiYogaImg from '../resources/images/bhakthiYoga.jpg'
 import profession from '../resources/images/profession.jpeg'
+import nandiHillsImg from '../pages/nandi-hills/images/bend-01.jpg'
 import { routes } from "./path";
 import { ImLinkedin } from "react-icons/im";
 import NavigatableIcon from "../components/NavigatableIcon";
@@ -189,6 +190,11 @@ export const NAV_ITEMS: Array<NavItem_t> = [
                 label: 'Professional Development',
                 subLabel: 'Moving on from Labour to Profession...',
                 href: routes.pdSupport,
+            },
+            {
+                label: 'Nandi Hills',
+                subLabel: 'A bigger beginning: Explore timeless heritage, journey together into fresh discoveries...',
+                href: routes.nandiHills,
             },
         ]
     },
@@ -1707,6 +1713,16 @@ export const lifeActivitiesCards = [{
     "content": '',
     "hoverTitle": "Read More",
     "href": routes.learn
+},
+{
+    "img": nandiHillsImg,
+    "imgAlt": "Nandi Hills: Bigger Beginning",
+    "title": "Nandi Hills",
+    "subtitle": "A Bigger Beginning",
+    "shortContent": "Explore timeless heritage, journey together into fresh discoveries, and experience the nearby farm.",
+    "content": ``,
+    "hoverTitle": "Read More",
+    "href": routes.nandiHills
 }]
 
 
