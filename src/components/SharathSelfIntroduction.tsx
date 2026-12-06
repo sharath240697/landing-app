@@ -1,6 +1,6 @@
 import { Box, Text, Image, Heading, useDisclosure, Modal, Button, ModalOverlay, ModalContent, ModalHeader, ModalCloseButton, ModalBody, ModalFooter, Flex, Tooltip } from "@chakra-ui/react";
 import me from '../resources/images/me.png'
-import logo from '../resources/images/logov3.png'
+import logo from '../resources/images/logov4.png'
 import { GenericTableContainer } from "./GenericTableContainer";
 import { ImLinkedin, ImMail, ImWhatsapp } from "react-icons/im";
 import { headingPrimaryFont, maxWidth, primaryColor, secondaryColorThree, secondaryColorTwo, headingTertiaryFont, headingSecondaryFont, secondaryFontSize, bodyBGColor, secondaryColorOne } from "../config";

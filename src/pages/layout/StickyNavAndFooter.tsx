@@ -31,7 +31,7 @@ export default function StickyNavAndFooter({ children }: PropsWithChildren) {
                 zIndex={10000}>
 
                 <NavBar navItems={NAV_ITEMS} sticky={true}
-                    maxWidth={maxWidth} logoUrl="https://s3.ap-south-1.amazonaws.com/swadharmaspandana.org/logov3.png" />
+                    maxWidth={maxWidth} logoUrl="https://s3.ap-south-1.amazonaws.com/swadharmaspandana.org/logov4_ovel.png" />
             </Box >
             <Box maxW={maxWidth}
                 margin={"auto"}

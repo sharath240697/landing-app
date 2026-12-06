@@ -10,16 +10,11 @@ import {
   useBreakpointValue,
   VStack,
 } from "@chakra-ui/react";
-import { primaryColor, primaryFontSize, secondaryColorOne, secondaryColorThree, secondaryColorTwo, secondaryFontSize, white } from "../../../config";
-import MainImageCarousel from "../../../components/MainImageCarousel";
-import { BiPlay } from "react-icons/bi";
+import { primaryColor, secondaryColorThree, secondaryColorTwo, white } from "../../../config";
 import VideoPlayButton from "./play";
 import nadaYogaImg from '../../../resources/images/sanskrit_mantra.jpeg'
 import IntroductionWithImage from "../../../components/IntroductionWithImage";
 import { nadaYogaPageIntroduction } from "../../../data/data";
-import CardCarousal from "../../../components/Carousels/CardCarousal";
-import CardCarousalContainer from "../../../components/CardCarousalContainer";
-import CarouselCard from "../../../components/Carousels/CarouselCard";
 import classicalMusic from '../../../resources/images/veena_classical_music.jpeg'
 import bajan from '../../../resources/images/bajan.png'
 import Eyebrow from "../../../components/Eyebrow";
@@ -119,7 +114,6 @@ function Hero() {
       className="testsrgsrgsgergseg"
       minH="100vh"
       position="relative"
-      overflow="hidden"
       display="grid"
       placeItems="center"
       bg={colors.bg}

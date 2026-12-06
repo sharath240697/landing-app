@@ -6,6 +6,7 @@ import {
     useColorModeValue,
     useDisclosure,
     Image,
+    Text,
 } from '@chakra-ui/react'
 import {
     HamburgerIcon,
@@ -25,41 +26,60 @@ function ResponsiveNavBar({ navItems, logoUrl }: NavProps_t) {
                 minH={'5rem'}
                 h='10vh'
                 py={{ base: 2 }}
-                px={{ base: 10 }}
+                px={{ base: 4, md: 6, lg: 10 }}
                 borderColor={useColorModeValue('gray.200', 'gray.900')}
-                align={'center'}
-                overflow={{ sm: "scroll", lg: "hidden" }}
-                sx={{
-                    '&::-webkit-scrollbar': {
-                        width: '0.1px',
-                    }
-                }}>
+                align={'center'}>
 
                 <Flex className={styles['nav-bar__base-flex']}
-                    flex={{ base: 1 }} align={"center"} justifyContent={'space-between'} >
+                    flex={{ base: 1 }} align={"center"} justifyContent={'space-between'} gap={{ base: 3, md: 4 }}>
 
-                    <Box className={styles['nav-bar__logo-container']}
-                        cursor={"pointer"} as="a" href='/' minW={"5rem"}>
+                    <Flex className={styles['nav-bar__logo-container']}
+                        cursor={"pointer"} as="a" href='/'
+                        alignItems="center"
+                        gap={{ base: 2.5, md: 3 }}
+                        flexShrink={0}
+                        _hover={{ textDecoration: 'none' }}>
                         <Image
-                            src={logoUrl} h="3rem" w="3rem"
+                            src={logoUrl} alt="SwaDharma Spandana logo" h="3rem" w="3rem" flexShrink={0}
                             sx={{
                                 '@media (min-width: 768px)': {
-                                    h: '4rem',
-                                    w: '4rem'
+                                    h: '5.5rem',
+                                    w: '4.5rem'
                                 }
                             }} />
-                    </Box>
+                        <Box lineHeight="1.25">
+                            <Text
+                                as="span"
+                                display="block"
+                                fontWeight={700}
+                                fontSize={{ base: '0.95rem', md: '1.05rem', lg: '1.1rem' }}
+                                color="white"
+                                whiteSpace="nowrap"
+                            >
+                                SwaDharma Spandana
+                            </Text>
+                            <Text
+                                as="span"
+                                display="block"
+                                fontSize={{ base: '0.75rem', md: '0.85rem', lg: '0.875rem' }}
+                                color="whiteAlpha.900"
+                                whiteSpace="nowrap"
+                            >
+                                The Resonance of Self
+                            </Text>
+                        </Box>
+                    </Flex>
                     <Flex className={styles['desktop__nav-bar__flex-container']}
-                        display={{ base: 'none', md: 'flex' }} m={0}>
+                        display={{ base: 'none', lg: 'flex' }} m={0}>
                         <DesktopNavBar navItems={navItems} />
                     </Flex>
                 </Flex>
 
 
                 <Flex
-                    display={{ base: 'flex', md: 'none' }}
-                    flex={{ base: 1, md: 'auto' }}
-                    ml={{ base: -2 }}
+                    display={{ base: 'flex', lg: 'none' }}
+                    flex={{ base: 0, lg: 'auto' }}
+                    ml={2}
 
                     justify={{ base: 'right' }}>
                     <IconButton

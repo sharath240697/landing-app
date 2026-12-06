@@ -7,6 +7,7 @@ export const routes = {
     homeschool: '/homeschool',
     learn: '/learn',
     activities: '/activities',
+    nandiHills: '/activities/nandi-hills',
     pdSupport: '/pd-support',
     library: '/learn/library',
     yoga: '/learn/yoga',
@@ -21,5 +22,6 @@ export const routes = {
     u2l: '/u2l',
     contact: '#contactUs',
     instagramProfile: "https://www.instagram.com/swadharmaspandana/",
-    linkedInProfile: "https://linkedin.com/company/swadharma-spandana/"
+    linkedInProfile: "https://linkedin.com/company/swadharma-spandana/",
+    whatsappCommunity: "https://chat.whatsapp.com/Lt1hgTWSdi32RYZEOUP5q2"
 }
