@@ -43,8 +43,8 @@ function ResponsiveNavBar({ navItems, logoUrl }: NavProps_t) {
                             src={logoUrl} alt="SwaDharma Spandana logo" h="3rem" w="3rem" flexShrink={0}
                             sx={{
                                 '@media (min-width: 768px)': {
-                                    h: '4rem',
-                                    w: '4rem'
+                                    h: '5.5rem',
+                                    w: '4.5rem'
                                 }
                             }} />
                         <Box lineHeight="1.25">

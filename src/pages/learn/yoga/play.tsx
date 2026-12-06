@@ -71,6 +71,7 @@ function VideoPlayButton() {
         color={colors.paper}
         bg="rgba(255,255,255,.025)"
         transition="all .4s cubic-bezier(.2,.8,.2,1)"
+        zIndex={1000}
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
         onClick={() => setIsOpen(true)}
@@ -216,7 +217,7 @@ function VideoPlayButton() {
                 as="video"
                 src={bajan_promo}
                 onLoadedMetadata={(e) => {
-                  (e.target as HTMLVideoElement).playbackRate = 2.0;
+                  (e.target as HTMLVideoElement).playbackRate = 1.5;
                 }}
                 autoPlay={true}
                 title="Sound Is an Experience"

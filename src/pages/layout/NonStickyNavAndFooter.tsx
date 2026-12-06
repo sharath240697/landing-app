@@ -48,7 +48,7 @@ export default function NonStickyNavAndFooter({ children, fullBleed = false }: N
                 right={0}
                 zIndex={99999}>
                 <NavBar navItems={NAV_ITEMS} sticky={false}
-                    maxWidth={maxWidth} logoUrl="https://s3.ap-south-1.amazonaws.com/swadharmaspandana.org/logov3.png" />
+                    maxWidth={maxWidth} logoUrl="https://s3.ap-south-1.amazonaws.com/swadharmaspandana.org/logov4_ovel.png" />
             </Box>
             <Box maxW={maxWidth}
                 margin={"auto"}
